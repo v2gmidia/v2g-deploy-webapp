@@ -741,4 +741,9 @@ export const MIGRATIONS: MigrationDeclarada[] = [
     cria: [{ tipo: "rpc", nome: "checkout_producao_schema_v1" }],
     foraDoAlcance: ["LOCAL NAO aplicada; transacao falha se a cadeia comercial faltar", "confere RLS, colunas, ACL de RPCs, unicidades e checksum documental; nao certifica corpos completos das RPCs", "grants service_role explicitos, nenhuma abertura publica; homologacao Asaas, email e deploy sao portoes externos"],
   },
+  {
+    arquivo: "20261202153414_cnpj_alfanumerico_webapp.sql",
+    cria: [],
+    foraDoAlcance: ["candidata local; substitui o corpo do validador e quatro constraints de formato existentes", "preservação de ACL, chaves e linhas exige verificação SQL"],
+  },
 ];

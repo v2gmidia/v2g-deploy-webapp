@@ -1,0 +1,28 @@
+{
+  "date": "2026-11-20",
+  "status": "Para revisao; nao liberado para assinatura",
+  "document": "https://docs.google.com/document/d/1xKugwKF3nHgwMI_Wik7UmEp61Im097tvhfy9Ppwp9dg/edit",
+  "pages": 12,
+  "files": [
+    {
+      "file": "REVISAO.md",
+      "sha256": "099bd02add4c0bdef5cefa8d9992344b62c63cee50007fd773c78ee9e8e3ce06"
+    },
+    {
+      "file": "MINUTA-B2B2B.md",
+      "sha256": "0699c930a270401fa34d73eefccd8eab5458a301ebc2a48c2344f0bc1b2089b0"
+    },
+    {
+      "file": "PROCEDIMENTO-FISCAL.md",
+      "sha256": "b6278318606292f78413b8d0419bd90c4be16a24c6997c090fb90311267af2fe"
+    },
+    {
+      "file": "EVIDENCIAS.md",
+      "sha256": "d36312cbfe481fd3f5b14829edc29935dd578380bd9a367e1f379ecf9811eae7"
+    },
+    {
+      "file": "REVISAO.pdf",
+      "sha256": "6fbd2a40d98a8ef7ebeb92ca1b3dcdc9d713eb79b0c7e89e81c4f397006e8fd4"
+    }
+  ]
+}

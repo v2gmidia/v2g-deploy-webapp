@@ -1,0 +1,133 @@
+{
+  "deployment": {
+    "id": "dpl_F4T6VGbfcYLYSJSBb2osbu3jsqMi",
+    "name": "v2g-webapp-qa",
+    "url": "v2g-webapp-ndr4o6eyb-v2-g.vercel.app",
+    "type": "LAMBDAS",
+    "state": "READY",
+    "createdAt": 1795624939745,
+    "creator": {
+      "uid": "hhghopPdjAPmzOlk9As6u2ps",
+      "username": "v2gmidia"
+    },
+    "project": {
+      "id": "prj_1IAiggJ2vbiT2h4kmbTW3UZIAStn",
+      "name": "v2g-webapp-qa",
+      "framework": "nextjs"
+    },
+    "meta": {},
+    "alias": [
+      "v2g-webapp-qa.vercel.app",
+      "v2g-webapp-qa-v2-g.vercel.app"
+    ],
+    "target": "production",
+    "regions": [
+      "iad1"
+    ],
+    "buildingAt": 1795624940884,
+    "ready": 1795625005746,
+    "readyState": "READY",
+    "aliasError": null
+  },
+  "requestFiles": 700,
+  "sourceProof": [
+    {
+      "path": "app/(protected)/gestor/page.tsx",
+      "sha": "48db2b491dcd7b3eddf36773f2f240d430d51f2e",
+      "availableByDigest": true,
+      "returnedPrefixMatches": true,
+      "responseTruncated": true
+    },
+    {
+      "path": "components/gestor/leitura/RotinaDoGestor.tsx",
+      "sha": "b572f0dcdc766f1c5b7a6bebf94c91e83bb0b575",
+      "availableByDigest": true,
+      "returnedPrefixMatches": true,
+      "responseTruncated": false
+    },
+    {
+      "path": "components/gestor/leitura/ResumoMensal.tsx",
+      "sha": "2947867398adb74458ebe7217d78b65543aa6153",
+      "availableByDigest": true,
+      "returnedPrefixMatches": true,
+      "responseTruncated": true
+    },
+    {
+      "path": "components/gestor/leitura/RotinaResumo.module.css",
+      "sha": "eb144ba03a966c63347b139f292151d90195c1f8",
+      "availableByDigest": true,
+      "returnedPrefixMatches": true,
+      "responseTruncated": true
+    },
+    {
+      "path": "components/gestor/leitura/LeituraDaConta.tsx",
+      "sha": "f3e22c668853a7c68d3a008d4bdc553b30a526fd",
+      "availableByDigest": true,
+      "returnedPrefixMatches": true,
+      "responseTruncated": true
+    },
+    {
+      "path": "lib/gestor/rotina-resumo-qa.ts",
+      "sha": "b328e3bfb0aca00cea8c3d1abe82850015850a66",
+      "fileTreeDigestMatches": true
+    },
+    {
+      "path": "lib/gestor/resumo-mensal.ts",
+      "sha": "0404bd8904b8ee07924cd90adb42395c0d17cda9",
+      "fileTreeDigestMatches": true
+    }
+  ],
+  "environment": {
+    "project": "prj_1IAiggJ2vbiT2h4kmbTW3UZIAStn",
+    "flag": "V2G_MANAGER_ROUTINE_QA_ENABLED",
+    "flagValue": "true",
+    "otherPlainConfigChanged": false,
+    "offControls": [
+      {
+        "key": "V2G_COMMERCIAL_PRECONTRACT_AUTH_EMAIL_QA_ENABLED",
+        "value": "false"
+      },
+      {
+        "key": "V2G_COMMERCIAL_RECURRING_V1_ENABLED",
+        "value": "false"
+      },
+      {
+        "key": "V2G_COMMERCIAL_CHECKOUT_V1_ENABLED",
+        "value": "false"
+      },
+      {
+        "key": "V2G_COMMERCIAL_EMAIL_DISPATCH_V1_ENABLED",
+        "value": "false"
+      },
+      {
+        "key": "V2G_COMMERCIAL_FINANCIAL_V1_ENABLED",
+        "value": "false"
+      },
+      {
+        "key": "V2G_PAYMENT_EMAIL_ENABLED",
+        "value": "false"
+      },
+      {
+        "key": "V2G_CHECKOUT_ENABLED",
+        "value": "false"
+      },
+      {
+        "key": "V2G_CHECKOUT_API_ENABLED",
+        "value": "false"
+      }
+    ]
+  },
+  "operatorProof": {
+    "routineVisible": true,
+    "operatorEmail": "victorcabralnascimentosilva@gmail.com",
+    "unassignedReadBlocked": true,
+    "realDuuReport": false,
+    "assignmentChanged": false
+  },
+  "newThread": {
+    "id": "01a21394-a248-7343-85e8-1b25dcfb71ef",
+    "hostId": "local",
+    "title": "Supergestor — automações Meta e Google"
+  },
+  "productionChanged": false
+}

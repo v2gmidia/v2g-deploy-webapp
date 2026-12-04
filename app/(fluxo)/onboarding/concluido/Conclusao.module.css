@@ -57,6 +57,13 @@
   font-variant-numeric: tabular-nums;
 }
 
+.codigoAgenda { grid-column: 1 / -1; display: grid; grid-template-columns: minmax(0, 1fr) auto; gap: 8px 12px; }
+.codigoAgenda :is(label, p, span) { grid-column: 1 / -1; }
+.codigoAgenda label { font-weight: 700; }
+.codigoAgenda input { width: 100%; min-height: 44px; padding: 8px 10px; border: 1px solid #829b9e; border-radius: 4px; color: #102a35; background: #fff; }
+.codigoAgenda button { cursor: pointer; }
+@media (max-width: 520px) { .codigoAgenda { grid-template-columns: minmax(0, 1fr); } }
+
 .orientacao {
   grid-column: 1 / -1;
   max-width: 68ch;

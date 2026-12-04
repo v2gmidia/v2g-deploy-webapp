@@ -1,0 +1,28 @@
+{
+  "date": "2026-11-24",
+  "verdict": "review_package_consistent_not_installable",
+  "officialSourcesVerified": 620,
+  "qaSourcesVerified": 695,
+  "officialChanged": [],
+  "qaChanged": [],
+  "previousPackageComparison": {
+    "absent": 43,
+    "different": 24,
+    "same_bytes": 541,
+    "same_content_line_endings": 55
+  },
+  "productionControlsOff": 9,
+  "functionalOfficialTestsRun": false,
+  "officialIntegratedBuildRun": false,
+  "migrationPrepared": false,
+  "schemaApplied": false,
+  "deployed": false,
+  "knownGates": [
+    "source_reconciliation",
+    "official_adapters",
+    "additive_auth_contract_sql",
+    "official_local_integrated_proof",
+    "fresh_backup_restore_before_installation"
+  ],
+  "scope": "Offline integrity and consistency; not a functional test of an official integration."
+}

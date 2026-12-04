@@ -1,0 +1,40 @@
+{
+  "ok": true,
+  "materiais_originais_preservados": true,
+  "capturas": {
+    "Duu-Gomes-template-HTML.jpg": {
+      "dimensoes": [
+        1080,
+        1080
+      ],
+      "formato": "JPEG",
+      "sha256": "bb055463107f306ab6b787d8c6310fa1145ab2e310f761ac5616f6342970994f"
+    },
+    "previa-desktop.jpg": {
+      "dimensoes": [
+        1366,
+        1200
+      ],
+      "formato": "JPEG",
+      "sha256": "922d68c0f55c2a4e296cf62f199eb6ab448a51fad0f0d22ee708fcc5a5f2b9a9"
+    },
+    "previa-mobile.jpg": {
+      "dimensoes": [
+        375,
+        961
+      ],
+      "formato": "JPEG",
+      "sha256": "2ff639d309000c6f41ed11497acc43dcb13dc029f4c48c6f84c12ae445e90282"
+    }
+  },
+  "fontes_sha256": {
+    "arte.html": "00bfd23f0a3c1089ebb3a854a08bbbe465da0a21d07f2fea85d9084612d1ce8f",
+    "arte.css": "0762509280248594ec8ace7a316a797208e601a2b3ee05c51fa1b186ca935d80",
+    "previa.html": "03632276047a8782abc7604c7bc222e4b292ecc30984390c96117f0bd40bf9ca",
+    "server.mjs": "e0283e9f0d60103757757c739b33f2a987f21fc0506d8f1606a45a9cb39472a2"
+  },
+  "chamadas_ia_imagem": 0,
+  "chamadas_ia_texto": 0,
+  "escritas_remotas": 0,
+  "limite": "Previa de uma composicao; nao e gerador automatizado instalado ou prova de desempenho."
+}

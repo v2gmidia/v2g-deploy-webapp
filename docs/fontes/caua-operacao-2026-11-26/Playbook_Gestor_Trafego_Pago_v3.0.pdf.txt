@@ -1,0 +1,514 @@
+--- PAGE 1 ---
+PROWL MARKETING  |  Playbook Gestor de Tráfego Pago v3.0 
+Página 1 de 13 
+PROWL MARKETING 
+prowl.com.br 
+PLAYBOOK 
+Gestor de Tráfego Pago 
+Versão 3.0 
+Maio de 2026 
+Brasília, DF 
+  
+
+--- PAGE 2 ---
+PROWL MARKETING  |  Playbook Gestor de Tráfego Pago v3.0 
+Página 2 de 13 
+1. Introdução 
+Este playbook define a forma como o Gestor de Tráfego Pago da PROWL MARKETING trabalha. Não 
+é manual teórico. É o documento que diz, em ordem, o que precisa ser feito todo dia, toda semana e 
+todo mês, com critérios objetivos para que qualquer gestor júnior, pleno ou sênior execute a função 
+com o mesmo padrão. 
+A regra é simples: se está aqui, é obrigatório. Se não está, não faz parte do escopo da função. 
+Dúvidas ou exceções são discutidas com o Head antes de serem executadas, nunca depois. 
+O playbook é vivo. Parâmetros numéricos, prompts de IA e fluxos serão revisados trimestralmente 
+com base nos resultados reais dos clientes da Prowl. 
+2. Missão do cargo 
+Gerar resultado previsível e escalável para os clientes da Prowl por meio de campanhas de tráfego 
+pago bem estruturadas, garantindo que o investimento seja aplicado de forma inteligente, sem 
+interrupções e com otimização constante. 
+O gestor é responsável pelo número final do cliente. Se a campanha cair por saldo, se o pixel parar 
+de medir, se o criativo perder performance, o problema é dele. Não existe terceirizar resultado para 
+a plataforma, para o criativo do social media ou para o briefing do cliente. 
+3. Princípios da operação 
+Todo gestor de tráfego da Prowl opera sob estes princípios. Eles guiam decisões quando o playbook 
+não tem uma resposta específica. 
+ Princípio 1: Conta olhada todo dia 
+Conta sem olho do gestor por mais de 24 horas é falha grave. Não importa se está performando 
+bem. Cliente paga para ter alguém acompanhando. Se o gestor não tem o que fazer na conta, ele 
+estuda o nicho, observa concorrente, prepara teste novo. 
+Princípio 2: Comunicação diária com o cliente 
+Toda conta ativa recebe pelo menos uma mensagem por dia útil no grupo de WhatsApp do cliente. 
+Comunicação é via grupo, nunca individual. A mensagem precisa conter conteúdo real (ver Seção 7). 
+Cliente que sente acompanhamento, renova. 
+Princípio 3: Saldo zero é falha do gestor 
+Campanha pausada por falta de saldo ou cartão recusado, sem aviso prévio ao cliente, é considerada 
+falha grave. Os alertas do Metrifiquei e a rotina diária existem exatamente para impedir que isso 
+aconteça. 
+Princípio 4: Decisão com dado, não com sensação 
+Pausar, escalar, duplicar ou matar campanha precisa de critério numérico (ver Seção 6). Decisão por 
+sensação é proibida. Se o número não bate com o critério, abre conversa com o Head antes de 
+mexer. 
+Princípio 5: Estudo antes de subir campanha 
+Cliente novo só recebe a primeira campanha depois que o gestor entregou o Estudo de Cliente Novo 
+(ver Seção 5). Subir campanha no chute, mesmo com pressão de cliente ou de SDR, é proibido. 
+
+--- PAGE 3 ---
+PROWL MARKETING  |  Playbook Gestor de Tráfego Pago v3.0 
+Página 3 de 13 
+4. Responsabilidades e escopo 
+4.1 O gestor faz 
+• Planejamento e execução de campanhas em Meta Ads e Google Ads. 
+• Estudo de cliente novo nas primeiras 48 horas após o card cair em Cliente Entrou (Trello). 
+• Otimização diária baseada em parâmetros numéricos (pausar, escalar, duplicar, matar). 
+• Criação e teste de criativos, copy e ofertas. Imagens de apoio podem ser geradas com IA (ver 
+Seção 9). 
+• Configuração e validação de rastreamento (Pixel, API de Conversões, GTM, GA4). 
+• Monitoramento diário de saldo e cartão em todas as contas de anúncio (Meta e Google). 
+• Comunicação direta com o cliente no grupo de WhatsApp para avisos de saldo e atualizações 
+operacionais. 
+• Envio do relatório semanal toda segunda-feira a partir das 8h, e do relatório mensal todo dia 
+1 do mês. 
+• Comunicação diária com o cliente no grupo de WhatsApp (com conteúdo real, ver Seção 7). 
+• Sugestão proativa de testes, criativos e ajustes de funil. 
+4.2 O gestor não faz 
+• Criação de identidade visual avançada ou peças gráficas elaboradas (responsabilidade do 
+social media e videomaker). 
+• Produção de vídeo com câmera e equipamento profissional (responsabilidade do 
+videomaker). 
+• Definição da estratégia macro do cliente (responsabilidade do Head). 
+• Coleta inicial de acessos e onboarding (responsabilidade de Head, CS ou quem estiver 
+fazendo o onboarding na entrada). 
+• Negociação de valores, contratos ou renovação comercial (responsabilidade do 
+closer/Head). 
+Quando o gestor é chamado para assumir reunião ou contato com cliente fora do escopo, isso pode 
+acontecer, mas é exceção e não substitui as funções acima. 
+  
+
+--- PAGE 4 ---
+PROWL MARKETING  |  Playbook Gestor de Tráfego Pago v3.0 
+Página 4 de 13 
+5. Onboarding de cliente novo 
+Quando um cliente novo entra na Prowl, o fluxo é: 
+  
+Spotform (form de onboarding preenchido por Head, CS ou gestor disponível) → Make (automação) 
+→ Trello (card criado automaticamente na coluna Cliente Entrou do quadro Tráfego Pago) 
+A longo prazo, o preenchimento do Spotform será feito apenas por CS ou Head. Hoje, qualquer um 
+pode fazer. 
+Link do formulário: form.spotform.com.br/trafego-pago-prowl 
+5.1 O que o gestor recebe 
+Quando o card cai em Cliente Entrou, o gestor encontra: 
+• Informações do cliente: empresa, segmento, cidade, público, ticket médio estimado. 
+• Objetivo da campanha (mensagens, leads, vendas, visitas). 
+• Investimento mensal previsto. 
+• Acessos solicitados (BM, Conta de Anúncios Meta, Google Ads, Instagram vinculado, Google 
+Meu Negócio, pixel, site). 
+• Observações e pendências (acessos faltando, criação de e-mail clientegestao@gmail.com, 
+etc). 
+Se algum acesso essencial estiver faltando, está marcado nas observações. O gestor cobra do 
+responsável pelo onboarding antes de iniciar qualquer execução técnica. 
+5.2 Estudo de Cliente Novo (primeiras 48 horas) 
+Antes de subir qualquer campanha, o gestor entrega o Estudo de Cliente Novo, anexado como 
+Google Doc no card do Trello. Sem o estudo, a campanha não sobe. 
+  
+Conteúdo obrigatório do estudo: 
+1. Resumo do nicho em 3 linhas: quem é o público, ticket médio estimado e principal 
+sazonalidade do segmento. 
+2. 3 concorrentes diretos do cliente (busca rápida no Google e Instagram), com nome e link. 
+3. Análise de 3 anúncios da concorrência via Biblioteca de Anúncios do Meta 
+(facebook.com/ads/library), com print e observação do ângulo usado por cada um. 
+4. Hipótese inicial de campanha: qual objetivo será usado, qual público inicial, qual ângulo de 
+criativo será testado primeiro e qual orçamento diário será aplicado. 
+5.3 Configuração técnica (48 a 72 horas) 
+Com o estudo aprovado pelo Head, o gestor executa: 
+• Validação dos acessos recebidos (BM, CA Meta, Google Ads, Instagram vinculado). 
+• Instalação ou checagem do Pixel do Meta e da API de Conversões. 
+• Configuração do Google Tag Manager e do GA4 quando aplicável. 
+• Reivindicação ou checagem do Google Meu Negócio. 
+
+--- PAGE 5 ---
+PROWL MARKETING  |  Playbook Gestor de Tráfego Pago v3.0 
+Página 5 de 13 
+• Criação do e-mail clientegestao@gmail.com quando o cliente não tem conta Google Ads. 
+• Configuração de alertas no Metrifiquei para saldo Google e Meta (ver Seção 8). 
+• Cadastro do cliente no Metrifiquei com o template de relatório correto (Google pré-pago, 
+Google cartão, Meta mensagem, etc). 
+5.4 Primeira campanha 
+Com o estudo aprovado e a configuração técnica concluída, o gestor sobe a primeira campanha 
+conforme a hipótese aprovada. No mesmo dia, comunica no grupo do cliente que a campanha está 
+ativa. 
+6. Parâmetros numéricos de partida 
+Esses números são pontos de partida (benchmarks de mercado adaptados à realidade da Prowl) e 
+serão revisados trimestralmente com base nos resultados reais dos clientes. Servem para criar 
+linguagem comum entre os gestores e para guiar decisões objetivas. 
+Quando o gestor decide pausar, escalar ou matar uma campanha, a decisão precisa estar 
+amparada por um destes números. Decisão fora destes critérios precisa de validação do Head. 
+6.1 Meta Ads (campanha de mensagem para WhatsApp) 
+Métrica Saudável Ação 
+CTR (link) Acima de 1,5% Abaixo de 1%: revisar copy e 
+criativo em até 7 dias. 
+CPM Abaixo de R$ 25 Acima de R$ 40 com baixa 
+entrega: revisar segmentação. 
+Frequência Até 3,0 Acima de 3,5: trocar criativo na 
+semana. Acima de 4,0: trocar 
+imediatamente. 
+CPC Abaixo de R$ 2 Acima de R$ 3 com baixa 
+conversa: revisar criativo e 
+gancho. 
+Custo por conversa Definido por nicho Acima do dobro da média do 
+cliente: pausar conjunto e analisar. 
+ROAS (quando rastreado) Acima de 3x Abaixo de 1,5x por 7 dias: 
+reestruturar campanha. 
+  
+6.2 Google Ads (pesquisa e PMAX) 
+Métrica Saudável Ação 
+CTR (pesquisa) Acima de 5% Abaixo de 3%: revisar palavras-
+chave, anúncios e 
+correspondência. 
+
+--- PAGE 6 ---
+PROWL MARKETING  |  Playbook Gestor de Tráfego Pago v3.0 
+Página 6 de 13 
+Métrica Saudável Ação 
+CPC médio Abaixo da média do nicho Acima da média sem conversão: 
+revisar lance e qualidade do 
+anúncio. 
+Taxa de conversão Acima de 5% Abaixo de 2%: revisar página de 
+destino e palavras-chave. 
+Custo por conversão Definido por nicho Acima do dobro da média: pausar 
+grupos com pior performance. 
+Índice de qualidade 7 ou mais Abaixo de 5: revisar 
+correspondência entre palavra-
+chave, anúncio e landing page. 
+Parcela de impressões Acima de 60% Perda por orçamento: alinhar com 
+Head para aumento de verba. 
+  
+6.3 Regras gerais de decisão 
+• Escalar conjunto/grupo: aumento de 20% no orçamento por vez, no máximo a cada 3 dias, 
+quando o conjunto está abaixo do custo por conversão saudável e com volume consistente. 
+• Duplicar para teste: quando um criativo ou público está performando e o gestor quer testar 
+variação sem comprometer o original. 
+• Pausar conjunto/grupo: quando atingiu o dobro do custo por conversão da média e gastou 
+pelo menos 3x o custo por conversão saudável sem resultado. 
+• Matar anúncio individual: gasto equivalente a 3x o CPA médio sem conversão. 
+• Trocar criativo (Meta): frequência acima de 3,5 e queda visível de CTR na semana. 
+Importante: estes números são pontos de partida. Cada nicho tem sua média. Após 30 dias com o 
+cliente, o gestor define o parâmetro real daquela conta junto com o Head e atualiza no card do 
+Trello. 
+7. Comunicação com o cliente 
+7.1 Canal 
+Toda comunicação operacional acontece no grupo de WhatsApp do cliente. Nunca em mensagem 
+privada. Isso garante transparência, histórico para a equipe e protege a Prowl em qualquer cenário 
+de divergência. 
+7.2 Mensagem diária (obrigatória) 
+Todo dia útil, em todo grupo de cliente ativo, o gestor envia pelo menos uma mensagem. Não é 
+opcional. Cliente que recebe mensagem diária da Prowl renova com mais facilidade e cobra menos. 
+  
+Regra de conteúdo mínimo 
+Toda mensagem precisa conter ao menos UMA das três coisas abaixo: 
+
+--- PAGE 7 ---
+PROWL MARKETING  |  Playbook Gestor de Tráfego Pago v3.0 
+Página 7 de 13 
+5. Ação executada hoje (otimização real, criativo novo, ajuste de público, alteração de verba, 
+subida de campanha). 
+6. Dado observado hoje (queda ou alta de CPL, criativo X performando melhor que Y, alerta de 
+frequência, alerta de saldo). 
+7. Próximo passo planejado (vou testar criativo novo amanhã, vou subir campanha de 
+remarketing essa semana, vou ajustar público no fim do dia). 
+E sempre que fizer sentido, encerrar com uma pergunta ao cliente sobre o último dia (ex: como foi 
+o movimento ontem na loja, quantos contatos chegaram pelo WhatsApp, se o time conseguiu 
+atender bem). Isso abre conversa real e mostra que o gestor está olhando o resultado, não só a 
+métrica. 
+Exemplo de mensagem boa 
+"Bom dia! Subi 2 criativos novos hoje no Meta com ângulo focado no benefício de entrega rápida. 
+Vou comparar com os criativos atuais durante a semana. CPL ontem fechou em R$ 18, dentro do 
+esperado. Como foi o movimento aí ontem? Conseguiram dar conta do volume?" 
+Exemplo de mensagem ruim (proibida) 
+"Bom dia! Acompanhando a conta, está tudo certo. Qualquer coisa aviso." 
+Mensagem sem ação, dado ou plano não conta. Se o gestor não tem nada relevante para falar, é 
+sintoma de que ele não trabalhou na conta naquele dia. 
+7.3 Avisos de saldo e cartão 
+Quando o alerta do Metrifiquei dispara, o gestor envia mensagem no grupo do cliente em até 30 
+minutos, com instrução clara de recarga (Google) ou solução do pagamento (Meta). 
+  
+Template de aviso de saldo Google 
+"Olá! O saldo da conta do Google está em R$ XX. Para não pausar as campanhas, é necessário 
+recarregar pelo link da conta. Posso te orientar no passo a passo se precisar." 
+Template de aviso de pagamento Meta 
+"Olá! O pagamento do Meta está pendente (Pix/Boleto). Para não pausar as campanhas, é 
+necessário regularizar. Posso te enviar o link de pagamento agora." 
+7.4 Relatórios 
+Relatórios são gerados e enviados via Metrifiquei, com templates já configurados por cliente. O 
+gestor não monta o relatório manualmente, mas é responsável por garantir que o disparo aconteça. 
+Relatório semanal 
+• Disparo: toda segunda-feira. 
+• Início do envio: 8h da manhã. 
+• Intervalo entre disparos: mínimo de 5 minutos entre cada cliente (para evitar bloqueio do 
+número de WhatsApp pelo Meta). 
+• Ordem: definir uma ordem fixa (ex: por nicho ou por horário de funcionamento do cliente) e 
+seguir toda semana. 
+
+--- PAGE 8 ---
+PROWL MARKETING  |  Playbook Gestor de Tráfego Pago v3.0 
+Página 8 de 13 
+Relatório mensal 
+• Disparo: todo dia 1 de cada mês. 
+• Início do envio: 8h da manhã. 
+• Mesmo intervalo de 5 minutos entre clientes. 
+• Se o dia 1 cair em fim de semana ou feriado, o envio acontece no primeiro dia útil. 
+Templates atuais no Metrifiquei 
+Os templates abaixo estão salvos no Metrifiquei. Cada cliente pode ter variação. O princípio é 
+entregar as métricas principais sem sobrecarregar o cliente com informação que ele não vai 
+entender. 
+  
+Template Google (com saldo pré-pago): 
+Segue Relatório do Google 📊 Relatório de Desempenho: <CA> 📅 Período: <DATA> 💸 Valor investido Total: 
+<INV> 🖱️ Cliques: <CLICKS> 💸 Custo médio por clique: <AVG_CPC> 📊 Conversões: <ALL_CONVERSIONS> 📲 
+Contatos (ligações, WhatsApp e Instagram): <CONTACT> 🚗 Rotas: <GET_DIRECTIONS> 💸 Custo médio por 
+conversão: <COST_PER_CONVERSION> 💵 SALDO RESTANTE: <SALDO> 
+Quando o pagamento é via cartão, a linha de SALDO RESTANTE é removida. 
+  
+Template Meta (campanha de mensagem): 
+Olá, tudo bom? Segue o relatório do Meta com os resultados do período. 📊 Relatório de Desempenho: <CA> 
+📅 Período: <DATA> 💸 Valor investido: R$ <INV> 📲 WhatsApp direto: <MSG> 💵 Média de custo por 
+conversa: <CMSG> 🖨️ Impressões: <IMP> 🪙 CPM: R$ <CPM> 👀 Alcance: <ALCAN> 📷 Visitas no Instagram: 
+<CLICKS_ALL> 🎬 Pessoas que assistiram +25% do vídeo: <VIEW_25> 🖱️ CPC: <CPC> 🔁 Frequência: 
+<FREQUENCIA> 
+8. Saldo, cartão e alertas 
+Nenhuma campanha da Prowl pode parar por falta de saldo ou cartão recusado sem aviso prévio ao 
+cliente. Esta seção define o sistema que impede isso de acontecer. 
+8.1 Configuração de alertas no Metrifiquei 
+Assim que o cliente é cadastrado no Metrifiquei (ainda no onboarding técnico), o gestor configura 
+alertas de saldo. 
+  
+Regras de alerta 
+• Horários: 9h, 12h e 15h (3 alertas separados por cliente, por plataforma). 
+• Dias: segunda a sexta-feira (apenas dias úteis). 
+• Inativar após envio: NÃO (o alerta deve continuar disparando até o problema ser resolvido). 
+• Receber alerta por e-mail: NÃO (o canal principal é o painel do Metrifiquei e o WhatsApp 
+interno da Prowl). 
+Como o Metrifiquei não permite múltiplos horários em um único alerta, o gestor cria 3 alertas 
+separados para cada cliente em cada plataforma. Cliente com Google e Meta = 6 alertas 
+configurados. 
+
+--- PAGE 9 ---
+PROWL MARKETING  |  Playbook Gestor de Tráfego Pago v3.0 
+Página 9 de 13 
+8.2 Quando configurar 
+Os alertas são configurados imediatamente após a campanha entrar no ar. Não existe cenário de 
+campanha ativa sem alerta configurado. Vale tanto para conta nova quanto para conta antiga que 
+ainda não tinha alerta. 
+8.3 Fluxo quando o alerta dispara 
+8. Gestor recebe o alerta (painel do Metrifiquei e/ou notificação configurada). 
+9. Em até 30 minutos: envia mensagem no grupo de WhatsApp do cliente com o template 
+apropriado (ver Seção 7.3). 
+10. Registra a ação no card do Trello do cliente (etiqueta ou comentário com data: 'Saldo 
+avisado DD/MM'). 
+11. Se o cliente não responder em 4 horas, escalar ao Head no grupo interno da Prowl. 
+12. Acompanhar até a recarga/pagamento ser confirmado e a campanha voltar ao normal. 
+8.4 Conferência diária independente do alerta 
+Saldos e status de campanha (ativa/pausada) precisam ser conferidos visualmente pelo gestor todos 
+os dias úteis, mesmo sem alerta disparado. Falha do Metrifiquei ou problema fora do horário do 
+alerta não pode demorar 2 ou 3 dias para ser descoberto. 
+9. Uso de IA na rotina 
+IA é ferramenta de produtividade e raciocínio. Não é substituto do gestor. O gestor continua sendo 
+responsável por validar tudo que sai da IA antes de aplicar na conta do cliente. 
+9.1 Para que usar 
+• Gerar variações de copy para teste. 
+• Gerar ângulos de criativo (não a peça final, apenas o conceito). 
+• Gerar imagens de apoio para anúncios via ChatGPT (a qualidade atual atende boa parte dos 
+casos). 
+• Analisar prints de campanha e sugerir hipóteses de otimização. 
+• Analisar concorrentes a partir de prints da Biblioteca de Anúncios. 
+• Estudar nicho e tirar dúvidas rápidas sobre segmento do cliente. 
+9.2 Para que NÃO usar 
+• Decisão final de pausar, escalar ou matar campanha (a decisão é do gestor, baseada nos 
+parâmetros da Seção 6). 
+• Resposta direta ao cliente sem revisão do gestor. 
+• Substituir o estudo de cliente novo (a IA apoia, mas o gestor precisa olhar e validar). 
+9.3 Prompts prontos 
+Os prompts abaixo são templates iniciais. Cada gestor pode adaptar conforme o nicho do cliente. 
+Resultados ruins de IA quase sempre são resultado de prompt ruim. 
+Prompt 1: gerar 5 ângulos de criativo 
+
+--- PAGE 10 ---
+PROWL MARKETING  |  Playbook Gestor de Tráfego Pago v3.0 
+Página 10 de 13 
+"Sou gestor de tráfego de uma agência. Meu cliente é uma [TIPO DE NEGÓCIO] em [CIDADE], que vende 
+[PRODUTO/SERVIÇO] para [PÚBLICO]. O diferencial principal do cliente é [DIFERENCIAL]. Me gere 5 ângulos 
+diferentes de criativo para anúncio no Meta (Reels e estático), cada um com: gancho (primeiros 3 segundos ou 
+primeira linha do texto), promessa central e CTA. Foco em conversa por WhatsApp." 
+Prompt 2: analisar print de campanha 
+"Sou gestor de tráfego. Analise este print do Gerenciador de Anúncios do Meta. Me fale: (1) quais conjuntos 
+estão performando bem e por quê, com base nos números visíveis; (2) quais têm sinal de alerta (frequência 
+alta, CTR baixo, CPC alto, custo por conversa fora do padrão); (3) que ação você sugere para os próximos 7 
+dias. Considere meus parâmetros: CTR saudável acima de 1,5%, frequência até 3, CPC abaixo de R$ 2." 
+Prompt 3: analisar concorrente 
+"Analise estes 3 prints de anúncios do concorrente [NOME] no nicho [NICHO]. Me fale: (1) qual ângulo cada um 
+está usando (preço, prova social, urgência, dor, benefício); (2) qual deles parece estar há mais tempo no ar 
+(sinal de que está performando); (3) que ângulo o meu cliente poderia testar como contra-ataque para se 
+diferenciar." 
+Prompt 4: gerar copy para teste 
+"Escreva 3 variações de copy para anúncio de Meta de [TIPO DE NEGÓCIO] em [CIDADE]. Cada copy precisa ter: 
+gancho na primeira linha (sem emoticon), corpo de 3 a 5 linhas, CTA direto com urgência. Foco em conversa 
+por WhatsApp. Não usar travessão. Não usar emoticon para representar característica ou serviço. Português 
+do Brasil com acentuação correta." 
+Prompt 5: estudar nicho rápido 
+"Me explique em 5 tópicos curtos o que um gestor de tráfego pago precisa saber antes de subir campanha para 
+[NICHO] em [CIDADE]: (1) perfil típico do público; (2) sazonalidade do segmento; (3) ângulos de comunicação 
+que costumam funcionar; (4) objeções mais comuns que o público tem antes de comprar; (5) erro mais comum 
+que agências cometem nesse nicho." 
+10. Rotina de trabalho 
+Esta é a sequência operacional do gestor. Não é sugestão. É a ordem do dia. 
+10.1 Rotina diária (segunda a sexta, a partir das 9h) 
+Bloco 1: abertura (9h às 9h30) 
+13. Abrir Metrifiquei e checar todos os alertas de saldo das últimas 24 horas (Google e Meta). 
+14. Para cada cliente com alerta ativo: enviar mensagem no grupo do cliente em até 30 minutos. 
+15. Abrir o Trello e revisar comentários, etiquetas ou pendências adicionadas pelo Head ou pelo 
+CS desde o dia anterior. 
+Bloco 2: conferência das contas (9h30 às 11h) 
+Para cada cliente ativo, abrir a conta de anúncios e checar: 
+• Status: todas as campanhas que deveriam estar ativas estão de fato ativas? 
+• Saldo (Google) ou método de pagamento (Meta): tudo regular? 
+• Métricas das últimas 24 horas dentro do parâmetro saudável (Seção 6)? 
+• Algum criativo perdendo performance (CTR caindo, frequência subindo)? 
+• Rastreamento funcionando (Pixel, API, Tags)? 
+Bloco 3: ação e otimização (11h às 13h) 
+
+--- PAGE 11 ---
+PROWL MARKETING  |  Playbook Gestor de Tráfego Pago v3.0 
+Página 11 de 13 
+• Pausar conjuntos ou grupos que atingiram critério de pausa. 
+• Escalar conjuntos que estão performando. 
+• Subir ou solicitar criativos novos quando necessário. 
+• Testar novos públicos, palavras-chave ou ofertas conforme planejamento da semana. 
+Bloco 4: comunicação com clientes (14h às 16h) 
+• Enviar a mensagem diária no grupo de cada cliente ativo (seguindo a regra de conteúdo 
+mínimo da Seção 7.2). 
+• Responder dúvidas pendentes dos clientes. 
+• Quando fizer sentido, perguntar como foi o dia anterior do cliente (movimento, 
+atendimento, volume de contatos). 
+Bloco 5: estudo e preparação (16h às 18h) 
+• Para clientes novos: avançar no Estudo de Cliente Novo. 
+• Para clientes ativos: pesquisa de concorrente, ideação de criativo, leitura de novidades de 
+plataforma. 
+• Última conferência rápida de saldo e status de campanha antes de encerrar o expediente. 
+10.2 Rotina semanal 
+Segunda-feira 
+• 8h em diante: disparo do relatório semanal de cada cliente no Metrifiquei (intervalo de 5 
+minutos entre disparos). 
+• Revisão geral de todas as contas após o disparo dos relatórios. 
+• Planejamento dos testes da semana (criativos, públicos, ajustes). 
+Ao longo da semana 
+• Subir os testes planejados. 
+• Acompanhar performance dos testes e registrar observações no card do Trello de cada 
+cliente. 
+Sexta-feira 
+• Fechamento da semana: revisar o que foi testado, o que funcionou, o que não funcionou. 
+• Deixar a semana seguinte planejada antes de encerrar o expediente. 
+• Conferir se todas as contas possuem saldos para não parem até segunda-feira. 
+10.3 Rotina mensal 
+• Dia 1: disparo do relatório mensal no Metrifiquei a partir das 8h (intervalo de 5 minutos 
+entre clientes). Se dia 1 cair em fim de semana ou feriado, envio no primeiro dia útil. 
+• Reunião com o Head (ou alinhamento por mensagem, conforme combinado) para definir 
+estratégia do próximo ciclo de cada cliente. 
+• Atualização de parâmetros numéricos no card do Trello de cada cliente (CPL real, frequência 
+média, CTR médio do mês). 
+• Revisão dos alertas do Metrifiquei: todos os clientes ativos com alertas configurados? 
+
+--- PAGE 12 ---
+PROWL MARKETING  |  Playbook Gestor de Tráfego Pago v3.0 
+Página 12 de 13 
+11. Padrão de qualidade 
+Estes são os critérios objetivos pelos quais o trabalho do gestor é avaliado. Estão escritos de forma 
+que qualquer um (Head, gestor, CS) consegue dizer se foi cumprido ou não. 
+  
+Critério Como avaliar 
+Campanha ativa todos os dias Nenhuma campanha pausada por saldo, cartão ou 
+erro sem aviso prévio ao cliente. 
+Comunicação diária com cliente Histórico do grupo do WhatsApp mostra mensagem 
+do gestor em todo dia útil, com conteúdo dentro da 
+regra (ação, dado ou plano). 
+Relatórios entregues no prazo Relatório semanal enviado toda segunda a partir das 
+8h. Relatório mensal enviado dia 1 a partir das 8h. 
+Estudo de cliente novo Google Doc anexado no card do Trello em até 48h 
+após o card cair em Cliente Entrou, com os 4 itens 
+obrigatórios. 
+Decisão amparada por número Toda pausa, escala ou alteração de verba registrada 
+no card do Trello com o número que justificou a 
+decisão. 
+Alertas configurados Todo cliente ativo com 3 alertas (9h, 12h, 15h) 
+configurados no Metrifiquei para Google e Meta. 
+Rastreamento funcionando Pixel, API de Conversões e GTM/GA4 (quando 
+aplicável) ativos e medindo eventos corretamente. 
+Anúncios sem reprovação ativa Nenhum anúncio reprovado por política sem ação do 
+gestor em até 24h. 
+ 
+12. Escalada de problemas 
+Quando algo sai do esperado, existe ordem para resolver. Não escalar tudo direto para o Head, mas 
+também não esconder problema. 
+  
+Situação O que o gestor faz Quando escalar ao Head 
+Pixel, Tag ou API com erro Corrigir imediatamente. Se não conseguir corrigir em até 
+24h. 
+Campanha ou conta bloqueada Tentar resolver pelo suporte da 
+plataforma. 
+Se o suporte não responder em 
+24h ou se a recusa for definitiva. 
+Cliente pedindo mudança 
+operacional 
+Executar se for ajuste técnico 
+simples (criativo, copy, ajuste de 
+público). 
+Se envolver decisão estratégica, 
+alteração de verba ou mudança de 
+objetivo. 
+Resultados abaixo da meta Registrar causas possíveis no card 
+do Trello. 
+Apresentar ao Head com 2 a 3 
+sugestões de correção dentro de 
+48h. 
+
+--- PAGE 13 ---
+PROWL MARKETING  |  Playbook Gestor de Tráfego Pago v3.0 
+Página 13 de 13 
+Situação O que o gestor faz Quando escalar ao Head 
+Saldo zerado sem resposta do 
+cliente 
+Avisar no grupo. Aguardar 4h. Se cliente não responder em 4h 
+após o aviso. 
+Cliente reclamando do serviço Responder com transparência no 
+grupo. Não esconder do Head. 
+Sempre. Toda reclamação 
+relevante é comunicada ao Head 
+no mesmo dia. 
+ 
+13. Ferramentas utilizadas 
+• Meta Business Suite / Ads Manager - criação e gestão de campanhas no Facebook e 
+Instagram. 
+• Google Ads - campanhas de pesquisa, display, shopping e Performance Max. 
+• Google Tag Manager - configuração de tags e eventos de conversão. 
+• Google Analytics 4 (GA4) - acompanhamento de tráfego e conversões no site. 
+• Meta Pixel + API de Conversões - rastreamento de eventos do Meta. 
+• Metrifiquei - geração e disparo automático de relatórios semanais e mensais, alertas de 
+saldo. Site: metrifiquei.com.br 
+• Trello - quadros de gestão de clientes (Tráfego Pago, GBP Setup, GBP Mensal). Card do 
+cliente é o ponto central de informação. 
+• Spotform - formulário de onboarding (form.spotform.com.br/trafego-pago-prowl). 
+• Make - automação que conecta Spotform ao Trello (entrada do cliente). 
+• ChatGPT / Claude / Gemini - apoio em copy, análise, geração de imagem e estudo de nicho 
+(ver Seção 9). 
+• Biblioteca de Anúncios do Meta - facebook.com/ads/library, para análise de concorrente. 
+• WhatsApp Business - comunicação operacional no grupo do cliente. 
+• Google Drive - documentos do cliente, Estudo de Cliente Novo, históricos. 
+ 
+14. Encerramento 
+Este playbook é a fonte única do padrão de execução da função de Gestor de Tráfego Pago da 
+PROWL MARKETING. Qualquer mudança nos critérios numéricos, na rotina ou nos templates passa 
+pelo Head e por revisão formal deste documento. 
+Gestor que executa o playbook entrega resultado consistente. Cliente que recebe resultado 
+consistente renova. Renovação é o que mantém a Prowl crescendo. 
+  
+PROWL MARKETING 
+prowl.com.br 
+Brasília, DF | JK Shopping 

@@ -1,6 +1,6 @@
 import assert from "node:assert/strict";
 import { test } from "node:test";
-import { calendarioDaReservaAindaConfigurado, conciliarReserva, horarioConfirmadoGoogle,
+import { calendarioDaReservaAindaConfigurado, conciliarReserva, confirmarEventoDaReserva, horarioConfirmadoGoogle,
   selecionarReservaExterna } from "../lib/agenda/conciliacao.ts";
 import { descricaoDaReuniao } from "../lib/agenda/descricao-reuniao.ts";
 import { CriacaoGoogleRecusada, rejeicaoDefinitivaDaCriacao } from "../lib/agenda/falhas-criacao.ts";
@@ -70,12 +70,37 @@ test("reserva da página pública só entra com título, evento, participante e 
   const comHtml = selecionarReservaExterna([{ ...eventoExterno,
     descricao: "<b>CNPJ do negócio atendido</b>: CNPJ&nbsp;00.000.000/0001-91" }], "agenda-v2g", [candidato]);
   assert.equal(comHtml.status, "encontrada");
+  const comPrefixoLegado = { ...eventoExterno, descricao: "CNPJ do negócio atendido: CNPJ00.000.000/0001-91" };
+  assert.equal(selecionarReservaExterna([comPrefixoLegado], "agenda-v2g", [candidato]).status, "encontrada");
+  const alfanumerico = { ...candidato, cnpj: "00ABC34501DE56" };
+  const comLetras = { ...eventoExterno, descricao: "CNPJ do negócio atendido: 00.abc.345/01de-56" };
+  assert.equal(selecionarReservaExterna([comLetras], "agenda-v2g", [alfanumerico]).status, "encontrada");
+  assert.equal(selecionarReservaExterna([{ ...comLetras, descricao: `${comLetras.descricao}@` }],
+    "agenda-v2g", [alfanumerico]).status, "ausente");
 });
 
 test("sem evento externo confirmado a reunião permanece pendente", () => {
   assert.deepEqual(selecionarReservaExterna([], "agenda-v2g", [candidato]), { status: "ausente" });
   assert.deepEqual(selecionarReservaExterna([{ ...eventoExterno, status: "cancelled" }], "agenda-v2g", [candidato]), { status: "ausente" });
   assert.deepEqual(selecionarReservaExterna([{ ...eventoExterno, resumo: "Outro compromisso" }], "agenda-v2g", [candidato]), { status: "ausente" });
+});
+
+test("releitura externa confere o pedido gravado e recusa outro negócio com o mesmo e-mail", () => {
+  const atual = { ...eventoExterno, businessId: null };
+  const reserva = { calendarId: "agenda-v2g", eventId: atual.id,
+    businessId: candidato.businessId, orderId: candidato.orderId, status: "confirmed" };
+  const novoPedido = { ...candidato, orderId: "pedido-novo" };
+  const outroAnunciante = { ...candidato, businessId: "outro-negocio", orderId: "outro-pedido", cnpj: "11222333000181" };
+  assert.equal(confirmarEventoDaReserva(atual, reserva, [novoPedido, candidato]).origem, "externa");
+  assert.equal(confirmarEventoDaReserva(atual, reserva, [candidato, outroAnunciante]).origem, "externa");
+  assert.equal(confirmarEventoDaReserva(atual, reserva, [novoPedido]), null);
+  assert.equal(confirmarEventoDaReserva(atual, reserva, [{ ...candidato, businessId: "outro-negocio" }]), null);
+  assert.equal(confirmarEventoDaReserva(atual, reserva, [candidato, { ...candidato, businessId: "outro-negocio" }]), null);
+  assert.equal(confirmarEventoDaReserva(atual, reserva, [{ ...candidato, cnpj: "11222333000181" }]), null);
+  assert.equal(confirmarEventoDaReserva({ ...atual, id: "outro-evento" }, reserva, [candidato]), null);
+  assert.equal(confirmarEventoDaReserva({ ...atual, businessId: "outro-negocio" }, reserva, [candidato]), null);
+  assert.equal(confirmarEventoDaReserva(atual, { ...reserva, status: "pending" }, [candidato]), null);
+  assert.equal(confirmarEventoDaReserva({ ...atual, businessId: candidato.businessId }, { ...reserva, status: "pending" }, []).origem, "propria");
 });
 
 test("duplicidade externa ou dois negócios compatíveis exigem revisão e não liberam nova reserva", () => {

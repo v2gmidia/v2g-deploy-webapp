@@ -1,0 +1,3516 @@
+{
+  "teamId": "team_sEnWVgpk9PlXLZwMQmd4sv3O",
+  "requestBody": {
+    "name": "v2g-webapp-qa",
+    "project": "prj_1IAiggJ2vbiT2h4kmbTW3UZIAStn",
+    "target": "production",
+    "files": [
+      {
+        "file": "app/(fluxo)/aprovar/page.tsx",
+        "sha": "a7988e0e04444aafb41ce02d4cf729863ddcd1a5",
+        "size": 14617
+      },
+      {
+        "file": "app/(fluxo)/conectar/escolher/Formulario.tsx",
+        "sha": "ffc89110a7db68f64db1769f0d42485cc81cd5fb",
+        "size": 7021
+      },
+      {
+        "file": "app/(fluxo)/conectar/escolher/actions.ts",
+        "sha": "aa9a4d3cee7d4241907a2040c0444b8570525d95",
+        "size": 5868
+      },
+      {
+        "file": "app/(fluxo)/conectar/escolher/page.tsx",
+        "sha": "837e212a9f455d18ecd1de9e956d72fea46d5188",
+        "size": 8344
+      },
+      {
+        "file": "app/(fluxo)/conectar/page.tsx",
+        "sha": "d0fca08202251f66707908d7004917dd2f25f2bf",
+        "size": 7928
+      },
+      {
+        "file": "app/(fluxo)/expectativas/Combinados.tsx",
+        "sha": "b57b9a7d210bac75ccd62d9be6bb5c7005825ec2",
+        "size": 3540
+      },
+      {
+        "file": "app/(fluxo)/expectativas/page.tsx",
+        "sha": "e38400b47b447f1d09f4e450d5d2a7139f0fd893",
+        "size": 954
+      },
+      {
+        "file": "app/(fluxo)/expectativas/passos.tsx",
+        "sha": "9fb98992d06f48e4a2e676456b63133bbf8b44dd",
+        "size": 4195
+      },
+      {
+        "file": "app/(fluxo)/layout.tsx",
+        "sha": "4d5a0eea8cab56cefecd5befbd21179bad4cea1a",
+        "size": 3414
+      },
+      {
+        "file": "app/(fluxo)/loading.tsx",
+        "sha": "ee04421eefe7e727748003a207f34373a576bd9c",
+        "size": 607
+      },
+      {
+        "file": "app/(fluxo)/onboarding/AnexosDaConversa.tsx",
+        "sha": "7c5e157c57d04781df57ae1f2a0b05b440ac9849",
+        "size": 3109
+      },
+      {
+        "file": "app/(fluxo)/onboarding/Chat.tsx",
+        "sha": "af196bee1594b9986461eb85a09cdfe2afdb83ac",
+        "size": 20357
+      },
+      {
+        "file": "app/(fluxo)/onboarding/ChatConversa.module.css",
+        "sha": "867ab6363bc48cdaa2ebab748aa976a941ca3053",
+        "size": 10989
+      },
+      {
+        "file": "app/(fluxo)/onboarding/OnboardingNovo.module.css",
+        "sha": "c53c985f0a6f084c1f65c74b2d010e00642e650f",
+        "size": 4638
+      },
+      {
+        "file": "app/(fluxo)/onboarding/RespostaPorVoz.tsx",
+        "sha": "b97a894082ed8b461df7410079eb5ce91e3d0b11",
+        "size": 9924
+      },
+      {
+        "file": "app/(fluxo)/onboarding/Trilha.tsx",
+        "sha": "2120cfc813234ca3b5170406744328129def1e86",
+        "size": 6672
+      },
+      {
+        "file": "app/(fluxo)/onboarding/actions.ts",
+        "sha": "b6095691c4d63a5ebeb2a9e7e473b35273c166d7",
+        "size": 18337
+      },
+      {
+        "file": "app/(fluxo)/onboarding/concluido/AgendaExterna.tsx",
+        "sha": "a0dfedb83301a9e2bd10b31fe034bef51b966af9",
+        "size": 2924
+      },
+      {
+        "file": "app/(fluxo)/onboarding/concluido/AgendaPropria.module.css",
+        "sha": "457c501647eba9928fbec03646b1b34f1e7aa8c9",
+        "size": 1721
+      },
+      {
+        "file": "app/(fluxo)/onboarding/concluido/AgendaPropria.tsx",
+        "sha": "c00ad92194b18d9b42aed74b2e219963a10fc21c",
+        "size": 6330
+      },
+      {
+        "file": "app/(fluxo)/onboarding/concluido/Conclusao.module.css",
+        "sha": "bfabda109812e27cbfa029f082a5818cddb912cd",
+        "size": 3641
+      },
+      {
+        "file": "app/(fluxo)/onboarding/concluido/Conclusao.tsx",
+        "sha": "2918d5b58d2133a3e46fec180f870792ad6fc804",
+        "size": 2839
+      },
+      {
+        "file": "app/(fluxo)/onboarding/concluido/agenda-actions.ts",
+        "sha": "b96e8907d6636605bd3fcf4fd55f94177c85e51e",
+        "size": 16889
+      },
+      {
+        "file": "app/(fluxo)/onboarding/concluido/page.tsx",
+        "sha": "795109885d331f50a3f404d5a33e4bbd29c62fad",
+        "size": 1711
+      },
+      {
+        "file": "app/(fluxo)/onboarding/contas/Contas.tsx",
+        "sha": "b9530c3e6b279ff54252dc5cd2114a1538ed280c",
+        "size": 23594
+      },
+      {
+        "file": "app/(fluxo)/onboarding/contas/ReferenciaDePreco.tsx",
+        "sha": "91d17e94879cd0076719aa5e8a140047855b47a3",
+        "size": 3065
+      },
+      {
+        "file": "app/(fluxo)/onboarding/contas/actions.ts",
+        "sha": "3a2696565a11cf56878f5ef8a1e28438aa1bf4c2",
+        "size": 21464
+      },
+      {
+        "file": "app/(fluxo)/onboarding/contas/page.tsx",
+        "sha": "31efe69b4bf93c717de1f8cac20e5d487997f6cd",
+        "size": 2593
+      },
+      {
+        "file": "app/(fluxo)/onboarding/contas/referencia-actions.ts",
+        "sha": "1de5f24c175177335bc5281248565069fd681f21",
+        "size": 3161
+      },
+      {
+        "file": "app/(fluxo)/onboarding/contas/referencia-preco.css",
+        "sha": "b607680770f169f9e9e608ad359870d3084c7e09",
+        "size": 1339
+      },
+      {
+        "file": "app/(fluxo)/onboarding/contas/regras.ts",
+        "sha": "a23474141f6920aed157b04de357ae6e331fe2d3",
+        "size": 4432
+      },
+      {
+        "file": "app/(fluxo)/onboarding/layout.tsx",
+        "sha": "6e6193e6f3e17aac90a93af10e66b06d8e720020",
+        "size": 764
+      },
+      {
+        "file": "app/(fluxo)/onboarding/loading.tsx",
+        "sha": "e9da88d13b7bc6259c22371a2372214ad31a1f63",
+        "size": 973
+      },
+      {
+        "file": "app/(fluxo)/onboarding/marca/GuiaDaMarca.tsx",
+        "sha": "f1ac255b2371f30931dc9446dbfab08fb1c48496",
+        "size": 2778
+      },
+      {
+        "file": "app/(fluxo)/onboarding/marca/LogoDaMarca.tsx",
+        "sha": "e7e38a0854aa673aab26ef59fcc34b9ff6c73d5f",
+        "size": 3858
+      },
+      {
+        "file": "app/(fluxo)/onboarding/marca/Marca.module.css",
+        "sha": "8e1cf246b9d8c54d699743c9a3ba19459ca21842",
+        "size": 5208
+      },
+      {
+        "file": "app/(fluxo)/onboarding/marca/Marca.tsx",
+        "sha": "4ba580269c6c5e89a22989e618d0e1ffb2b5fbe6",
+        "size": 16804
+      },
+      {
+        "file": "app/(fluxo)/onboarding/marca/VariacoesDaMarca.tsx",
+        "sha": "13c3f7fe36f0c09973603511c89ecd9e67c35bdc",
+        "size": 5885
+      },
+      {
+        "file": "app/(fluxo)/onboarding/marca/actions.ts",
+        "sha": "357b1757989ddfb574173a10b33a255507d16711",
+        "size": 9720
+      },
+      {
+        "file": "app/(fluxo)/onboarding/marca/guia-actions.ts",
+        "sha": "2b752834238589b05b561e0b4de46c870ae1eafd",
+        "size": 5740
+      },
+      {
+        "file": "app/(fluxo)/onboarding/marca/page.tsx",
+        "sha": "8a07515c7e9a1ef8b2f8f3231e9e79c7adc4b908",
+        "size": 1923
+      },
+      {
+        "file": "app/(fluxo)/onboarding/marca/variacoes-actions.ts",
+        "sha": "3edd235c9e985544c9f5d0a757cc73f6c375e3f8",
+        "size": 8302
+      },
+      {
+        "file": "app/(fluxo)/onboarding/onboarding-editorial.css",
+        "sha": "ef0407a62e6e30041b99bad2bd63027340cab5b1",
+        "size": 6877
+      },
+      {
+        "file": "app/(fluxo)/onboarding/page.tsx",
+        "sha": "5f162bc426aefc86487f85f2b33ec5243db0bf7d",
+        "size": 4552
+      },
+      {
+        "file": "app/(fluxo)/onboarding/perguntas.ts",
+        "sha": "5543b2f24aa0e5b5fd3e080badd79c07c35b023f",
+        "size": 13705
+      },
+      {
+        "file": "app/(fluxo)/onboarding/tempo-da-operacao.ts",
+        "sha": "9692336c02358646de17679b251ffe5709500d9e",
+        "size": 1261
+      },
+      {
+        "file": "app/(fluxo)/reprovado/page.tsx",
+        "sha": "f437558c61d6ca4b28ba291f1d9d6e8f9220740a",
+        "size": 6683
+      },
+      {
+        "file": "app/(fluxo)/sem-instagram/page.tsx",
+        "sha": "8307a86a8cf6325b0fb9302a37a0820ac9e32336",
+        "size": 5005
+      },
+      {
+        "file": "app/(fluxo)/verba/FormVerba.tsx",
+        "sha": "1f85619cf05d334e2320294d54eae25417cc0c75",
+        "size": 3251
+      },
+      {
+        "file": "app/(fluxo)/verba/actions.ts",
+        "sha": "2ae302b8c8fd26425ec2e9c97254c097042c8629",
+        "size": 7612
+      },
+      {
+        "file": "app/(fluxo)/verba/page.tsx",
+        "sha": "6d4b97ffc9b91d74c9d955708731cb85a38bdb74",
+        "size": 14663
+      },
+      {
+        "file": "app/(fluxo)/verba/verba-editorial.css",
+        "sha": "5b09a113d41ed46a7f5a87c9ec8fed30c699a1f6",
+        "size": 3446
+      },
+      {
+        "file": "app/(fluxo)/whatsapp-business/page.tsx",
+        "sha": "ad36883697b5099cc6987350e063e13ba01baae7",
+        "size": 5821
+      },
+      {
+        "file": "app/(internal)/revops/Formularios.tsx",
+        "sha": "03c652e19067b31829cf1a10e617e4e28e8535d3",
+        "size": 6831
+      },
+      {
+        "file": "app/(internal)/revops/TelaRevOps.tsx",
+        "sha": "2fb1cc9fcde8fd4149a91d51379c018dd4d035c4",
+        "size": 7317
+      },
+      {
+        "file": "app/(internal)/revops/actions.ts",
+        "sha": "0c5ba19b48a2325aaa73d04afa17939754162ff1",
+        "size": 6167
+      },
+      {
+        "file": "app/(internal)/revops/layout.tsx",
+        "sha": "b5b96ad1f7514b569c15f8cf284d68fa15ff1de5",
+        "size": 979
+      },
+      {
+        "file": "app/(internal)/revops/page.tsx",
+        "sha": "fd43ed276bab5c29a1cd0975262c9fcf67349c49",
+        "size": 945
+      },
+      {
+        "file": "app/(protected)/actions.ts",
+        "sha": "8c20ade64613add186cac7c1781ac518c41d9d80",
+        "size": 583
+      },
+      {
+        "file": "app/(protected)/agencia/actions.ts",
+        "sha": "c023f85bbbce75faa597b08850beb3166902569f",
+        "size": 3030
+      },
+      {
+        "file": "app/(protected)/alertas/AbasDeAvisos.tsx",
+        "sha": "e0a26684c58bae0de96128b4842ac18d0b7887b6",
+        "size": 1319
+      },
+      {
+        "file": "app/(protected)/alertas/page.tsx",
+        "sha": "9ae2d5ee066b0d7df4892c2dd1d3fe52cd16fb9b",
+        "size": 13587
+      },
+      {
+        "file": "app/(protected)/anuncios/AnunciosMeta.tsx",
+        "sha": "8010a37e5a44a83a7c0f6c423393c7cf8e530672",
+        "size": 7520
+      },
+      {
+        "file": "app/(protected)/anuncios/AtualizacaoDaConsulta.tsx",
+        "sha": "f22573ac843c1d012ac49f1b65f463761cbecd90",
+        "size": 2974
+      },
+      {
+        "file": "app/(protected)/anuncios/HistoricoSemRodadas.tsx",
+        "sha": "848c72fd48e2e26aadf10b6d4700cb7e1ab5049d",
+        "size": 485
+      },
+      {
+        "file": "app/(protected)/anuncios/PainelDeAnuncios.tsx",
+        "sha": "aebc84aa340ef52d52c8961452355ffacf516320",
+        "size": 4550
+      },
+      {
+        "file": "app/(protected)/anuncios/anuncios-meta.module.css",
+        "sha": "f297bd685e764e77a7f0e2d3afd1521b05c4264b",
+        "size": 1990
+      },
+      {
+        "file": "app/(protected)/anuncios/loading.tsx",
+        "sha": "ade7bc675a8b055c0a7d79e158de3206b9dff4ac",
+        "size": 2871
+      },
+      {
+        "file": "app/(protected)/anuncios/page.tsx",
+        "sha": "fa9348596452d772c01ac4c9f44d9b3c3a30bcdc",
+        "size": 38944
+      },
+      {
+        "file": "app/(protected)/ativar-campanha/AcoesDaCampanha.tsx",
+        "sha": "51feb3ab9ffe620799bca3570c9dcb637809e6d5",
+        "size": 7834
+      },
+      {
+        "file": "app/(protected)/ativar-campanha/[execucao]/page.tsx",
+        "sha": "77e1c8f644a0a6a9ca455e924b84d87ffdd565d8",
+        "size": 8444
+      },
+      {
+        "file": "app/(protected)/ativar-campanha/actions.ts",
+        "sha": "e060c32c49e4b587261d2703f11fd60841748b39",
+        "size": 17821
+      },
+      {
+        "file": "app/(protected)/ativar-campanha/page.tsx",
+        "sha": "20a99c76e63a45d0273256e68d2f89edb89fbe59",
+        "size": 8698
+      },
+      {
+        "file": "app/(protected)/campanhas/page.tsx",
+        "sha": "ef7c4f21e61b70e0677451cc04d3490875b24955",
+        "size": 689
+      },
+      {
+        "file": "app/(protected)/conta/Formularios.tsx",
+        "sha": "a82abc74a2f2ecc5624b2ed2249522a8532dce61",
+        "size": 2475
+      },
+      {
+        "file": "app/(protected)/conta/Identidade.tsx",
+        "sha": "b8cde68e0afa626e099ca6e634a8188ca9efeda7",
+        "size": 7843
+      },
+      {
+        "file": "app/(protected)/conta/SeletorDeTema.tsx",
+        "sha": "68f51e3291d731ba88e7e31d0d4d900df9b1000b",
+        "size": 3089
+      },
+      {
+        "file": "app/(protected)/conta/TrocarPagina.tsx",
+        "sha": "ca2a87eb636853b81cc1661b17073410e6d63f2f",
+        "size": 4024
+      },
+      {
+        "file": "app/(protected)/conta/actions.ts",
+        "sha": "4e036b21adb1ec0759d806fe1d4cff868ff80d40",
+        "size": 6754
+      },
+      {
+        "file": "app/(protected)/conta/declaracao.ts",
+        "sha": "e0d0e63c5d73035ffaa3bc9b2b6572f71d8d506b",
+        "size": 1275
+      },
+      {
+        "file": "app/(protected)/conta/identidade-actions.ts",
+        "sha": "cc3d3751a629d405158e6db418c390b839d3bb8f",
+        "size": 3165
+      },
+      {
+        "file": "app/(protected)/conta/page.tsx",
+        "sha": "4ff4b8f5ae5871fae5762e90ec96ae0f1008e302",
+        "size": 24852
+      },
+      {
+        "file": "app/(protected)/conta/tema-actions.ts",
+        "sha": "92dc2826d20119d13c32a026de674b5bb7db4ca2",
+        "size": 1543
+      },
+      {
+        "file": "app/(protected)/criativos/Amostra.tsx",
+        "sha": "9657209c5d904c9773111dd0f859f3f1a5978f16",
+        "size": 4577
+      },
+      {
+        "file": "app/(protected)/criativos/Analisar.tsx",
+        "sha": "73ccbdef9d7a9efff751a7e4710aba54a496249f",
+        "size": 16019
+      },
+      {
+        "file": "app/(protected)/criativos/AndamentoDaImagem.tsx",
+        "sha": "767c9ad94a40ed9e237d5109e4ddc386b4402808",
+        "size": 8004
+      },
+      {
+        "file": "app/(protected)/criativos/ContextoDoNegocio.tsx",
+        "sha": "920956ce282afee9a0564973e67121a386a6dfb5",
+        "size": 1675
+      },
+      {
+        "file": "app/(protected)/criativos/CriarPeca.tsx",
+        "sha": "cbac19feaf570edd2234dc0ba84c551cfbf3861e",
+        "size": 5330
+      },
+      {
+        "file": "app/(protected)/criativos/EncaminharGeracao.tsx",
+        "sha": "f28385bfb07f33db0eab554da3748eb32f33a539",
+        "size": 2173
+      },
+      {
+        "file": "app/(protected)/criativos/GaleriaCriativos.tsx",
+        "sha": "ab5926f8923de58f438b1e30c997bd7ab154b174",
+        "size": 8519
+      },
+      {
+        "file": "app/(protected)/criativos/MinhasPecas.tsx",
+        "sha": "06d0a1ab16e8aee38cb6c3dd65c0bbd08575214b",
+        "size": 2745
+      },
+      {
+        "file": "app/(protected)/criativos/ModeloHtml.tsx",
+        "sha": "9e2515c8c8b230bfa7928ad0bdd2545965b6c4fe",
+        "size": 8887
+      },
+      {
+        "file": "app/(protected)/criativos/OrientacaoExterna.tsx",
+        "sha": "ecc1a5c7f23b9b5451b0be6e784a9ad3fbcc98bc",
+        "size": 6102
+      },
+      {
+        "file": "app/(protected)/criativos/PedidoDeImagem.tsx",
+        "sha": "d8fe611497c9e383a9407cb7e83a94f33677072a",
+        "size": 9426
+      },
+      {
+        "file": "app/(protected)/criativos/PedirRevisao.module.css",
+        "sha": "0c6f0cc096b8c2c736ac8fb77de6e91a6107666a",
+        "size": 8903
+      },
+      {
+        "file": "app/(protected)/criativos/PedirRevisao.tsx",
+        "sha": "a43266ade6184e17759b6658676af6b3305bab27",
+        "size": 17469
+      },
+      {
+        "file": "app/(protected)/criativos/ReferenciasDoNicho.tsx",
+        "sha": "5d53f0c176cef3162ccd4d6269c456e789838285",
+        "size": 2473
+      },
+      {
+        "file": "app/(protected)/criativos/TelaDeCriativos.tsx",
+        "sha": "3a588653978845f2262c6218ae26a1fa9ba39a43",
+        "size": 3063
+      },
+      {
+        "file": "app/(protected)/criativos/actions.ts",
+        "sha": "a4d4496e3428d33b547826d0ff4b4dad5304c121",
+        "size": 3973
+      },
+      {
+        "file": "app/(protected)/criativos/encaminhar-geracao.module.css",
+        "sha": "85166e9443373cb6944e8ad868b4169f490fa854",
+        "size": 1066
+      },
+      {
+        "file": "app/(protected)/criativos/galeria-carregamento.module.css",
+        "sha": "e1e0158e994cedda33ae4e2a60b83ceb7c9766f3",
+        "size": 285
+      },
+      {
+        "file": "app/(protected)/criativos/geracao-actions.ts",
+        "sha": "e42f1ee512de7d9b8cfeddcef9213a5bfd731bab",
+        "size": 5008
+      },
+      {
+        "file": "app/(protected)/criativos/geracao-revisao-actions.ts",
+        "sha": "df477c6d73db4f04ca36423939e721a9359a638c",
+        "size": 888
+      },
+      {
+        "file": "app/(protected)/criativos/imagem-gerada/[requestId]/route.ts",
+        "sha": "839b5be7fdb4e7fdc361033b311ee6f500954936",
+        "size": 662
+      },
+      {
+        "file": "app/(protected)/criativos/loading.module.css",
+        "sha": "584a9ec1ac208e89d75f0cddc0d2bcb03d0a94e0",
+        "size": 1022
+      },
+      {
+        "file": "app/(protected)/criativos/loading.tsx",
+        "sha": "824cecab9587ae5964d101b9c50c56d893a9f048",
+        "size": 1263
+      },
+      {
+        "file": "app/(protected)/criativos/modelo-html-actions.ts",
+        "sha": "bb5f271a309e971b6c9b8d4a741c4d74c908b46d",
+        "size": 910
+      },
+      {
+        "file": "app/(protected)/criativos/modelo-html.module.css",
+        "sha": "07547c0ccd7ad8afb82770f1df101b013388bc2f",
+        "size": 4003
+      },
+      {
+        "file": "app/(protected)/criativos/page.tsx",
+        "sha": "5cc7ec204508f263fffeaccc6905d2a3e112839f",
+        "size": 8517
+      },
+      {
+        "file": "app/(protected)/criativos/pedido-de-imagem.module.css",
+        "sha": "f4bf37d67c802d0f7fb2220101f7ad1cdb2af9f1",
+        "size": 3655
+      },
+      {
+        "file": "app/(protected)/criativos/referencias-do-nicho.module.css",
+        "sha": "d4de235f688ecb5c1833de3dfa7c92cd1e4734e7",
+        "size": 2467
+      },
+      {
+        "file": "app/(protected)/criativos/revisao-actions.ts",
+        "sha": "69afc18ea4dbee17aa374c5d8ded8515c7679492",
+        "size": 7951
+      },
+      {
+        "file": "app/(protected)/criativos/useEsperaLocal.ts",
+        "sha": "b259e6fdfe68dc27c5bb11d9535dae73abebfe25",
+        "size": 867
+      },
+      {
+        "file": "app/(protected)/gestor/Gestor.module.css",
+        "sha": "3f1d33c67a63dc0831bc68ea087c22a6fdd11c67",
+        "size": 3726
+      },
+      {
+        "file": "app/(protected)/gestor/RecepcaoComercialQa.tsx",
+        "sha": "c2a7bee9a8ba28a7d66b15785218f3e834af79d5",
+        "size": 2272
+      },
+      {
+        "file": "app/(protected)/gestor/compras/Compras.module.css",
+        "sha": "edeee5312eb9877a3afd13f26d2bbd633b9343ea",
+        "size": 511
+      },
+      {
+        "file": "app/(protected)/gestor/compras/page.tsx",
+        "sha": "44ea5bbd4313bdf3ae7c9ed6340320d1f981124f",
+        "size": 14574
+      },
+      {
+        "file": "app/(protected)/gestor/criativos/ConfirmarPublicacao.tsx",
+        "sha": "1fe388ba980f53979e19153d951e8ff8ed773d7f",
+        "size": 3047
+      },
+      {
+        "file": "app/(protected)/gestor/criativos/DecidirPeca.tsx",
+        "sha": "8ba7c13f2b0872aee0a7778d96019e0994f7ae68",
+        "size": 1163
+      },
+      {
+        "file": "app/(protected)/gestor/criativos/PreviaDaPeca.tsx",
+        "sha": "b2b831714ee378db7302dede1832037fcf5626a0",
+        "size": 1156
+      },
+      {
+        "file": "app/(protected)/gestor/criativos/SincronizarTarefa.tsx",
+        "sha": "9a339cf45be137187ffe1c4caa9381a143101643",
+        "size": 656
+      },
+      {
+        "file": "app/(protected)/gestor/criativos/actions.ts",
+        "sha": "b9e3b050b44ec89ff0f4de21af534a4b531b0d29",
+        "size": 7583
+      },
+      {
+        "file": "app/(protected)/gestor/criativos/page.tsx",
+        "sha": "969fc6a882a05a20484ce0aa54962816bd24797a",
+        "size": 12682
+      },
+      {
+        "file": "app/(protected)/gestor/criativos/publicacao-actions.ts",
+        "sha": "e0117d527dcc08305d33fc5d20a260d827ebe7f2",
+        "size": 3267
+      },
+      {
+        "file": "app/(protected)/gestor/criativos/revisao.module.css",
+        "sha": "055208f5c992f6271abbc0a654c2f6e20a7bc0f6",
+        "size": 1821
+      },
+      {
+        "file": "app/(protected)/gestor/negocio/[id]/marca/MarcaDoNegocio.module.css",
+        "sha": "3578390ab45a33f567d82948f9941e1a7f0d3326",
+        "size": 906
+      },
+      {
+        "file": "app/(protected)/gestor/negocio/[id]/marca/page.tsx",
+        "sha": "73b9b97ec60725b0f90ecaa74b3705459df56071",
+        "size": 5627
+      },
+      {
+        "file": "app/(protected)/gestor/tarefas/Formularios.tsx",
+        "sha": "8833b05285b9b3ae72d41fe63024446a5c2655a5",
+        "size": 5647
+      },
+      {
+        "file": "app/(protected)/gestor/tarefas/actions.ts",
+        "sha": "2f72b03808d6c2b54064cdccfcffe72d7f2044e0",
+        "size": 14376
+      },
+      {
+        "file": "app/(protected)/gestor/tarefas/page.tsx",
+        "sha": "e394ed1c8cf252963ef4f56d6e66a04ae633f03b",
+        "size": 14051
+      },
+      {
+        "file": "app/(protected)/inicio/AtualizarInicio.tsx",
+        "sha": "e741007166ae4b0c6ad4d73c3b4cdbcc91a99389",
+        "size": 703
+      },
+      {
+        "file": "app/(protected)/inicio/CarregandoInicio.module.css",
+        "sha": "32d6bdb17ccd46866331bfb7b047a3350025bdb0",
+        "size": 1236
+      },
+      {
+        "file": "app/(protected)/inicio/CarregandoInicio.tsx",
+        "sha": "004ba57745613ea1cc1c46c00a8c496546e359f2",
+        "size": 1105
+      },
+      {
+        "file": "app/(protected)/inicio/ConclusaoDaJornada.tsx",
+        "sha": "f657d588585e270946b8d359a7dfd9e7c18a787b",
+        "size": 1072
+      },
+      {
+        "file": "app/(protected)/inicio/InicioAposReserva.module.css",
+        "sha": "9973bb7b0f1ec12dda4cb41049fef8994b886f79",
+        "size": 1407
+      },
+      {
+        "file": "app/(protected)/inicio/InicioAposReserva.tsx",
+        "sha": "8a9e2a4845a9e8b30df38cbefa6db5494aeb1366",
+        "size": 3678
+      },
+      {
+        "file": "app/(protected)/inicio/PerguntaDoDia.tsx",
+        "sha": "63f0dd2474bf9779acdea835063244dd01d44c97",
+        "size": 23073
+      },
+      {
+        "file": "app/(protected)/inicio/RecepcaoDoCadastro.module.css",
+        "sha": "959d6277d981a08335ecd570adf238e19023e3ab",
+        "size": 2828
+      },
+      {
+        "file": "app/(protected)/inicio/RecepcaoDoCadastro.tsx",
+        "sha": "4030f7c567088598c860eb1a0cb38fd656f7c821",
+        "size": 4322
+      },
+      {
+        "file": "app/(protected)/inicio/ResumoMetaDoInicio.module.css",
+        "sha": "2d95679af7677b5241b0fb5aad8be2382a14b1e0",
+        "size": 3341
+      },
+      {
+        "file": "app/(protected)/inicio/ResumoMetaDoInicio.tsx",
+        "sha": "8f168931cc8b2c577c3a44a75e8c63b1a2bb9776",
+        "size": 9752
+      },
+      {
+        "file": "app/(protected)/inicio/SeletorDePeriodo.module.css",
+        "sha": "55a2d1bcf61ba7f135fede75dd2f709a4b940708",
+        "size": 114
+      },
+      {
+        "file": "app/(protected)/inicio/SeletorDePeriodo.tsx",
+        "sha": "9efd22fb08499a4de451244ebf55bfa85851dd80",
+        "size": 4096
+      },
+      {
+        "file": "app/(protected)/inicio/TelaDoInicio.tsx",
+        "sha": "fb4d5f6b438079ccb7ae8a28ccdba5ec7ef34d7f",
+        "size": 43340
+      },
+      {
+        "file": "app/(protected)/inicio/actions.ts",
+        "sha": "d0df8c88045acf4feb36aab8c381b75ccba09c88",
+        "size": 10079
+      },
+      {
+        "file": "app/(protected)/inicio/error.tsx",
+        "sha": "368e21e30a9ce27312afba6330e89dc4677f48a6",
+        "size": 744
+      },
+      {
+        "file": "app/(protected)/inicio/loading.tsx",
+        "sha": "a1943368ebeac6f1cc6dbbfcc96576a95b13ad0b",
+        "size": 92
+      },
+      {
+        "file": "app/(protected)/inicio/page.tsx",
+        "sha": "8b810e3d619c4f023a6d62c050b2ce6f49333ba8",
+        "size": 12592
+      },
+      {
+        "file": "app/(protected)/layout.tsx",
+        "sha": "fe57cde51c967766b96b85d22c67880a4dccde8c",
+        "size": 5167
+      },
+      {
+        "file": "app/(protected)/loading.tsx",
+        "sha": "122e6dde735007b40959872099e7250ec7cdd6d7",
+        "size": 537
+      },
+      {
+        "file": "app/(protected)/meu-negocio/Campo.tsx",
+        "sha": "1eaf070bcbe58e8c6b5fc0697d24a38e7e8b7ab7",
+        "size": 11682
+      },
+      {
+        "file": "app/(protected)/meu-negocio/actions.ts",
+        "sha": "0d53b81cea23740a2289312cd30f39377572cec2",
+        "size": 12455
+      },
+      {
+        "file": "app/(protected)/meu-negocio/page.tsx",
+        "sha": "813593772d32251451ff04d0699c5e68be3a344a",
+        "size": 6059
+      },
+      {
+        "file": "app/(protected)/pedidos/ConferenciasManuais.tsx",
+        "sha": "d630e5f02466b838934b95e7a65d445810c5fc4f",
+        "size": 5241
+      },
+      {
+        "file": "app/(protected)/pedidos/EvidenciaForm.tsx",
+        "sha": "809c3c3c604b3ce60bef6b4e033586a6820864d0",
+        "size": 4834
+      },
+      {
+        "file": "app/(protected)/pedidos/Formularios.tsx",
+        "sha": "ffbd7614d35ae9798b7baa7c320070fac4be3912",
+        "size": 5979
+      },
+      {
+        "file": "app/(protected)/pedidos/PedidosNominais.tsx",
+        "sha": "cea8180e0467885d2e1935f125bca132977eb0eb",
+        "size": 4996
+      },
+      {
+        "file": "app/(protected)/pedidos/acesso-contratado/Formulario.tsx",
+        "sha": "c8f080ff524d0648ad85991df67dd413fbdf7830",
+        "size": 1557
+      },
+      {
+        "file": "app/(protected)/pedidos/acesso-contratado/acesso.module.css",
+        "sha": "b4bd52539f42184be14c9c0bcc003f4e44bc3741",
+        "size": 319
+      },
+      {
+        "file": "app/(protected)/pedidos/acesso-contratado/actions.ts",
+        "sha": "ccc1a5638b74b81bcd59fbef9fa59c1ea48e52e5",
+        "size": 2317
+      },
+      {
+        "file": "app/(protected)/pedidos/acesso-contratado/page.tsx",
+        "sha": "44733f137c80ef144c33c4caf16ba0649c84b536",
+        "size": 1083
+      },
+      {
+        "file": "app/(protected)/pedidos/actions.ts",
+        "sha": "8632f010de1fc72e52c7bb62d9a545f5448d0836",
+        "size": 6095
+      },
+      {
+        "file": "app/(protected)/pedidos/contrato-calendario/FormContrato.tsx",
+        "sha": "599ca44d811cdea88804f4be5c92b831a9c7dd9a",
+        "size": 2596
+      },
+      {
+        "file": "app/(protected)/pedidos/contrato-calendario/actions.ts",
+        "sha": "eb73d0f0948911067f09015dda042827a25acdbd",
+        "size": 2489
+      },
+      {
+        "file": "app/(protected)/pedidos/contrato-calendario/contrato.module.css",
+        "sha": "fb81505b57fb20a862de8f8817a335a5a4d2b7df",
+        "size": 1343
+      },
+      {
+        "file": "app/(protected)/pedidos/contrato-calendario/page.tsx",
+        "sha": "9c23b539fc49a70fed5d8ee6011033efb754aa18",
+        "size": 2950
+      },
+      {
+        "file": "app/(protected)/pedidos/evidencia.module.css",
+        "sha": "261a74853285f5244334caafa11ed038a6682894",
+        "size": 1689
+      },
+      {
+        "file": "app/(protected)/pedidos/evidencias-actions.ts",
+        "sha": "ef5d6dc8579296fba9dbc56a8893503cd7564e8e",
+        "size": 4470
+      },
+      {
+        "file": "app/(protected)/pedidos/page.tsx",
+        "sha": "7b9ede8003365bccecc15efb153fe835bc4be780",
+        "size": 11934
+      },
+      {
+        "file": "app/(protected)/pedidos/pedidos-nominais.module.css",
+        "sha": "ae821021bc9064537b996771c2c5400448fdc3de",
+        "size": 3487
+      },
+      {
+        "file": "app/(protected)/pedidos/pedidos.module.css",
+        "sha": "a239d2c2639f34679a4decd9ea81c78848acf0cf",
+        "size": 5256
+      },
+      {
+        "file": "app/(protected)/revisar-perfil/Fichas.module.css",
+        "sha": "37d9db6d9c4cbfdc5716673e859236f4177c93f3",
+        "size": 670
+      },
+      {
+        "file": "app/(protected)/revisar-perfil/Fichas.tsx",
+        "sha": "cd851a3bac5fc4b2d8dac6a0d40c3cf6e44f2f1e",
+        "size": 3860
+      },
+      {
+        "file": "app/(protected)/revisar-perfil/[proposta]/actions.ts",
+        "sha": "8a30b81cbd701c2e434fc6acc04b8333487cbefd",
+        "size": 5161
+      },
+      {
+        "file": "app/(protected)/revisar-perfil/[proposta]/page.tsx",
+        "sha": "5d3d8afb1d6599a2700f975a374b2fec4b7cf6c2",
+        "size": 17161
+      },
+      {
+        "file": "app/(protected)/revisar-perfil/page.tsx",
+        "sha": "875daa771d271ab9001f1b668ef89c9dbb94c91a",
+        "size": 9247
+      },
+      {
+        "file": "app/(protected)/saude-meta/page.tsx",
+        "sha": "c0bb67882e9e5a0d21108de863e6551d2655ea65",
+        "size": 20602
+      },
+      {
+        "file": "app/(protected)/vendas/page.tsx",
+        "sha": "ca51d8e3bdff4a916c3218b3f0e6926149b9b2a1",
+        "size": 14345
+      },
+      {
+        "file": "app/(public)/acesso-contratado/[id]/Formulario.tsx",
+        "sha": "d17f804215983ce7a93a801f693199ab28cd42d9",
+        "size": 551
+      },
+      {
+        "file": "app/(public)/acesso-contratado/[id]/actions.ts",
+        "sha": "de55331d8344f5156411d47df7639b9b0cce8dc2",
+        "size": 1133
+      },
+      {
+        "file": "app/(public)/acesso-contratado/[id]/page.tsx",
+        "sha": "8a4ae4041912b0efe4d364b34845639a58a021c7",
+        "size": 2652
+      },
+      {
+        "file": "app/(public)/acesso-pendente/page.tsx",
+        "sha": "4b800af56a9fcc6f9a899203dd1b6f0aed896534",
+        "size": 3013
+      },
+      {
+        "file": "app/(public)/adicionar-negocio/page.tsx",
+        "sha": "48cffd39677b8ebf3476730a6b46ae219556823a",
+        "size": 235
+      },
+      {
+        "file": "app/(public)/entrar/CarregandoAcesso.tsx",
+        "sha": "02f241d0b5c8f0dd66ad4a2757e4beb61f6e3d20",
+        "size": 593
+      },
+      {
+        "file": "app/(public)/entrar/EsperaFormulario.tsx",
+        "sha": "77524037613d9c8b944226078cc382ac5482bee6",
+        "size": 1474
+      },
+      {
+        "file": "app/(public)/entrar/TelaEntrada.tsx",
+        "sha": "24bb829fc1765a3314f6ad95f636c9a9ca4ea896",
+        "size": 15495
+      },
+      {
+        "file": "app/(public)/entrar/acao-local.ts",
+        "sha": "db61e99158cc83559d971fc7e62a6fd25292f4ee",
+        "size": 577
+      },
+      {
+        "file": "app/(public)/entrar/actions.ts",
+        "sha": "876e94fc983463b92d7688ed97c106133a0051cb",
+        "size": 6350
+      },
+      {
+        "file": "app/(public)/entrar/espera-local.css",
+        "sha": "311c50aacd62442fb56c3450b874c4c3b9428289",
+        "size": 638
+      },
+      {
+        "file": "app/(public)/entrar/layout.tsx",
+        "sha": "e9e46ce5e6a504519b3771c7850a7ec235903176",
+        "size": 352
+      },
+      {
+        "file": "app/(public)/entrar/loading.tsx",
+        "sha": "dd41dd4cebf060df39af4dda4f46f8b8ea15a922",
+        "size": 124
+      },
+      {
+        "file": "app/(public)/entrar/page.tsx",
+        "sha": "9ca58bcd658ab4d426a05af9f7a8e6ac3cea4214",
+        "size": 761
+      },
+      {
+        "file": "app/(public)/escolher-negocio/Formulario.tsx",
+        "sha": "4db4b105b32d131418293472abd6f2a5120a333b",
+        "size": 1375
+      },
+      {
+        "file": "app/(public)/escolher-negocio/actions.ts",
+        "sha": "c23a5d0b85143158373c521db35f9c0196147202",
+        "size": 2348
+      },
+      {
+        "file": "app/(public)/escolher-negocio/page.tsx",
+        "sha": "0ac5fa4f9575c41bbb30da51b29e558015cb0610",
+        "size": 4425
+      },
+      {
+        "file": "app/(public)/exclusao-de-dados/[codigo]/page.tsx",
+        "sha": "b1ba339a035a491a923e3753d3cc2bfcb28a6dc2",
+        "size": 5780
+      },
+      {
+        "file": "app/(public)/layout.tsx",
+        "sha": "a4d96d7281226d402d7de8f7b1409e936d084739",
+        "size": 496
+      },
+      {
+        "file": "app/(public)/preparar-acesso/FormularioCobertura.tsx",
+        "sha": "1abca3d7fb03f66fe5c78564dacecfa72364efad",
+        "size": 6984
+      },
+      {
+        "file": "app/(public)/preparar-acesso/page.tsx",
+        "sha": "09232b58cf6422b50252430de43eb1340b1b4fa9",
+        "size": 3552
+      },
+      {
+        "file": "app/(public)/preparar-acesso/preparar-acesso.module.css",
+        "sha": "8702db150f8299c7248b6bbcd665f989b0f436eb",
+        "size": 3289
+      },
+      {
+        "file": "app/(public)/recuperar/actions.ts",
+        "sha": "002b803334215420244fec6a70d8ce9636691a8b",
+        "size": 1836
+      },
+      {
+        "file": "app/(public)/recuperar/layout.tsx",
+        "sha": "56837453dff42eea85726d64c46dbc0ca6bf569b",
+        "size": 358
+      },
+      {
+        "file": "app/(public)/recuperar/page.tsx",
+        "sha": "e9c31431721a6a45c9c2fa2e8a8bcb17b47c8bad",
+        "size": 3193
+      },
+      {
+        "file": "app/(public)/redefinir/Form.tsx",
+        "sha": "069687921c985dfc3f4ee55154c100fde5b3a270",
+        "size": 3968
+      },
+      {
+        "file": "app/(public)/redefinir/actions.ts",
+        "sha": "3b9b5ee7109f31ac5cf27084cd98048bdee5a54a",
+        "size": 1870
+      },
+      {
+        "file": "app/(public)/redefinir/concluido/page.tsx",
+        "sha": "9e72e42f9d2c03135299d16fa1b956f7a70372ca",
+        "size": 1103
+      },
+      {
+        "file": "app/(public)/redefinir/loading.tsx",
+        "sha": "6a816d3a65307643da01cdf4516d8bdb16fcbe6d",
+        "size": 177
+      },
+      {
+        "file": "app/(public)/redefinir/page.tsx",
+        "sha": "b6df52479005d81d047b9daf91083b9a479ba6b4",
+        "size": 2049
+      },
+      {
+        "file": "app/(supergestor)/FeedbackDeNavegacao.tsx",
+        "sha": "a82f7dbb08f6009b7b7164f2f774694794c40c2b",
+        "size": 4966
+      },
+      {
+        "file": "app/(supergestor)/Mesa.module.css",
+        "sha": "d018a017074e423ba8779a4906bda7a8daa7450f",
+        "size": 5631
+      },
+      {
+        "file": "app/(supergestor)/MesaShell.tsx",
+        "sha": "b7bb73cccb8d43e8e042a019788c394e29738709",
+        "size": 1757
+      },
+      {
+        "file": "app/(supergestor)/layout.tsx",
+        "sha": "7e642b25afd0f840fd08a191a913c8500ac8e7d8",
+        "size": 1116
+      },
+      {
+        "file": "app/(supergestor)/supergestor/CarteiraLoading.tsx",
+        "sha": "27433342f0dada195e607eec80b69c5bf8b4ed3a",
+        "size": 2061
+      },
+      {
+        "file": "app/(supergestor)/supergestor/error.tsx",
+        "sha": "76d8e265f77aecadaf4b03317117be81a504bfaf",
+        "size": 418
+      },
+      {
+        "file": "app/(supergestor)/supergestor/homologacao/page.tsx",
+        "sha": "f0ce63f5f35ad31d3a7831ba08283abf7e0d15b5",
+        "size": 2415
+      },
+      {
+        "file": "app/(supergestor)/supergestor/page.tsx",
+        "sha": "aa63113fa8a6dfd01f6ce6ef92c478e0514e7f8c",
+        "size": 568
+      },
+      {
+        "file": "app/anuncios-editorial.css",
+        "sha": "b7eb2c45733d1d46256099c09cb70a0f7d2baa95",
+        "size": 15429
+      },
+      {
+        "file": "app/api/comercial/entrada/route.ts",
+        "sha": "649df51e316686d760427d1f6042304444b3a008",
+        "size": 2262
+      },
+      {
+        "file": "app/api/comercial/retomar/route.ts",
+        "sha": "fd512489ca995808f5a672e4e6d7a1070ee97da8",
+        "size": 2810
+      },
+      {
+        "file": "app/api/contratar/status/route.ts",
+        "sha": "fb2b04c8280c54c10ae93b80ca1c00c259af527a",
+        "size": 2022
+      },
+      {
+        "file": "app/api/onboarding/transcrever/ao-vivo/route.ts",
+        "sha": "79642caca39b10a07f43733e7520993a547b0e45",
+        "size": 2562
+      },
+      {
+        "file": "app/api/onboarding/transcrever/route.ts",
+        "sha": "1f71ada8e7c00ccc128593ded798b5b0b69ff256",
+        "size": 2980
+      },
+      {
+        "file": "app/api/webhooks/asaas-checkout/route.ts",
+        "sha": "80282e4bb96fc39147441f08c69b10d18bd398ef",
+        "size": 3730
+      },
+      {
+        "file": "app/api/webhooks/asaas-payment/route.ts",
+        "sha": "a79d06485a05a059e45ec06699f72db0e8e6ea0c",
+        "size": 360
+      },
+      {
+        "file": "app/api/webhooks/asaas-production-payment/route.ts",
+        "sha": "c760642eac5178d35aa5e300d26f73da3975650f",
+        "size": 386
+      },
+      {
+        "file": "app/auth/confirmar/route.ts",
+        "sha": "c65f6818500bce61dc85c10b3f47bf29b1330dec",
+        "size": 6663
+      },
+      {
+        "file": "app/auth/meta/callback/route.ts",
+        "sha": "6cfaa557ae1c5cf9d56785f5352fcef9feb5d285",
+        "size": 4870
+      },
+      {
+        "file": "app/auth/meta/desautorizar/route.ts",
+        "sha": "6273aeae6f4137db1b85255c06ff22040dca0477",
+        "size": 3164
+      },
+      {
+        "file": "app/auth/meta/exclusao-de-dados/route.ts",
+        "sha": "76cd82c76eb822077f1663d44df950e0af7e405d",
+        "size": 5521
+      },
+      {
+        "file": "app/auth/meta/iniciar/route.ts",
+        "sha": "13a179928624c62a828b2e9293833b01c9f517a2",
+        "size": 2939
+      },
+      {
+        "file": "app/contratar/ComercialEntrada.tsx",
+        "sha": "2da17d1b352d36763653c8373ebb3bb40d2b0368",
+        "size": 3002
+      },
+      {
+        "file": "app/contratar/ComercialFormulario.module.css",
+        "sha": "ee6f08f680ff8a04e9c7c9d6a47aa911e17c765b",
+        "size": 611
+      },
+      {
+        "file": "app/contratar/ComercialFormulario.tsx",
+        "sha": "023afcb1abe2566cb7b04f00b16714c6381c6692",
+        "size": 9825
+      },
+      {
+        "file": "app/contratar/FormularioContratar.tsx",
+        "sha": "436fe2b38688d5d516ca38c9e2aea9b9e2d5e698",
+        "size": 6526
+      },
+      {
+        "file": "app/contratar/actions.ts",
+        "sha": "66e5885ad8d876e9c68e15024b4f99f957ac6869",
+        "size": 5315
+      },
+      {
+        "file": "app/contratar/cadastro/FormularioCadastro.tsx",
+        "sha": "de4c8636f3c4b6df73c789877a496484d47633a1",
+        "size": 3074
+      },
+      {
+        "file": "app/contratar/cadastro/actions.ts",
+        "sha": "68b8035b4699fc6f44ed4c53dee35bf8233b677d",
+        "size": 4782
+      },
+      {
+        "file": "app/contratar/cadastro/page.tsx",
+        "sha": "614222c20161f6798fe342fb27c25505f69d61d8",
+        "size": 3241
+      },
+      {
+        "file": "app/contratar/checkout-hospedado.ts",
+        "sha": "229193623e14edf4a5e1ad7696807828c2820684",
+        "size": 5863
+      },
+      {
+        "file": "app/contratar/cobertura-actions.ts",
+        "sha": "dd250221b5e794734d0f377b0b70eff41105073e",
+        "size": 1428
+      },
+      {
+        "file": "app/contratar/comercial-actions.ts",
+        "sha": "af615e3d67e6da1ba22381752afdcc831898f824",
+        "size": 4142
+      },
+      {
+        "file": "app/contratar/contratar.css",
+        "sha": "c3eaf35b74d287e82cb227b76d752199b0e735ac",
+        "size": 10523
+      },
+      {
+        "file": "app/contratar/contrato/page.tsx",
+        "sha": "4a11520e8d76913c40ad435ab2ba513ddaab105b",
+        "size": 2537
+      },
+      {
+        "file": "app/contratar/finalizar/PrepararPedido.tsx",
+        "sha": "5e82bd1a63f0fa746c09a179f572d9fa14613e6f",
+        "size": 590
+      },
+      {
+        "file": "app/contratar/finalizar/actions.ts",
+        "sha": "5bc8d6e16745ad94188a8524b7f085610a11f378",
+        "size": 5384
+      },
+      {
+        "file": "app/contratar/finalizar/page.tsx",
+        "sha": "7f9434bac09cb8034ad4998b4d290def444a9007",
+        "size": 6461
+      },
+      {
+        "file": "app/contratar/financeiro-actions.ts",
+        "sha": "96e7cc32e592da56c17fa93b95dc456d840857f1",
+        "size": 3834
+      },
+      {
+        "file": "app/contratar/loading.tsx",
+        "sha": "362bbb9ab1749f3cb2a01353223743fcf52c28b6",
+        "size": 616
+      },
+      {
+        "file": "app/contratar/pagamento/CopiarPix.tsx",
+        "sha": "05db28d7b6a5d2aaf949745658a9a71748e1ec39",
+        "size": 431
+      },
+      {
+        "file": "app/contratar/pagamento/EstadoPagamento.tsx",
+        "sha": "a58a243505941f14257b7ca7e81dfe5dece08c47",
+        "size": 3641
+      },
+      {
+        "file": "app/contratar/pagamento/PagamentoFormulario.tsx",
+        "sha": "9b09f094a14e77b9c58aa3a8c84423ca2324fba8",
+        "size": 6051
+      },
+      {
+        "file": "app/contratar/pagamento/actions.ts",
+        "sha": "08ecdac1ba6c40912361943ce2746ec4153642fd",
+        "size": 453
+      },
+      {
+        "file": "app/contratar/pagamento/loading.tsx",
+        "sha": "debd9a588730db6828f7227385f2349481c474bb",
+        "size": 733
+      },
+      {
+        "file": "app/contratar/pagamento/page.tsx",
+        "sha": "40e127a81e4a1615a59a7232f21a0abf94be45c9",
+        "size": 8247
+      },
+      {
+        "file": "app/contratar/page.tsx",
+        "sha": "0b07b11b3af66803fa47457f86ebd9eb1c1cd68e",
+        "size": 3210
+      },
+      {
+        "file": "app/contratar/retorno/page.tsx",
+        "sha": "046cef9b13f4f6dde2aaf8847afd94065202e6e2",
+        "size": 799
+      },
+      {
+        "file": "app/criativos-editorial.css",
+        "sha": "524fa389932325e938946885ffd58ce48dcbd99f",
+        "size": 32795
+      },
+      {
+        "file": "app/editorial-conta-avisos.css",
+        "sha": "db1c79da605ee895647bb9e28af5c7c3ff85f4dd",
+        "size": 23197
+      },
+      {
+        "file": "app/entrada-editorial.css",
+        "sha": "2e056d8b37309b9e36dfe5f335f53b7c08261ccf",
+        "size": 18314
+      },
+      {
+        "file": "app/exemplo/[tela]/page.tsx",
+        "sha": "7510e51a7118caedffd3bbb8aaa6d42288a61ac0",
+        "size": 22220
+      },
+      {
+        "file": "app/exemplo/_agencia/Bancada.tsx",
+        "sha": "03f18b206e186902fe5f95ab78ee7781edad48ff",
+        "size": 9400
+      },
+      {
+        "file": "app/exemplo/_anuncios/PreviaDeAnuncios.tsx",
+        "sha": "32b6193a2f93b675fb01d704b9c08545b229b232",
+        "size": 2735
+      },
+      {
+        "file": "app/exemplo/_avisos/PreviaDeAvisos.tsx",
+        "sha": "3b82b0e1973f5f8e2f84aacbab20b7be316e23f2",
+        "size": 2783
+      },
+      {
+        "file": "app/exemplo/_bordas/Amostra.module.css",
+        "sha": "fa4a4e476a591828603059c2800c07a29b444c61",
+        "size": 3126
+      },
+      {
+        "file": "app/exemplo/_bordas/Amostra.tsx",
+        "sha": "fce55f713ad1ecf06376099999c1be289c98c6f5",
+        "size": 10400
+      },
+      {
+        "file": "app/exemplo/_cadastro/Previa.tsx",
+        "sha": "89c505a6bf1adff9f682131840f4882d679a69db",
+        "size": 1777
+      },
+      {
+        "file": "app/exemplo/_canonico/TelaCanonica.module.css",
+        "sha": "850b582606ce9b4c198c661f9eae3072c44aeeee",
+        "size": 7589
+      },
+      {
+        "file": "app/exemplo/_canonico/TelaCanonica.tsx",
+        "sha": "8ad3e169f98c19db1a727e0e2641015c8f47736b",
+        "size": 13691
+      },
+      {
+        "file": "app/exemplo/_carregamento-inicio/Previa.tsx",
+        "sha": "c9efe52b0e94e5aafafe7e7923684881c0b03f09",
+        "size": 4050
+      },
+      {
+        "file": "app/exemplo/_chegada/TelaDeChegada.module.css",
+        "sha": "48c79a66e4dbf27fcf5669f9f0ce41f2f8cec927",
+        "size": 5373
+      },
+      {
+        "file": "app/exemplo/_chegada/TelaDeChegada.tsx",
+        "sha": "269f800e3d6eee382f1361b6503fe0c8b6dc1a65",
+        "size": 8928
+      },
+      {
+        "file": "app/exemplo/_chegada/estado-de-chegada.ts",
+        "sha": "41488cd36f4d3faa145b551408365912e871a404",
+        "size": 3544
+      },
+      {
+        "file": "app/exemplo/_conta/PreviaDeConta.tsx",
+        "sha": "32b89cdc4980f8e8872bb7c41e536c4c983e85a6",
+        "size": 3940
+      },
+      {
+        "file": "app/exemplo/_contexto-criativo/Previa.tsx",
+        "sha": "5d2a3ac44ab6acf90ff3daf1f00b038721a36b60",
+        "size": 2085
+      },
+      {
+        "file": "app/exemplo/_criativos/PreviaDoPedido.tsx",
+        "sha": "a9f0679eea4845ff2cb8d0dd893a3de498d719bf",
+        "size": 3967
+      },
+      {
+        "file": "app/exemplo/_criativos/dados.ts",
+        "sha": "3d8c4e675cc0437a2dc9d33675c925ce51d77fd0",
+        "size": 1771
+      },
+      {
+        "file": "app/exemplo/_criativos/previa-do-pedido.module.css",
+        "sha": "ce0a905b94da6a50ef4d7211d0ab676955c547d3",
+        "size": 2042
+      },
+      {
+        "file": "app/exemplo/_envio-onboarding/Previa.module.css",
+        "sha": "b24d4f543a8e479108b82c4d4c155ae2cf175a04",
+        "size": 486
+      },
+      {
+        "file": "app/exemplo/_envio-onboarding/Previa.tsx",
+        "sha": "49a318032a5d2d42115b5650f10d76d30f72f5dc",
+        "size": 3047
+      },
+      {
+        "file": "app/exemplo/_geracao_fila/Previa.module.css",
+        "sha": "c4dadebb7c710d5442f002aa0f1f7ae9db94892f",
+        "size": 4851
+      },
+      {
+        "file": "app/exemplo/_geracao_fila/Previa.tsx",
+        "sha": "3a8449e11e6b4d836e41585ff7a19ec2ef720876",
+        "size": 9676
+      },
+      {
+        "file": "app/exemplo/_inicio_meta/Previa.tsx",
+        "sha": "e78c2772246dbd3f9af6b18771c46926367bbbf4",
+        "size": 2968
+      },
+      {
+        "file": "app/exemplo/_interacoes/Acesso.tsx",
+        "sha": "9ae900b620e6a8e4788c90488ce2be07ef049f9a",
+        "size": 603
+      },
+      {
+        "file": "app/exemplo/_interacoes/Previa.module.css",
+        "sha": "1d3323fb3ac4c201a26dbf18f7f8ee4627d98a52",
+        "size": 1802
+      },
+      {
+        "file": "app/exemplo/_interacoes/Previa.tsx",
+        "sha": "1d8951975cc41a88c81f7840b52042298b166459",
+        "size": 1951
+      },
+      {
+        "file": "app/exemplo/_material/CobrancaDoMaterial.module.css",
+        "sha": "97a3571c5079f56cb77eb4704d9895854ff99c64",
+        "size": 5284
+      },
+      {
+        "file": "app/exemplo/_material/CobrancaDoMaterial.tsx",
+        "sha": "d1a84ccd06a4b4306a903361d1b8843591502eb9",
+        "size": 9264
+      },
+      {
+        "file": "app/exemplo/_onboarding/Onboarding.module.css",
+        "sha": "bc56840658730deab687b89d9d6942cd3c539c58",
+        "size": 23972
+      },
+      {
+        "file": "app/exemplo/_onboarding/Onboarding.tsx",
+        "sha": "3fc3d5909a0994999a9e3daf95d6538ebc721c2a",
+        "size": 89974
+      },
+      {
+        "file": "app/exemplo/_onboarding/classificar.ts",
+        "sha": "516c0c7111beb56692584133fcf55db3219c7812",
+        "size": 10016
+      },
+      {
+        "file": "app/exemplo/_onboarding/cores-da-logo.ts",
+        "sha": "bb6e16179cee2548fc4135f98bcb8ae262788bde",
+        "size": 112
+      },
+      {
+        "file": "app/exemplo/_onboarding/custo-por-contato.ts",
+        "sha": "81e5ebc5becf18a01a92548f3c525ff52dd070bc",
+        "size": 8144
+      },
+      {
+        "file": "app/exemplo/_onboarding/destino.ts",
+        "sha": "3b67181c9fc1d2ea721eb0065c95e5fe02a332a8",
+        "size": 8242
+      },
+      {
+        "file": "app/exemplo/_onboarding/perguntas.ts",
+        "sha": "8779154cb0df361a3bc99d8bf2e6f7e4ecc48042",
+        "size": 14314
+      },
+      {
+        "file": "app/exemplo/_onboarding/recados.ts",
+        "sha": "b5095bcede4609ac4a909bfd4b266c002f58585c",
+        "size": 3866
+      },
+      {
+        "file": "app/exemplo/_onboarding/validacoes.ts",
+        "sha": "beac87a2b84844231b26dda571aba20a0f154969",
+        "size": 6971
+      },
+      {
+        "file": "app/exemplo/_onboarding_conversa/Conversa.module.css",
+        "sha": "0359f510f86d0da510e195e378cb4d6f05946b4d",
+        "size": 4553
+      },
+      {
+        "file": "app/exemplo/_onboarding_conversa/Conversa.tsx",
+        "sha": "099cfe345e95ebc2bafded2259a8ef366385ae25",
+        "size": 5315
+      },
+      {
+        "file": "app/exemplo/_recepcao-inicio/Previa.tsx",
+        "sha": "dc7a3fec5fcf90c549bd063610df6bd824c87ec7",
+        "size": 1565
+      },
+      {
+        "file": "app/exemplo/_redefinir/Previa.tsx",
+        "sha": "4b7ad3bb365eb6f30a4c27a78a49013728b94325",
+        "size": 565
+      },
+      {
+        "file": "app/exemplo/acesso/page.tsx",
+        "sha": "89ed2b9932e3be96b65a1d7091047fb1b09dedb8",
+        "size": 566
+      },
+      {
+        "file": "app/exemplo/agencia/arte/route.ts",
+        "sha": "b93b54177f4e5c754656389d81f61147196bf8c4",
+        "size": 756
+      },
+      {
+        "file": "app/exemplo/agencia/page.tsx",
+        "sha": "b4a3d600d66eb2ca788c3d094947a81ec062c7e6",
+        "size": 1587
+      },
+      {
+        "file": "app/exemplo/api-classificar-nicho/route.ts",
+        "sha": "f2bb95a0f089314a9ab72993aaf35962e1f393d3",
+        "size": 7504
+      },
+      {
+        "file": "app/exemplo/api-transcrever/route.ts",
+        "sha": "767dfafdd7a7d6c5caa214da6e425a880f731d37",
+        "size": 5079
+      },
+      {
+        "file": "app/exemplo/cadastro/page.tsx",
+        "sha": "58e59d1f965bb5005068fa7129c47ad58f406086",
+        "size": 483
+      },
+      {
+        "file": "app/exemplo/carregamento-inicio/page.tsx",
+        "sha": "705e16e197ecd944bcfeca3cb4f9b7b837010ad8",
+        "size": 612
+      },
+      {
+        "file": "app/exemplo/comercial-v1/checkout/page.tsx",
+        "sha": "5e2fbb320864ed4807a90f2ae1c624bceb7e7803",
+        "size": 237
+      },
+      {
+        "file": "app/exemplo/comercial-v1/checkout/previa.tsx",
+        "sha": "2ab514a3414ee1666455af349809fbbe6393e746",
+        "size": 1405
+      },
+      {
+        "file": "app/exemplo/comercial-v1/cobertura/page.tsx",
+        "sha": "d8790e0feb8faad0fff72d99c7aa45683031d895",
+        "size": 4146
+      },
+      {
+        "file": "app/exemplo/comercial-v1/operacao/page.tsx",
+        "sha": "7c779d313c3bfcff161f1b54e1b86d1a88f8fdb2",
+        "size": 220
+      },
+      {
+        "file": "app/exemplo/comercial-v1/operacao/previa.module.css",
+        "sha": "2535afbd1650ad8f4772172bd1ab81a976d1d58a",
+        "size": 274
+      },
+      {
+        "file": "app/exemplo/comercial-v1/operacao/previa.tsx",
+        "sha": "d3f536535a2b6fbb79c66e0a605473dd0445cf89",
+        "size": 1812
+      },
+      {
+        "file": "app/exemplo/comercial-v1/page.tsx",
+        "sha": "1083ff0b9ccc871c713cc6e94efac819878fec21",
+        "size": 795
+      },
+      {
+        "file": "app/exemplo/contexto-criativo/page.tsx",
+        "sha": "14cac2b325f28f67e89068531de2f49b7aedb57e",
+        "size": 272
+      },
+      {
+        "file": "app/exemplo/envio-onboarding/page.tsx",
+        "sha": "41c6fe1026b1af24b13cbc7abc006423bf02cad0",
+        "size": 393
+      },
+      {
+        "file": "app/exemplo/geracao-fila/page.tsx",
+        "sha": "db52dcb4879a25596caeffdf4c0bee799a9b76e2",
+        "size": 265
+      },
+      {
+        "file": "app/exemplo/inicio-meta/page.tsx",
+        "sha": "e1b652765c3e9864d1d9c7def70cd5eac3dd70bc",
+        "size": 429
+      },
+      {
+        "file": "app/exemplo/interacoes/page.tsx",
+        "sha": "706e70bf883a16be9359c3ed8fe320f06a17adc6",
+        "size": 385
+      },
+      {
+        "file": "app/exemplo/mesa-gestor/PreviaLeitura.tsx",
+        "sha": "f6a756fde88fe3b7760026e9d46d933eb0d1e772",
+        "size": 3130
+      },
+      {
+        "file": "app/exemplo/mesa-gestor/dados-demonstracao.ts",
+        "sha": "93e7214e7acec0178570212e54b0ae89a9e8c49e",
+        "size": 4594
+      },
+      {
+        "file": "app/exemplo/mesa-gestor/page.tsx",
+        "sha": "fbc358a0dd8b4f3eb79d6bd2a87f2b07cb5dd429",
+        "size": 1284
+      },
+      {
+        "file": "app/exemplo/mesa-gestor/previa-leitura.module.css",
+        "sha": "4239f066ebd2e49c55bad42af5875ab161fb8aa5",
+        "size": 1018
+      },
+      {
+        "file": "app/exemplo/recepcao-inicio/page.tsx",
+        "sha": "532679733417ef7e9b29aab710898130e55b616a",
+        "size": 598
+      },
+      {
+        "file": "app/exemplo/revisao-publicacao/Previa.tsx",
+        "sha": "87625dd050858a7b9cc168874e48e37a08e2e35f",
+        "size": 1628
+      },
+      {
+        "file": "app/exemplo/revisao-publicacao/page.tsx",
+        "sha": "2f00a59e45aa57e35bd1caae02dfadd6b1c3786b",
+        "size": 462
+      },
+      {
+        "file": "app/globals.css",
+        "sha": "799a19ed73ba3537e4eeed207b1b5209bcc0e834",
+        "size": 194793
+      },
+      {
+        "file": "app/icon.png",
+        "sha": "e536171d6b0b048be4ebf1592f6df5915fa2e359",
+        "size": 15725
+      },
+      {
+        "file": "app/inicio-editorial.css",
+        "sha": "dc187c19d97575a34f544e86dfc2c47f9a948ea4",
+        "size": 29069
+      },
+      {
+        "file": "app/layout.tsx",
+        "sha": "8f2c9686c0e9582d07eae3dec319d64379f0a32a",
+        "size": 4395
+      },
+      {
+        "file": "app/page.tsx",
+        "sha": "af17710f7c48b860f0dae314f86c06c28a1e13bd",
+        "size": 1320
+      },
+      {
+        "file": "app/produto-editorial.css",
+        "sha": "88af1850a36f177ccf35ade0e7074720390af4ce",
+        "size": 13928
+      },
+      {
+        "file": "app/revops-editorial.css",
+        "sha": "f0a51ba9cc2bfa0cd8176e8f4316dd43a031c407",
+        "size": 8815
+      },
+      {
+        "file": "app/robots.ts",
+        "sha": "008271515b96459d07627a7e001e76cc306dcfe4",
+        "size": 984
+      },
+      {
+        "file": "components/agencia/AbrirCliente.tsx",
+        "sha": "6d3a8ad326452a6567966bd1e40cfc22ac690a28",
+        "size": 2203
+      },
+      {
+        "file": "components/agencia/CarteiraAgencia.tsx",
+        "sha": "9e0618485507d9c8499ba7d05b76d30d1a98ea1f",
+        "size": 5828
+      },
+      {
+        "file": "components/agencia/Comuns.tsx",
+        "sha": "cf7e0bb2a88bb7ac360d960b0fd556af19edf7e6",
+        "size": 2516
+      },
+      {
+        "file": "components/agencia/ContextoNoCasco.tsx",
+        "sha": "f1b663447576631e1453c7ccd3aec09d433fb0de",
+        "size": 1854
+      },
+      {
+        "file": "components/agencia/CriativosAgencia.tsx",
+        "sha": "ebcdba516ad117475d903a18d32ae0a43d78a55b",
+        "size": 5225
+      },
+      {
+        "file": "components/agencia/CriativosDoCliente.tsx",
+        "sha": "8a0cb8687f0a83bbc191acd3f9515602bf2c3d0f",
+        "size": 6457
+      },
+      {
+        "file": "components/agencia/GraficoInvestimento.tsx",
+        "sha": "bf8a7522073e542e5ef142695eda5524a0572388",
+        "size": 3595
+      },
+      {
+        "file": "components/agencia/InicioDoCliente.tsx",
+        "sha": "70d8fef797fba485633946ef9bde0039007f01f4",
+        "size": 8507
+      },
+      {
+        "file": "components/agencia/MiniaturaDaPeca.tsx",
+        "sha": "0af942010ebd457f1bfb52f5476a70a907029838",
+        "size": 1308
+      },
+      {
+        "file": "components/agencia/agencia.module.css",
+        "sha": "7af620bc903f604c1ef9868864626083924b8ac9",
+        "size": 13023
+      },
+      {
+        "file": "components/agencia/inicio-cliente.module.css",
+        "sha": "e20784f1858076dfea390167f23ca192b5571095",
+        "size": 4796
+      },
+      {
+        "file": "components/gestor/leitura/DadosDaConta.tsx",
+        "sha": "66c3d6361c4adb42c57d509e26979b18140abe27",
+        "size": 8184
+      },
+      {
+        "file": "components/gestor/leitura/LeituraDaConta.module.css",
+        "sha": "a1719a4dc7b1f26d6642865d379c5e3fa0a4f7d0",
+        "size": 3601
+      },
+      {
+        "file": "components/gestor/mesa/AnaliseConta.tsx",
+        "sha": "1b803b61c47d4aa338216499266b8bf2d3d33afc",
+        "size": 18343
+      },
+      {
+        "file": "components/gestor/mesa/MesaDoGestor.module.css",
+        "sha": "b6179376d2f4e278284bc3f7132102d225fa5391",
+        "size": 19479
+      },
+      {
+        "file": "components/gestor/mesa/MesaDoGestor.tsx",
+        "sha": "48471229335dee1e9ee5b058ed84bf238c9d2528",
+        "size": 13033
+      },
+      {
+        "file": "components/gestor/mesa/elementos.tsx",
+        "sha": "8d36b40c735a3c9ac7e721473d7dcc16cb0a1cb4",
+        "size": 7002
+      },
+      {
+        "file": "components/seguranca/Turnstile.tsx",
+        "sha": "819b05c0eb85368fc454258b03bcdc276c893a68",
+        "size": 1518
+      },
+      {
+        "file": "components/ui/Bubble.tsx",
+        "sha": "16b75ba44a68c521f2726057a13fa43845473c79",
+        "size": 532
+      },
+      {
+        "file": "components/ui/Button.tsx",
+        "sha": "4f18f4aed64479d45221e92a1a96cea8dd2d2e2d",
+        "size": 673
+      },
+      {
+        "file": "components/ui/CampoDeTema.tsx",
+        "sha": "6938caa9f9a3017fa396adac7afaf604345af97b",
+        "size": 1031
+      },
+      {
+        "file": "components/ui/CarregamentoDeTela.module.css",
+        "sha": "5017e98191267ea14658a3966247c94fae2eae50",
+        "size": 1910
+      },
+      {
+        "file": "components/ui/Casco.tsx",
+        "sha": "356d1d47a76ee2ec2b4887bb21a0778cd407cf5c",
+        "size": 14613
+      },
+      {
+        "file": "components/ui/CriteriosSenha.tsx",
+        "sha": "2bfd32f8d55fe235a24fd2ce87aab4c48f68e221",
+        "size": 862
+      },
+      {
+        "file": "components/ui/EntradaEditorial.tsx",
+        "sha": "72d01b7d03b7590d4e4c2d62c71bc30faf9ca31c",
+        "size": 1935
+      },
+      {
+        "file": "components/ui/EsperaLocal.module.css",
+        "sha": "3fc77e5c9740fae3351815fa61bd98121b4c68d1",
+        "size": 527
+      },
+      {
+        "file": "components/ui/EsperaLocal.tsx",
+        "sha": "d843b9705ba478efce787bedf4ad1cf8bddebc89",
+        "size": 1405
+      },
+      {
+        "file": "components/ui/FaixaReconectar.tsx",
+        "sha": "755f78fcfe5454f4fedbc3dd9b5baac9d5fad823",
+        "size": 2144
+      },
+      {
+        "file": "components/ui/HeroDaEtapa.tsx",
+        "sha": "a69e61d7ddf926cc66e8e079500d2f7b3ed60241",
+        "size": 1419
+      },
+      {
+        "file": "components/ui/IconeVisibilidadeSenha.tsx",
+        "sha": "dc947eb988b1f8eb8ff9e7d3c8280c0bc3519a05",
+        "size": 386
+      },
+      {
+        "file": "components/ui/ListaNegociosMenu.tsx",
+        "sha": "b27fb89e9be84a3adcba16c97e7921440368ec46",
+        "size": 754
+      },
+      {
+        "file": "components/ui/Marca.tsx",
+        "sha": "78ea9679b1eb37f10959614fd257bb4893761bc4",
+        "size": 3876
+      },
+      {
+        "file": "components/ui/NavItem.tsx",
+        "sha": "9aadff2f55ac798d18f449d69d62343abc0d5dcf",
+        "size": 1362
+      },
+      {
+        "file": "components/ui/NavegacaoCarregando.module.css",
+        "sha": "fdb617b5964fbd240090632e44bac300011ee501",
+        "size": 660
+      },
+      {
+        "file": "components/ui/NavegacaoCarregando.tsx",
+        "sha": "7ae7165bfc5fee51e04bae247774f954fb110df5",
+        "size": 1883
+      },
+      {
+        "file": "components/ui/NumeroQueConta.tsx",
+        "sha": "197fdd9de63ae8ca730f170e1f519660f8cd838f",
+        "size": 2689
+      },
+      {
+        "file": "components/ui/Pill.tsx",
+        "sha": "9d5e209eb1384540d8873a78d26bc20a28769a86",
+        "size": 1798
+      },
+      {
+        "file": "components/ui/PixelMark.tsx",
+        "sha": "85fd9189753b64338deca2d9caaf8360c9d8ef1c",
+        "size": 1289
+      },
+      {
+        "file": "components/ui/PreferenciaDeTema.tsx",
+        "sha": "2a37803f366ce2aed2fb010d2667c0cced7acd55",
+        "size": 390
+      },
+      {
+        "file": "components/ui/ProofCard.tsx",
+        "sha": "ad08095b92f944f551d901780b3bed75f8739ee6",
+        "size": 441
+      },
+      {
+        "file": "components/ui/Saudacao.tsx",
+        "sha": "22fe986e394e5722a73cd1ec797815cb6a6ab088",
+        "size": 1949
+      },
+      {
+        "file": "components/ui/SeletorDeAtividade.module.css",
+        "sha": "59d861a5a78f3d80bf72e6766ae9f8218a043d02",
+        "size": 1864
+      },
+      {
+        "file": "components/ui/SeletorDeAtividade.tsx",
+        "sha": "c985ec1b0f8e5e9ecbb9f27de8652a377b8ad49e",
+        "size": 5539
+      },
+      {
+        "file": "components/ui/SeletorDeNicho.tsx",
+        "sha": "18af5c36efe21d3f07b2cd826165e4fa3bc0c72d",
+        "size": 10043
+      },
+      {
+        "file": "lib/agencia/caminho-da-peca.ts",
+        "sha": "e0403b26957d96f4bd1b449da010c051d38289fa",
+        "size": 514
+      },
+      {
+        "file": "lib/agencia/contexto.ts",
+        "sha": "b220eb7247e81fedd718ffc75d636246451a6333",
+        "size": 6223
+      },
+      {
+        "file": "lib/agencia/da-sessao.ts",
+        "sha": "8a3f47ab1f8b2c877afefccbc6c52aa2cc0c9651",
+        "size": 6325
+      },
+      {
+        "file": "lib/agencia/entrada.ts",
+        "sha": "ded82de0f40405a1e36a2fc3792b02f56b0b3cab",
+        "size": 891
+      },
+      {
+        "file": "lib/agencia/habilitacao.ts",
+        "sha": "f7508027426b37dad2356d6d969f3c7278dadc6c",
+        "size": 336
+      },
+      {
+        "file": "lib/agencia/identidade-do-menu.ts",
+        "sha": "1a42550ccaee22265c65bde9fe1d478e6f0febe4",
+        "size": 605
+      },
+      {
+        "file": "lib/agencia/resumo-da-sessao.ts",
+        "sha": "b5b79ba636feb3226337dcd15641c4e2160b1b40",
+        "size": 1319
+      },
+      {
+        "file": "lib/agencia/resumo.ts",
+        "sha": "5f6c894528b67671fc86486dc2477bb0faa005e2",
+        "size": 3431
+      },
+      {
+        "file": "lib/agencia/vinculos-da-sessao.ts",
+        "sha": "c75b69b3709dba8ae463bc5f7d094c99e6d4bb4f",
+        "size": 1153
+      },
+      {
+        "file": "lib/agencia/vinculos.ts",
+        "sha": "dadc7e96b60c3ccedd8c49ef504381ba9b0f874f",
+        "size": 2664
+      },
+      {
+        "file": "lib/agenda/conciliacao.ts",
+        "sha": "902e5a1f2e9b61c488d64b6e83644ee92cc16d22",
+        "size": 7089
+      },
+      {
+        "file": "lib/agenda/descricao-reuniao.ts",
+        "sha": "0e09f3487616d5dba043cbbc72668ceca0225de4",
+        "size": 2156
+      },
+      {
+        "file": "lib/agenda/falhas-criacao.ts",
+        "sha": "c467fdddcca946e7196daa3ea087d426adecc542",
+        "size": 559
+      },
+      {
+        "file": "lib/agenda/google.ts",
+        "sha": "11d1d1737e66cdebf61631e9ced95970d2db2ded",
+        "size": 10515
+      },
+      {
+        "file": "lib/agenda/horarios.ts",
+        "sha": "453dc590333860f9effe65ef76275cce2d4579ba",
+        "size": 1135
+      },
+      {
+        "file": "lib/agenda/lembretes.ts",
+        "sha": "4bdc00a98eb42277adc3720c932a4334070c900f",
+        "size": 1618
+      },
+      {
+        "file": "lib/agenda/regras.ts",
+        "sha": "3b86ab68f709a531ecaaf357c0cadcaa228bfa94",
+        "size": 4730
+      },
+      {
+        "file": "lib/agentes/campos.ts",
+        "sha": "b6743b0f095132a71d75546212712762c748b881",
+        "size": 12185
+      },
+      {
+        "file": "lib/agentes/erros.ts",
+        "sha": "bb26a917defb9bc6b016e1ec9a6dc2d5fb7e96fe",
+        "size": 4049
+      },
+      {
+        "file": "lib/agentes/esquema.ts",
+        "sha": "fc15d5412f57e0bf5233956c9b2e6cb4134d4b55",
+        "size": 3756
+      },
+      {
+        "file": "lib/agentes/extrair-perfil.ts",
+        "sha": "643b50f9e986bab0b590bc4016745701a0bbc292",
+        "size": 7796
+      },
+      {
+        "file": "lib/agentes/numeros.ts",
+        "sha": "96d748cf50847b73c4ca42b238b3d20f20949d6a",
+        "size": 5590
+      },
+      {
+        "file": "lib/agentes/proposta.ts",
+        "sha": "769e0698cc92189c9dff0bb834a9d3da843c90a7",
+        "size": 6114
+      },
+      {
+        "file": "lib/agentes/revisao.ts",
+        "sha": "3521c328f15ae92441160f174e7a5cb0aaa6d9cf",
+        "size": 11094
+      },
+      {
+        "file": "lib/agentes/verificar.ts",
+        "sha": "e13db93b52fc3b11587900f3a079487d807b5693",
+        "size": 6496
+      },
+      {
+        "file": "lib/alertas/pendencias.ts",
+        "sha": "92f8312f12401786dd413127441e84716e8e0a5a",
+        "size": 966
+      },
+      {
+        "file": "lib/anuncios/contrato-meta.ts",
+        "sha": "f15c29464de37b6a375226b39f125b79c4492549",
+        "size": 10614
+      },
+      {
+        "file": "lib/anuncios/conversas-meta.ts",
+        "sha": "54f327de8f48c8168377b4834e2f07c725530c51",
+        "size": 1238
+      },
+      {
+        "file": "lib/anuncios/retorno-login.ts",
+        "sha": "06d8b9bbb347be0bea646121f07b6d7fbf588be8",
+        "size": 1113
+      },
+      {
+        "file": "lib/auth-destino.ts",
+        "sha": "d45d8f1441cd59167e718daee04c6e6b335ab98a",
+        "size": 616
+      },
+      {
+        "file": "lib/auth-errors.ts",
+        "sha": "05f5e48f03653400e1962b7b2896f10fada4da41",
+        "size": 8437
+      },
+      {
+        "file": "lib/auth-retomada-comercial-qa.ts",
+        "sha": "73762778556559675de0f1e09d3e1dfcdb57a3ab",
+        "size": 471
+      },
+      {
+        "file": "lib/auth-retomada-comercial.ts",
+        "sha": "60a9c229f8408cd70cdfeb2c52d55b8698c512de",
+        "size": 946
+      },
+      {
+        "file": "lib/auth-senha.ts",
+        "sha": "32a1fe7e1eb2d60b7c39c83ffbdd497256eca876",
+        "size": 1957
+      },
+      {
+        "file": "lib/backend/anuncios-do-negocio.ts",
+        "sha": "6366d955758cd1beb5cc1ac24f226a4ee950ceb6",
+        "size": 6689
+      },
+      {
+        "file": "lib/backend/ativacao.ts",
+        "sha": "408d37f4183194a102bdeda8bc8929ccb35ce19e",
+        "size": 10289
+      },
+      {
+        "file": "lib/backend/cadastro-operacional.ts",
+        "sha": "9fdf5b3690a54565604030b768a3d3735a38f0f4",
+        "size": 3807
+      },
+      {
+        "file": "lib/backend/cadastro.ts",
+        "sha": "0ea00c59e4a182bd41438b98e18848552bcef2cb",
+        "size": 7139
+      },
+      {
+        "file": "lib/backend/cliente.ts",
+        "sha": "b84bb853b9ce023ef3fccec7a083ab69cde30248",
+        "size": 12518
+      },
+      {
+        "file": "lib/backend/criativos-do-cliente.ts",
+        "sha": "3056a39ad3022599021d7c36ec2fac90abbc19e4",
+        "size": 10707
+      },
+      {
+        "file": "lib/backend/dia-seguinte.ts",
+        "sha": "767748857d4548c76b48b34b22b60063dde31180",
+        "size": 14533
+      },
+      {
+        "file": "lib/backend/erros.ts",
+        "sha": "7d93a7eab5e1ef82d45fb524aa393d740d30a66f",
+        "size": 9566
+      },
+      {
+        "file": "lib/backend/execucoes.ts",
+        "sha": "2551984a6d98d78ee2ec01b26e6da63b9f5e0505",
+        "size": 11580
+      },
+      {
+        "file": "lib/backend/index.ts",
+        "sha": "2c0810091fec8335bf91543da98004a769634204",
+        "size": 5141
+      },
+      {
+        "file": "lib/backend/metricas-da-carteira.ts",
+        "sha": "aed31076d267c0d3012b339aec0c8ac5dc4fa432",
+        "size": 3627
+      },
+      {
+        "file": "lib/backend/nichos.ts",
+        "sha": "17ffa931e3469cce2ec66927aa9f5483e96b1123",
+        "size": 5405
+      },
+      {
+        "file": "lib/backend/pre-requisitos.ts",
+        "sha": "f584a45aacd0f1212a1e2ae9c1bd870dd6993163",
+        "size": 4799
+      },
+      {
+        "file": "lib/cadastro/consultar.ts",
+        "sha": "a64519c26f916c215d2c65b0bd09968d177a866a",
+        "size": 1654
+      },
+      {
+        "file": "lib/cadastro/montar.ts",
+        "sha": "ce73f10673991b435f9b11353f4bdbdaf94c8504",
+        "size": 34925
+      },
+      {
+        "file": "lib/cadastro/pendencias.ts",
+        "sha": "f6120b63090f180335323f8729f5f651391540f5",
+        "size": 7577
+      },
+      {
+        "file": "lib/cadastro/procedencia.ts",
+        "sha": "24d4e526f2d076b152cf61d5ef0dadf8552067d4",
+        "size": 4458
+      },
+      {
+        "file": "lib/campanha/ativacao.ts",
+        "sha": "f8bc87b4a7e8f59388352eb0de910491209875f4",
+        "size": 18547
+      },
+      {
+        "file": "lib/campanha/carimbos.ts",
+        "sha": "a17f909186c9723dbfec3c752eb5a6efce4850c2",
+        "size": 3855
+      },
+      {
+        "file": "lib/campanha/pre-voo.ts",
+        "sha": "dacd3c8dadf30d4bd473e71175cac74eef1f3ed5",
+        "size": 12109
+      },
+      {
+        "file": "lib/comercial/oferta.ts",
+        "sha": "e0fce20cc56dc2e2b6d07b47dc23d2fbe116a35c",
+        "size": 1529
+      },
+      {
+        "file": "lib/contratacao/acesso-contratado.ts",
+        "sha": "129954c90dd3f3e78947e7e1c6e0f2dd13241039",
+        "size": 1556
+      },
+      {
+        "file": "lib/contratacao/acesso.ts",
+        "sha": "57befb8f322b1d004468594857c6ff05e7accdfd",
+        "size": 3143
+      },
+      {
+        "file": "lib/contratacao/ambiente-checkout.ts",
+        "sha": "9734ba4842337ffb82d2b53e2ff2dce53210ea15",
+        "size": 1858
+      },
+      {
+        "file": "lib/contratacao/ambiente-comercial-v1.ts",
+        "sha": "1608f6c30e4d74d392d4ae0f4b962951b0bace6b",
+        "size": 1679
+      },
+      {
+        "file": "lib/contratacao/ambiente-producao.ts",
+        "sha": "77e6e06fa296d00161bb9defaca1cc8d704f7b83",
+        "size": 3274
+      },
+      {
+        "file": "lib/contratacao/asaas-eventos.ts",
+        "sha": "09bda014a70c5bfae87c5c768fe0d269a40845eb",
+        "size": 2605
+      },
+      {
+        "file": "lib/contratacao/asaas-producao.ts",
+        "sha": "c8ff4382cb32e4befea4c05f1c3d2afa4fc5d6be",
+        "size": 1961
+      },
+      {
+        "file": "lib/contratacao/asaas-sandbox.ts",
+        "sha": "3fbc8845c749066f520d790fe64062cb1aa4e2b0",
+        "size": 2116
+      },
+      {
+        "file": "lib/contratacao/assinatura-apos-3ds.ts",
+        "sha": "91b1c889d47086b65c8c1d639ffe7c210bb6e87c",
+        "size": 4818
+      },
+      {
+        "file": "lib/contratacao/atribuir-cobertura-v1.ts",
+        "sha": "59908de5be15b5cb00dd5020e659eb4ccc603250",
+        "size": 2818
+      },
+      {
+        "file": "lib/contratacao/cadastro-contratado.ts",
+        "sha": "2ec8b9efd868b930e90740544e72869ded9842a4",
+        "size": 2237
+      },
+      {
+        "file": "lib/contratacao/cadastro-por-compra.ts",
+        "sha": "62b20118b795ac3368a927535a41e54acc66dfaa",
+        "size": 2580
+      },
+      {
+        "file": "lib/contratacao/cartao-3ds.ts",
+        "sha": "2efd486209b9050a801cea1bff728d0977a4d252",
+        "size": 2343
+      },
+      {
+        "file": "lib/contratacao/checkout-contexto-v1-servidor.ts",
+        "sha": "bb7db0ecb5714fa07c815c969637c57d3ff62728",
+        "size": 9614
+      },
+      {
+        "file": "lib/contratacao/checkout-contexto-v1.ts",
+        "sha": "672e5f57c0ff75dfd57304c21ceeb42bd12d945b",
+        "size": 8157
+      },
+      {
+        "file": "lib/contratacao/checkout-evento.ts",
+        "sha": "e9fb05e8565c8e02ba5629906b7dc3dc79a58374",
+        "size": 2382
+      },
+      {
+        "file": "lib/contratacao/cobertura-nominal-v1.ts",
+        "sha": "6514f2b9cf816d3c20b9c83ce090d5f3931d392f",
+        "size": 4171
+      },
+      {
+        "file": "lib/contratacao/comercial-v1-servidor.ts",
+        "sha": "a0fd68168960854ceb70c8909a57319b46b0e9f7",
+        "size": 871
+      },
+      {
+        "file": "lib/contratacao/comercial-v1.ts",
+        "sha": "64dc7b79ab0846f482992ccbb3b6fcfce603eb13",
+        "size": 8778
+      },
+      {
+        "file": "lib/contratacao/competencias-fiscais.ts",
+        "sha": "5455869065771a4570808f6ffb2e1872a31b94cd",
+        "size": 1975
+      },
+      {
+        "file": "lib/contratacao/confirmacao-canonica.ts",
+        "sha": "905c6c350e8ec0658e13a988d233663aeaf4eb7f",
+        "size": 1616
+      },
+      {
+        "file": "lib/contratacao/consultar-estado-pagamento.ts",
+        "sha": "cd9407cc16bdcea4fac53d08ca22acce55a6af40",
+        "size": 1241
+      },
+      {
+        "file": "lib/contratacao/contexto-comercial-v1.ts",
+        "sha": "d25a98bd448dc8857514f4e7fdd264dfa0674f53",
+        "size": 2179
+      },
+      {
+        "file": "lib/contratacao/contrato-calendario-qa-servidor.ts",
+        "sha": "c214828bcde61334e13600578fbdd9186b9d5253",
+        "size": 6396
+      },
+      {
+        "file": "lib/contratacao/contrato-calendario-qa.ts",
+        "sha": "cbe03d48524e1eab8c24b9ee142f86bb4e6cb071",
+        "size": 7398
+      },
+      {
+        "file": "lib/contratacao/dados-cartao.ts",
+        "sha": "0ab7853ef08843635c5c561926d5647a4488472e",
+        "size": 1954
+      },
+      {
+        "file": "lib/contratacao/direito-financeiro-nominal-v1.ts",
+        "sha": "667869caf91876eff5f2d618e076ae1bc9aca31b",
+        "size": 2133
+      },
+      {
+        "file": "lib/contratacao/direito-por-pedido.ts",
+        "sha": "61338c6e86fd39a35ac7460e59dae4448e02117c",
+        "size": 1149
+      },
+      {
+        "file": "lib/contratacao/documento-contratante.ts",
+        "sha": "55f92aa75ca87ad92f2e26b97afae9a318aecfb5",
+        "size": 2483
+      },
+      {
+        "file": "lib/contratacao/documentos.ts",
+        "sha": "028dab3dd3ba18bdd9fc9e401d212c9c0aa175af",
+        "size": 582
+      },
+      {
+        "file": "lib/contratacao/email-pagamento.ts",
+        "sha": "b506ea78d444b25d9b6b152ba3236be856fa64e9",
+        "size": 3586
+      },
+      {
+        "file": "lib/contratacao/ensaio-encerrado.ts",
+        "sha": "46000464e1af4436cd58fcefc6ae6a0b16711a8a",
+        "size": 6186
+      },
+      {
+        "file": "lib/contratacao/entrega-contexto-v1.ts",
+        "sha": "a9273e661df20da151461e01c873982c592d553d",
+        "size": 2847
+      },
+      {
+        "file": "lib/contratacao/estado-inicial-nominal-v1.ts",
+        "sha": "d32ed8e087b73dd78001cfad561a4ff6558b21e6",
+        "size": 1951
+      },
+      {
+        "file": "lib/contratacao/estado-pagamento-publico.ts",
+        "sha": "0a05500081ad0263f029c7a37f3fd7490758cec7",
+        "size": 3069
+      },
+      {
+        "file": "lib/contratacao/estado.ts",
+        "sha": "70dd4613e308ae1f2b9d201a37c41d6ad07f2abe",
+        "size": 2299
+      },
+      {
+        "file": "lib/contratacao/evento-financeiro.ts",
+        "sha": "0a83fe5edb3bdb6fa3ad0b0ea4565811a06e15df",
+        "size": 2592
+      },
+      {
+        "file": "lib/contratacao/evento-sem-pedido.ts",
+        "sha": "43d6cde28b2fa9d87d02fa55927b425d076cf157",
+        "size": 2621
+      },
+      {
+        "file": "lib/contratacao/evidencia-manual-servidor.ts",
+        "sha": "237030574ae1fbcae997c3039727cdf741d8cb6a",
+        "size": 2021
+      },
+      {
+        "file": "lib/contratacao/evidencia-manual.ts",
+        "sha": "b974560f943acefbb8d73dbc4c7992c29dc60866",
+        "size": 3623
+      },
+      {
+        "file": "lib/contratacao/financeiro-contexto-v1.ts",
+        "sha": "bfbb5bc7aa76907cd28e70f80e406aebe4e5f35e",
+        "size": 8223
+      },
+      {
+        "file": "lib/contratacao/fluxo-cartao-mensal.ts",
+        "sha": "b02be153ae8d74a635aafcb5685559b9ed2e0ad4",
+        "size": 2785
+      },
+      {
+        "file": "lib/contratacao/handoff-comercial-v1.ts",
+        "sha": "ca2a0fa097eed881d91e5d2a0fb612f3a783c4da",
+        "size": 2636
+      },
+      {
+        "file": "lib/contratacao/iniciar-pagamento.ts",
+        "sha": "37302f2b94b2eeb139393efc97eb69c66aa21561",
+        "size": 14496
+      },
+      {
+        "file": "lib/contratacao/ler-cobertura-nominal-v1.ts",
+        "sha": "472ee0b920a3008a2364d1c5fd8e479c166f33b2",
+        "size": 10290
+      },
+      {
+        "file": "lib/contratacao/mensagens-contexto-v1.ts",
+        "sha": "67383cb78994ecbe435da19b06cebd54bdb096ab",
+        "size": 4387
+      },
+      {
+        "file": "lib/contratacao/mensagens-renovacao-contexto-v1.ts",
+        "sha": "faf2f0f2737132c5711ac004f5c60549c1ea3a03",
+        "size": 1134
+      },
+      {
+        "file": "lib/contratacao/origem-asaas-servidor.ts",
+        "sha": "a85ad70e60437fb30262a052e4b48fe47294eccd",
+        "size": 842
+      },
+      {
+        "file": "lib/contratacao/origem-asaas.ts",
+        "sha": "6c1e0588fdb9495a96124c4ee3fd39889ac33194",
+        "size": 595
+      },
+      {
+        "file": "lib/contratacao/pagamento-evento.ts",
+        "sha": "74171133f26272b0e8a73a37418e5d3e4714cb2d",
+        "size": 2469
+      },
+      {
+        "file": "lib/contratacao/pedido-assistido.ts",
+        "sha": "7ad0d3cad6a06fc8d932ffa9545f67c3b7837d3e",
+        "size": 4668
+      },
+      {
+        "file": "lib/contratacao/pedidos-nominais-operador-v1.ts",
+        "sha": "ef061498cb94016de2b558543c2aa22cd9722414",
+        "size": 10230
+      },
+      {
+        "file": "lib/contratacao/piloto-nota-qa-servidor.ts",
+        "sha": "a49572ac8a9c9561e4c7a046220e7017b45ee8c1",
+        "size": 3830
+      },
+      {
+        "file": "lib/contratacao/piloto-nota-qa.ts",
+        "sha": "e51b8a6fa601240e34abeaf243249bd8b22c2707",
+        "size": 5828
+      },
+      {
+        "file": "lib/contratacao/preco.ts",
+        "sha": "2acfca280f3f86882ddae3651ea474ed0c083e96",
+        "size": 1182
+      },
+      {
+        "file": "lib/contratacao/precontrato-qa-servidor.ts",
+        "sha": "807697e4425b8af2bd9ded4dac9f7eddc879e10b",
+        "size": 5726
+      },
+      {
+        "file": "lib/contratacao/precontrato-qa.ts",
+        "sha": "14143bd339344deee492f73a726dadf1814e5d59",
+        "size": 1985
+      },
+      {
+        "file": "lib/contratacao/preparar-cobertura-nominal-v1.ts",
+        "sha": "607f19b3c7e1283c10eae9eec03eb94d6c4f7154",
+        "size": 5256
+      },
+      {
+        "file": "lib/contratacao/preparo-assinatura.ts",
+        "sha": "46cb9b55fa4ef444e0e53669214e2d767151985b",
+        "size": 1937
+      },
+      {
+        "file": "lib/contratacao/processar-assinatura-3ds.ts",
+        "sha": "cb7058cfc0a13053a633afa7c17fdce3fd6edce8",
+        "size": 4794
+      },
+      {
+        "file": "lib/contratacao/processar-email-pagamento.ts",
+        "sha": "5062413080871fdcafa87a77fe4b1115c3c4d9df",
+        "size": 6339
+      },
+      {
+        "file": "lib/contratacao/processar-entrega-contexto-v1.ts",
+        "sha": "417b665930898284db0b0c2e92580f1526bf51b7",
+        "size": 6106
+      },
+      {
+        "file": "lib/contratacao/processar-financeiro-contexto-v1.ts",
+        "sha": "5806c36e94cdecff8d0665ac0f2f1533217096fc",
+        "size": 9842
+      },
+      {
+        "file": "lib/contratacao/processar-recorrencia-contexto-v1.ts",
+        "sha": "74d613ff6e0c7f177fe01efd2e4147fcb3157c99",
+        "size": 11006
+      },
+      {
+        "file": "lib/contratacao/provedor-compra.ts",
+        "sha": "34ac74a7d3eff675c14d8e0603dc140b3ae294d1",
+        "size": 2023
+      },
+      {
+        "file": "lib/contratacao/qualificacao.ts",
+        "sha": "51d7529bda6ed6b7496e46bba7bb859cd7e6f23d",
+        "size": 2859
+      },
+      {
+        "file": "lib/contratacao/recorrencia-contexto-v1.ts",
+        "sha": "2104dd5a7440e055694064664e12a1bb6fab3d55",
+        "size": 3756
+      },
+      {
+        "file": "lib/contratacao/retentativa-cartao.ts",
+        "sha": "4ad29c6f5f25383e026665914e6615abba4b5776",
+        "size": 738
+      },
+      {
+        "file": "lib/contratacao/trava-campanha.ts",
+        "sha": "a1223e41b34d08d0a03beac5ea0ff382b1592e70",
+        "size": 2388
+      },
+      {
+        "file": "lib/contratacao/url-checkout.ts",
+        "sha": "a2d2f7b283b6b5bd5c8882ff98c792aa8dfd1a45",
+        "size": 388
+      },
+      {
+        "file": "lib/contratacao/vincular-core.ts",
+        "sha": "f2c1ebe42623a13d978192a0369f9f8baa8b8cc7",
+        "size": 3956
+      },
+      {
+        "file": "lib/contratacao/vincular.ts",
+        "sha": "ca53d80e37b091c86686232320b6c27b2f1355af",
+        "size": 1226
+      },
+      {
+        "file": "lib/contratacao/webhook-pagamento.ts",
+        "sha": "5fd2105600c61aa2576290bac529c188d19f7943",
+        "size": 11681
+      },
+      {
+        "file": "lib/criativos/briefing-geracao.ts",
+        "sha": "e4f2ca2e0e0a5ea3db6467c6b6daf0c720a6b90f",
+        "size": 7499
+      },
+      {
+        "file": "lib/criativos/carregar-marca-da-sessao.ts",
+        "sha": "3fc94482edaa42a9dcb85284704aa7f4c511e4f7",
+        "size": 3748
+      },
+      {
+        "file": "lib/criativos/contexto-do-negocio-da-sessao.ts",
+        "sha": "2016ded9bace72d296698e694cc12dc5accd2064",
+        "size": 1821
+      },
+      {
+        "file": "lib/criativos/contexto-do-negocio.ts",
+        "sha": "ae14a281a522f5bf0678cfeb5fd9eaa6d81e39b9",
+        "size": 3105
+      },
+      {
+        "file": "lib/criativos/documentos-geracao.ts",
+        "sha": "e6a52b5b52ccda7db5b16dd4c529ab8a7f98d736",
+        "size": 1800
+      },
+      {
+        "file": "lib/criativos/envio.ts",
+        "sha": "f28fcbb871fee170841225edc53e1f799e5c649c",
+        "size": 11121
+      },
+      {
+        "file": "lib/criativos/espera.ts",
+        "sha": "7255cd3fd9a0080a3ce2fbd29df9d6dfa9a7fb66",
+        "size": 510
+      },
+      {
+        "file": "lib/criativos/galeria-da-sessao.ts",
+        "sha": "29db72ee15bd5f68ca7e330310f87076a196ecef",
+        "size": 15490
+      },
+      {
+        "file": "lib/criativos/geracao/backend-da-sessao.ts",
+        "sha": "3d62e661449c127ed5e5a4fa272765c1c3a71a04",
+        "size": 7365
+      },
+      {
+        "file": "lib/criativos/geracao/configuracao-app.ts",
+        "sha": "ca9d1fca35abc0c1f5e149119b3dfb84b706414d",
+        "size": 656
+      },
+      {
+        "file": "lib/criativos/geracao/contexto-referencia-publica.ts",
+        "sha": "a636224c65fe82a5bea1eb07be47e6b58dd37b31",
+        "size": 19481
+      },
+      {
+        "file": "lib/criativos/geracao/contexto.ts",
+        "sha": "8b2e9afbd7419916ac6c4cfb262ac6f975032021",
+        "size": 4883
+      },
+      {
+        "file": "lib/criativos/geracao/contrato-fila.ts",
+        "sha": "48efe2e7d56e82ab17d72ecdfee158e1bab2c01a",
+        "size": 9261
+      },
+      {
+        "file": "lib/criativos/geracao/imagem-privada.ts",
+        "sha": "575c20ba7600506a1dbb9a7d8e2285481bbbb2d7",
+        "size": 6485
+      },
+      {
+        "file": "lib/criativos/geracao/png-local.ts",
+        "sha": "6794adaac36a2f750104f78f371828f3142aff43",
+        "size": 3384
+      },
+      {
+        "file": "lib/criativos/geracao/prova-propria-v3.ts",
+        "sha": "82d7862b87af5b93ac1fde46413457dbb8cf7688",
+        "size": 7173
+      },
+      {
+        "file": "lib/criativos/geracao/prova-v2-da-sessao.ts",
+        "sha": "9b9c4314536f0fd9bafa525ffbec35fb7f105153",
+        "size": 6714
+      },
+      {
+        "file": "lib/criativos/geracao/provedor.ts",
+        "sha": "855fd41dc2efb6f9295e152ca80d34002a4d54fa",
+        "size": 1027
+      },
+      {
+        "file": "lib/criativos/geracao/repositorio-local.ts",
+        "sha": "343861f06099924470025a3d1d9baa8a0c2edfd6",
+        "size": 7805
+      },
+      {
+        "file": "lib/criativos/geracao/revisao-da-sessao.ts",
+        "sha": "f3fa51c0c4e37de3d555600c41841e7dde8e9a01",
+        "size": 6448
+      },
+      {
+        "file": "lib/criativos/geracao/revisao-id.ts",
+        "sha": "60c0cb093683001d9a5d272a90e392d04f681192",
+        "size": 1705
+      },
+      {
+        "file": "lib/criativos/geracao/servico-local.ts",
+        "sha": "a2f74a02ea81b966b0eeae62f474a8a8a7c99092",
+        "size": 9780
+      },
+      {
+        "file": "lib/criativos/geracao/triangulo-contexto.ts",
+        "sha": "dc293e665c31c388627d07c94c49f21588bbb4e1",
+        "size": 10664
+      },
+      {
+        "file": "lib/criativos/intencao-envio.ts",
+        "sha": "bca1ab89e08c77a4cb6cae0f0ceb75bd9b0c4f69",
+        "size": 5283
+      },
+      {
+        "file": "lib/criativos/limites.d.mts",
+        "sha": "d7ad0a75850e08b0831a067f6405b1ae869e5fd9",
+        "size": 595
+      },
+      {
+        "file": "lib/criativos/limites.mjs",
+        "sha": "c582acd1b3c2eb529d3af898215cdcfd312baaf2",
+        "size": 6368
+      },
+      {
+        "file": "lib/criativos/modelo-html/contrato.ts",
+        "sha": "8c8c2ca362c7fc7f0dda081c01e3524e91ff3671",
+        "size": 6980
+      },
+      {
+        "file": "lib/criativos/modelo-html/da-sessao.ts",
+        "sha": "8aea40722e1a7d689aa4fcaf66a4974028f612f0",
+        "size": 3387
+      },
+      {
+        "file": "lib/criativos/modelo-html/renderizar.ts",
+        "sha": "a259b854308511ac7d658050e3f24ac53400668c",
+        "size": 7500
+      },
+      {
+        "file": "lib/criativos/modelo-html/servico.ts",
+        "sha": "eb88abe61743787f62d7938a1c88664b7f042333",
+        "size": 3707
+      },
+      {
+        "file": "lib/criativos/orientacao-externa.ts",
+        "sha": "5899c092ee3806d776de7d697db60b135643968a",
+        "size": 4203
+      },
+      {
+        "file": "lib/criativos/paginacao.ts",
+        "sha": "b4ba185717ed35bfea21abb35592ec3e6d52edf3",
+        "size": 1245
+      },
+      {
+        "file": "lib/criativos/peca.ts",
+        "sha": "3bd37c9bd0e34ce036c09898527d1a7e593cf310",
+        "size": 6383
+      },
+      {
+        "file": "lib/criativos/pedido-imagem.ts",
+        "sha": "e20527ddf665e7e0f8d99e2fb0889140880a9677",
+        "size": 6004
+      },
+      {
+        "file": "lib/criativos/pedidos-da-sessao.ts",
+        "sha": "9b8fe11dc013d2bf65b36fda88f48329ccb9dd33",
+        "size": 4231
+      },
+      {
+        "file": "lib/criativos/porta-geracao.ts",
+        "sha": "c40e27904115f11df242b51dd42c4d98f3f78162",
+        "size": 4133
+      },
+      {
+        "file": "lib/criativos/prevoo-geracao.ts",
+        "sha": "4024369a4add03737cbd85e3f1ef683d65f35e12",
+        "size": 2218
+      },
+      {
+        "file": "lib/criativos/publicacao.ts",
+        "sha": "37fbc2dd62005478c133855789bb9dc056db10f2",
+        "size": 3097
+      },
+      {
+        "file": "lib/criativos/revisao.ts",
+        "sha": "dde12abcddb05c833aecc70d125831133a034c8e",
+        "size": 2178
+      },
+      {
+        "file": "lib/criativos/selecionar-marca.ts",
+        "sha": "8af7f7a1b3efb586cff6fc00abacb15b41549c35",
+        "size": 3989
+      },
+      {
+        "file": "lib/criativos/veredito.ts",
+        "sha": "6d5ea9118c38c1397841bc3dd58b7b2b894ec704",
+        "size": 4585
+      },
+      {
+        "file": "lib/decisoes/visibilidade.ts",
+        "sha": "355baa1967405dc8eebc3163a113a75f8478654a",
+        "size": 225
+      },
+      {
+        "file": "lib/dev/fixtures-inicio.ts",
+        "sha": "f1783a36390f4512e336941910adbe63769ffd69",
+        "size": 11443
+      },
+      {
+        "file": "lib/dev/fixtures-revops.ts",
+        "sha": "bacd8860e097ec1be7eb2e1ef1b16e6c1d97c00b",
+        "size": 3176
+      },
+      {
+        "file": "lib/dia-seguinte/dia.ts",
+        "sha": "be2ec578175ee557a10a38815e82b07000d53cf7",
+        "size": 3504
+      },
+      {
+        "file": "lib/dia-seguinte/dias-em-aberto.ts",
+        "sha": "4abb57bee9fd13d9185573b742caf66d09e6c4d8",
+        "size": 10979
+      },
+      {
+        "file": "lib/dia-seguinte/exibir.ts",
+        "sha": "dfa939ebfc2425857312f58c3362571e1c789587",
+        "size": 5020
+      },
+      {
+        "file": "lib/dia-seguinte/pendentes.ts",
+        "sha": "1b8d503bcaf09bb48c72c6178ec82a78db348c6f",
+        "size": 5435
+      },
+      {
+        "file": "lib/dia-seguinte/pergunta.ts",
+        "sha": "e95c9bc73e49bfa239b2c4962dd8b940297068c9",
+        "size": 7609
+      },
+      {
+        "file": "lib/dia-seguinte/resposta.ts",
+        "sha": "37de6867c752da3a7cf210897eca7ce9aa0e267e",
+        "size": 6771
+      },
+      {
+        "file": "lib/dia-seguinte/tipos.ts",
+        "sha": "945ae4c33d99550f42a7dca59cb421a0a103337c",
+        "size": 17956
+      },
+      {
+        "file": "lib/dia-seguinte/validar.ts",
+        "sha": "5c3ee81087bcd1928717f40b1f79ee841cc9cafc",
+        "size": 15394
+      },
+      {
+        "file": "lib/estado/cliente.ts",
+        "sha": "5beaeae8e2878f1017b5407df0227421936e888e",
+        "size": 28184
+      },
+      {
+        "file": "lib/estado/frases.ts",
+        "sha": "d0da26ffb773d43f4c2447a4fbee9b1389e84fb5",
+        "size": 49866
+      },
+      {
+        "file": "lib/exemplo.ts",
+        "sha": "7cb448cf3111290d22b24223cd186259da112cd4",
+        "size": 9756
+      },
+      {
+        "file": "lib/formato.ts",
+        "sha": "d44aa5a31bafceda9ff34bdc20a9d95ae7086b13",
+        "size": 7882
+      },
+      {
+        "file": "lib/gestor/caminhos-marca.ts",
+        "sha": "6568b75bf683d9eaa53f01254f0e90f1c074b5df",
+        "size": 841
+      },
+      {
+        "file": "lib/gestor/carregar-homologacao.ts",
+        "sha": "283b3e024e2a7df5bcf85e72d5b319aeb9e0a6ab",
+        "size": 2375
+      },
+      {
+        "file": "lib/gestor/compras.ts",
+        "sha": "f0da8e29cbf72b889941b189c4f16afe7b866193",
+        "size": 5107
+      },
+      {
+        "file": "lib/gestor/contrato-metricas.ts",
+        "sha": "9a70d81d32936747b48676f4a7799d05f25cd505",
+        "size": 11717
+      },
+      {
+        "file": "lib/gestor/escopo-da-mesa.ts",
+        "sha": "507ec4aedd26ec3500f6a04db96f9daa86dbc13b",
+        "size": 3186
+      },
+      {
+        "file": "lib/gestor/homologacao-qa.ts",
+        "sha": "f9c0a722fc43c150c5b9f852d171b415a91d73fd",
+        "size": 1637
+      },
+      {
+        "file": "lib/gestor/limites-carteira.ts",
+        "sha": "c5ffcab6189cac9dfb0736389eaa0c6e78ff201a",
+        "size": 1611
+      },
+      {
+        "file": "lib/gestor/painel.ts",
+        "sha": "4332e6dda1f0b3324debbf02e936f807446a613a",
+        "size": 11277
+      },
+      {
+        "file": "lib/gestor/portfolio.ts",
+        "sha": "2198eaf38f6705057c59c29f3fed493e9cb193c1",
+        "size": 12381
+      },
+      {
+        "file": "lib/gestor/preparacao.ts",
+        "sha": "9abd5b6f3faf654df48f9aa58018377870e86b99",
+        "size": 1556
+      },
+      {
+        "file": "lib/gestor/proximas-acoes.ts",
+        "sha": "169b94a6deef315cb68f9feaeaeca7fcd64659c0",
+        "size": 3577
+      },
+      {
+        "file": "lib/gestor/recepcao-comercial-qa.ts",
+        "sha": "033c7175243584694ee4a299db26e43826b238ba",
+        "size": 6884
+      },
+      {
+        "file": "lib/gestor/revisao-pendente.ts",
+        "sha": "75920b9ef5e55a4fe3481d49c6213d6c8ab1afca",
+        "size": 1616
+      },
+      {
+        "file": "lib/gestor/sincronizar-revisao.ts",
+        "sha": "59b1ea588ed98b082dd07a63212cea9642a4397f",
+        "size": 4322
+      },
+      {
+        "file": "lib/gestor/tarefas.ts",
+        "sha": "db5360d2d6c9a506ed5b56ff0291e8403505213f",
+        "size": 2343
+      },
+      {
+        "file": "lib/identidade/armazenar.ts",
+        "sha": "8123556fe90853a108612c525429257644f191ec",
+        "size": 12052
+      },
+      {
+        "file": "lib/identidade/cores-da-logo.ts",
+        "sha": "10280433b1728621f56601c6489d5a654ac768b7",
+        "size": 6632
+      },
+      {
+        "file": "lib/identidade/cores-do-logo-salvo.ts",
+        "sha": "c66b6d5574a6ba492ab2c8e44f9b058bde94ef0d",
+        "size": 2008
+      },
+      {
+        "file": "lib/identidade/cores-do-pdf.ts",
+        "sha": "34b0f496da1ea6b8b2bd29d32493550ac88d1a42",
+        "size": 2276
+      },
+      {
+        "file": "lib/identidade/dimensoes.ts",
+        "sha": "9c2c0524adaf5615a8e56e953212df119b7a5d51",
+        "size": 3985
+      },
+      {
+        "file": "lib/identidade/paleta.ts",
+        "sha": "6301f38fce785e8f1ea09fb7797a382ddb0ab794",
+        "size": 1094
+      },
+      {
+        "file": "lib/identidade/preparar-arquivo-cliente.ts",
+        "sha": "91903ee0f7348a4108e899566b0df9764b684667",
+        "size": 3622
+      },
+      {
+        "file": "lib/identidade/proveniencia-upload.ts",
+        "sha": "8a907005c024a11f9f54204c77f98098e6c4f47b",
+        "size": 717
+      },
+      {
+        "file": "lib/identidade/regras.ts",
+        "sha": "1485f744183f7b2d1cffe8b3cabac1d7994600a2",
+        "size": 4647
+      },
+      {
+        "file": "lib/identidade/tipo-foto.ts",
+        "sha": "6f07e62c1570362051c714a6fbcdba9e9b45fdd7",
+        "size": 838
+      },
+      {
+        "file": "lib/inicio/expectativa-de-resultados.ts",
+        "sha": "4048834184cea9fcc7338a646f6a65717a2953c7",
+        "size": 1173
+      },
+      {
+        "file": "lib/inicio/periodo.ts",
+        "sha": "4abab69737906b3dd8bf8f4bd58e823f93db9d8a",
+        "size": 3804
+      },
+      {
+        "file": "lib/inicio/resumo-meta.ts",
+        "sha": "d8eb521e015ae3a77d72e6473684c32761cef805",
+        "size": 3557
+      },
+      {
+        "file": "lib/inicio/serie-meta.ts",
+        "sha": "1fbac3a40b0cd2e51d92e851830b2a4a04747a44",
+        "size": 2773
+      },
+      {
+        "file": "lib/jev/avaliar-cortes.ts",
+        "sha": "fcad3b2f3a29510d078b00eb09ba53136a41a009",
+        "size": 2630
+      },
+      {
+        "file": "lib/jev/catalogo-barbearia.ts",
+        "sha": "18948c646a800db74d1033a19fb47ae76a8ecef0",
+        "size": 1291
+      },
+      {
+        "file": "lib/jev/catalogo-da-sessao.ts",
+        "sha": "51039835e21a290369c9475c665721f72ecadab7",
+        "size": 855
+      },
+      {
+        "file": "lib/jev/criativos-piloto.ts",
+        "sha": "80c293966a0b93f6d1a45f5ec0478d8efd8781c9",
+        "size": 7178
+      },
+      {
+        "file": "lib/jev/fila-do-gestor.ts",
+        "sha": "d3458f200647ab1c02de73cf448a4ed1ae0109a0",
+        "size": 831
+      },
+      {
+        "file": "lib/jev/lote-referencias.ts",
+        "sha": "df47b91bcefa7b1bf227d57040e9e4d3730a40fd",
+        "size": 5282
+      },
+      {
+        "file": "lib/jev/referencias-aprovadas-da-sessao.ts",
+        "sha": "7dd0d50f7a2c9adc830fc80c3cdda2a0f1be2275",
+        "size": 3815
+      },
+      {
+        "file": "lib/jev/triagem-referencias.ts",
+        "sha": "61989a725eace9f3190c5451f767fb3fd8054fdb",
+        "size": 4073
+      },
+      {
+        "file": "lib/jev/triagem.ts",
+        "sha": "90b05fe2eca578c75efb5e3e30807439232b6674",
+        "size": 1879
+      },
+      {
+        "file": "lib/jev/typesafe.ts",
+        "sha": "291855075285d832768719a97a8f4958d0ebcfb3",
+        "size": 3842
+      },
+      {
+        "file": "lib/meta/erros.ts",
+        "sha": "c0138e8adc1cf8ffbfdb518da06118f5f5dd2c86",
+        "size": 4339
+      },
+      {
+        "file": "lib/meta/geo.ts",
+        "sha": "1475de8bbd0767a6072f10a7ff10a47f1231279a",
+        "size": 7376
+      },
+      {
+        "file": "lib/meta/graph.ts",
+        "sha": "6da27019fcd84caf9808eac5b12aaf95fcdc714a",
+        "size": 7781
+      },
+      {
+        "file": "lib/meta/marketing.ts",
+        "sha": "6dda943eb0244915e9977a4ae4c1e88206081d7f",
+        "size": 5432
+      },
+      {
+        "file": "lib/meta/oauth-state.ts",
+        "sha": "fe7316e3d972e5e48048e1b294e8148f0c535562",
+        "size": 130
+      },
+      {
+        "file": "lib/meta/oauth.ts",
+        "sha": "90c684f77c6d0c6b2447cf0711c81eafbe5a090b",
+        "size": 12337
+      },
+      {
+        "file": "lib/meta/orcamento.ts",
+        "sha": "e6ccf3d128445040c98629c877e245e46bf5d475",
+        "size": 6910
+      },
+      {
+        "file": "lib/meta/publicar.ts",
+        "sha": "f0ede665f2f7f03e705c480d6858dd1142527f3b",
+        "size": 27962
+      },
+      {
+        "file": "lib/meta/signed-request.ts",
+        "sha": "da569a702a918a9537eecec5306a4c132602736e",
+        "size": 4918
+      },
+      {
+        "file": "lib/multiconta/ativo.ts",
+        "sha": "3d2ef7a59734edc90fd9b60c620205c4fba07664",
+        "size": 6152
+      },
+      {
+        "file": "lib/multiconta/cnpjs.ts",
+        "sha": "61b718a418210a3d2d835ad1fac51e9e9ef3100a",
+        "size": 1526
+      },
+      {
+        "file": "lib/multiconta/elegibilidade.ts",
+        "sha": "bc25487e9ee0450cc0bf83d1e2a87edf9ad1eaca",
+        "size": 4162
+      },
+      {
+        "file": "lib/multiconta/escolha.ts",
+        "sha": "f97ad40380e6293403ed4a32fb774665a0a70112",
+        "size": 1194
+      },
+      {
+        "file": "lib/multiconta/identificacao.ts",
+        "sha": "2cf6f41794fcb3d7e38b2b88b51cf85096199cf5",
+        "size": 1090
+      },
+      {
+        "file": "lib/multiconta/logos.ts",
+        "sha": "5cb0fa56b2a33904b0f3bcadb9199a27a4ffb2ac",
+        "size": 2013
+      },
+      {
+        "file": "lib/multiconta/paginacao.ts",
+        "sha": "02957b28bf3b52d060b9cb65b443e7ca68e2a116",
+        "size": 1353
+      },
+      {
+        "file": "lib/nichos/busca.ts",
+        "sha": "093e1be37fb5dc53f0475dedb8c8ebbfdbe261d9",
+        "size": 8669
+      },
+      {
+        "file": "lib/nichos/escolha.ts",
+        "sha": "1b2f859b139f126d75e387304c0ca4f24f4a2ba2",
+        "size": 4330
+      },
+      {
+        "file": "lib/nichos/tipos.ts",
+        "sha": "2844102465f5642b31fd8535ed19a30eb3c2041c",
+        "size": 3009
+      },
+      {
+        "file": "lib/nichos/validar.ts",
+        "sha": "06c5cf51c0a9e9c3d878eca64275e6b132684644",
+        "size": 4559
+      },
+      {
+        "file": "lib/onboarding/atividades.ts",
+        "sha": "fa4cc0e7e12f7966027d6ca1e8b00adee123bfd7",
+        "size": 7697
+      },
+      {
+        "file": "lib/onboarding/bloco-um.ts",
+        "sha": "bf56eef2890ca35709eb5462104df3eb5f8c9fb8",
+        "size": 2166
+      },
+      {
+        "file": "lib/onboarding/briefing-trafego.ts",
+        "sha": "333f1c7036befe6fbafda4ff96b09dde38b7b0b9",
+        "size": 1829
+      },
+      {
+        "file": "lib/onboarding/conclusao.ts",
+        "sha": "cf3ea63fae49258e913ac9743dde29db62a27cb4",
+        "size": 3559
+      },
+      {
+        "file": "lib/onboarding/documento.ts",
+        "sha": "8ccfa5a31ea39f56f956ea2b913f54b107c3c0bd",
+        "size": 190
+      },
+      {
+        "file": "lib/onboarding/enderecos.ts",
+        "sha": "0100a3760a5b2ccbe4aac276ced55b7b11807e55",
+        "size": 1018
+      },
+      {
+        "file": "lib/onboarding/entrada.ts",
+        "sha": "b1d0b20c9a2caee9c1e6eb950d5a2700c0f49b7e",
+        "size": 406
+      },
+      {
+        "file": "lib/onboarding/fala-ao-vivo.ts",
+        "sha": "ce846141c46a4df432addd511c1cbce41305760f",
+        "size": 5419
+      },
+      {
+        "file": "lib/onboarding/localizacao.ts",
+        "sha": "d07831cea7064e51439c0ca27e89e70b547e2011",
+        "size": 525
+      },
+      {
+        "file": "lib/onboarding/marca.ts",
+        "sha": "f2947a96afa75633a5376f7f056a10dba92e2858",
+        "size": 2400
+      },
+      {
+        "file": "lib/onboarding/pendencia-do-negocio.ts",
+        "sha": "1d8ee50a21c4ae1427bc8fb9445147fc6b6d3c2e",
+        "size": 2361
+      },
+      {
+        "file": "lib/onboarding/referencia-preco.ts",
+        "sha": "4ece5259205128fa8895679b2b34b26a9861155e",
+        "size": 3815
+      },
+      {
+        "file": "lib/onboarding/voz.ts",
+        "sha": "dfc2fc50488744e91c818cf45c9b552067aa9fc4",
+        "size": 1891
+      },
+      {
+        "file": "lib/perfil/catalogo-cliente.ts",
+        "sha": "b3d8edae5c29b71ce61a85bcb7e063f774d00de9",
+        "size": 19365
+      },
+      {
+        "file": "lib/perfil/ficha-operador.ts",
+        "sha": "ab78796f2f1a32c20f2abc1bcfe2582bd8b00b91",
+        "size": 5840
+      },
+      {
+        "file": "lib/perfil/revisao-cliente.ts",
+        "sha": "e884aedc7f7c5d8c63bcd234c8a93b9c5bbcb911",
+        "size": 9826
+      },
+      {
+        "file": "lib/perfil/valores.ts",
+        "sha": "d2860c2d20934d70381f40b3dd790514f26f0211",
+        "size": 6051
+      },
+      {
+        "file": "lib/piloto-qa/acesso.ts",
+        "sha": "15b4eadb7bff24a84297fd201bd37d6a2fbe3113",
+        "size": 1598
+      },
+      {
+        "file": "lib/pipeline/conferir-cadastro-operacional.ts",
+        "sha": "f62a5cf44f3cfb33555107d62cb2fb0bdc762030",
+        "size": 2893
+      },
+      {
+        "file": "lib/pipeline/disparar.ts",
+        "sha": "323b6664f651ffd9df6c9e6fee00a9db7ac8a808",
+        "size": 27011
+      },
+      {
+        "file": "lib/pipeline/execucao-do-cliente.ts",
+        "sha": "9c1d233644b571f24ba893ac05664bfd0bd8f149",
+        "size": 5254
+      },
+      {
+        "file": "lib/pipeline/relogios.ts",
+        "sha": "67d3846a1a191a2f13b84878facc1a2143100727",
+        "size": 5023
+      },
+      {
+        "file": "lib/pipeline/vigilancia.ts",
+        "sha": "edb8a3f7d78f746cc93cdd16fae7cdb76466e8a6",
+        "size": 4800
+      },
+      {
+        "file": "lib/resultado/do-negocio.ts",
+        "sha": "f21d6df94d7e8d2f071519ddbbfbb2475cab1d5c",
+        "size": 9179
+      },
+      {
+        "file": "lib/resultado/ler.ts",
+        "sha": "49f76891635988fe706b60d77a0bb73746af7013",
+        "size": 10541
+      },
+      {
+        "file": "lib/resultado/nivel.ts",
+        "sha": "b5c2d3a83315a47203c03c3574270eeee8c44b74",
+        "size": 3011
+      },
+      {
+        "file": "lib/resultado/tipos.ts",
+        "sha": "29ca56d8b2ea96c1e70d9f8779a41173e4f1ed3b",
+        "size": 8561
+      },
+      {
+        "file": "lib/revops/autorizacao.ts",
+        "sha": "a8d0f834a12ca801407a99c1f9718b2e66265e17",
+        "size": 597
+      },
+      {
+        "file": "lib/revops/contrato.ts",
+        "sha": "aac2918689419703204616b15ce01d2dd2358db8",
+        "size": 8552
+      },
+      {
+        "file": "lib/revops/dados.ts",
+        "sha": "ac9a051bd3fe2a97108bdd0565d6585ef9c040b9",
+        "size": 6215
+      },
+      {
+        "file": "lib/revops/sessao.ts",
+        "sha": "e81f7ca767f70ffcf1ad2831cfc3d7d7dea204b8",
+        "size": 353
+      },
+      {
+        "file": "lib/seguranca/checkout.ts",
+        "sha": "3fe8deefd0593c87a7eeed3596af6212fdd73636",
+        "size": 2306
+      },
+      {
+        "file": "lib/seguranca/excecoes.ts",
+        "sha": "10b1e7159dabc53b33667756362e44415f719b2a",
+        "size": 15667
+      },
+      {
+        "file": "lib/site-publico.ts",
+        "sha": "715ef933d8541d2435dd1722f50ef1025473f7df",
+        "size": 221
+      },
+      {
+        "file": "lib/supabase/admin.ts",
+        "sha": "3e9c22e6536289e4582bf7f5751449a9e7da4d0c",
+        "size": 1462
+      },
+      {
+        "file": "lib/supabase/client.ts",
+        "sha": "cfdae21cfb29c64d87348ebf2fe606311bb4b5a7",
+        "size": 507
+      },
+      {
+        "file": "lib/supabase/server.ts",
+        "sha": "a349262ea081fc72de20e872b5e0e952d8fbb1cf",
+        "size": 1240
+      },
+      {
+        "file": "lib/tema.ts",
+        "sha": "9fb2506fb565a47b43e7cba121f6c78bd8ddee5f",
+        "size": 466
+      },
+      {
+        "file": "lib/titulos.ts",
+        "sha": "a8bdb65a838d8dd668677607ff8e7d4d188febee",
+        "size": 3467
+      },
+      {
+        "file": "lib/veiculacao/estado.ts",
+        "sha": "b1554dfbe8784bfe7a8dda73ebbfd5ed81582813",
+        "size": 13788
+      },
+      {
+        "file": "lib/verba/alcance.ts",
+        "sha": "8ccff7dc6d1e833d845c193a4963c0058f0ed70c",
+        "size": 2746
+      },
+      {
+        "file": "lib/verba/limites.ts",
+        "sha": "c9f4fe23c4948000adc7decf50221f80954a34fb",
+        "size": 3521
+      },
+      {
+        "file": "next-env.d.ts",
+        "sha": "7d1f870fce9d7a4537f204641c81d815abebd45b",
+        "size": 253
+      },
+      {
+        "file": "next.config.mjs",
+        "sha": "9fb5e178871d171e650dc3a1bf8d13701b06caf8",
+        "size": 1531
+      },
+      {
+        "file": "package.json",
+        "sha": "c07accd20d098df92712867c2f6d215cb8a022d5",
+        "size": 12539
+      },
+      {
+        "file": "pnpm-lock.yaml",
+        "sha": "500fbf18f0ad33daef24178f5f1ec8999cc75522",
+        "size": 29520
+      },
+      {
+        "file": "pnpm-workspace.yaml",
+        "sha": "06e774d91095d61e25b9dc30f3356665369ea011",
+        "size": 30
+      },
+      {
+        "file": "proxy.ts",
+        "sha": "fabaa5324ec78a03848188a88beea74a646cf77f",
+        "size": 10948
+      },
+      {
+        "file": "public/criativos/v2g-clareza-feed-v1.png",
+        "sha": "d9882f07c6473e8d1cd0c7f0aa9049f8278229e7",
+        "size": 1388613
+      },
+      {
+        "file": "public/marca-editorial.svg",
+        "sha": "7e594490682d0096cfd8a3dc43e4106d3e4f63bc",
+        "size": 516
+      },
+      {
+        "file": "public/marca.png",
+        "sha": "200206d4f5b591938ec8f841fceba61198bbbd63",
+        "size": 12084
+      },
+      {
+        "file": "public/modelos-html/OFL-Oswald.txt",
+        "sha": "1f876e658ea94655f710e739ca884b111d9910c2",
+        "size": 4483
+      },
+      {
+        "file": "public/modelos-html/archivo.woff2",
+        "sha": "258a93fe93ae4cd277dde1da554e5cc2c7728f2c",
+        "size": 90104
+      },
+      {
+        "file": "public/modelos-html/oswald.ttf",
+        "sha": "915239d305bb1c5505590264a619e97f8b1918a7",
+        "size": 172088
+      },
+      {
+        "file": "public/pdf.worker-6.4.299.min.mjs",
+        "sha": "306f6151be1249597cb78053d3865ede5ed2ecdc",
+        "size": 1321333
+      },
+      {
+        "file": "public/pdfjs-standard-fonts/FoxitDingbats.pfb",
+        "sha": "b287e74c6f65296d869f378a9dd73a0c807bac05",
+        "size": 29513
+      },
+      {
+        "file": "public/pdfjs-standard-fonts/FoxitFixed.pfb",
+        "sha": "4243340cbc644f355235a3f1232a5f82290ffe87",
+        "size": 17597
+      },
+      {
+        "file": "public/pdfjs-standard-fonts/FoxitFixedBold.pfb",
+        "sha": "15c97093fbb707e1e03967b6a0ffdbcc66065949",
+        "size": 18055
+      },
+      {
+        "file": "public/pdfjs-standard-fonts/FoxitFixedBoldItalic.pfb",
+        "sha": "bed3edc3928927aecb35f491da7bceeeac14b007",
+        "size": 19151
+      },
+      {
+        "file": "public/pdfjs-standard-fonts/FoxitFixedItalic.pfb",
+        "sha": "b90b3fb18da41df7b48f7b9c8ddad0f9e3d86d2d",
+        "size": 18746
+      },
+      {
+        "file": "public/pdfjs-standard-fonts/FoxitSerif.pfb",
+        "sha": "be4ddd22a9efdbe42924aea16daccf3da27e518b",
+        "size": 19469
+      },
+      {
+        "file": "public/pdfjs-standard-fonts/FoxitSerifBold.pfb",
+        "sha": "025fee3fb98e6e65f2e7c58db5e367da8f2569d9",
+        "size": 19395
+      },
+      {
+        "file": "public/pdfjs-standard-fonts/FoxitSerifBoldItalic.pfb",
+        "sha": "b402fc7a75ec07247dcbb4d3efbdd34538f24b21",
+        "size": 20733
+      },
+      {
+        "file": "public/pdfjs-standard-fonts/FoxitSerifItalic.pfb",
+        "sha": "707bea637bde49070f5f3418593b0a78a93e9bb8",
+        "size": 21227
+      },
+      {
+        "file": "public/pdfjs-standard-fonts/FoxitSymbol.pfb",
+        "sha": "8dc16c6d3995399ad7c8a939525aef0998c31fc4",
+        "size": 16729
+      },
+      {
+        "file": "public/pdfjs-standard-fonts/LICENSE_FOXIT",
+        "sha": "e047c950b31dd720c3321c1b4dab282a38160080",
+        "size": 1580
+      },
+      {
+        "file": "public/pdfjs-standard-fonts/LICENSE_LIBERATION",
+        "sha": "a3f966f9cef19f47d5162e93dde31e168feddfcc",
+        "size": 22517
+      },
+      {
+        "file": "public/pdfjs-standard-fonts/LiberationSans-Bold.ttf",
+        "sha": "39a96b7556af673263b834fe2e10f3dea0653695",
+        "size": 137052
+      },
+      {
+        "file": "public/pdfjs-standard-fonts/LiberationSans-BoldItalic.ttf",
+        "sha": "47bc338b0f4391730b53309ca2b678759b1f2230",
+        "size": 135124
+      },
+      {
+        "file": "public/pdfjs-standard-fonts/LiberationSans-Italic.ttf",
+        "sha": "b48affb96d48e277aae21aa80e18fa41b12abccf",
+        "size": 162036
+      },
+      {
+        "file": "public/pdfjs-standard-fonts/LiberationSans-Regular.ttf",
+        "sha": "e8b7fa66057ae41dc3e03598211fcbca7744b495",
+        "size": 139512
+      },
+      {
+        "file": "tsconfig.json",
+        "sha": "441363f017b4f23932a81ba63187d0ed1c3a7458",
+        "size": 867
+      },
+      {
+        "file": "app/(protected)/gestor/page.tsx",
+        "sha": "48db2b491dcd7b3eddf36773f2f240d430d51f2e",
+        "size": 25143
+      },
+      {
+        "file": "components/gestor/leitura/LeituraDaConta.tsx",
+        "sha": "f3e22c668853a7c68d3a008d4bdc553b30a526fd",
+        "size": 2052
+      },
+      {
+        "file": "components/gestor/leitura/RotinaDoGestor.tsx",
+        "sha": "b572f0dcdc766f1c5b7a6bebf94c91e83bb0b575",
+        "size": 1422
+      },
+      {
+        "file": "components/gestor/leitura/ResumoMensal.tsx",
+        "sha": "2947867398adb74458ebe7217d78b65543aa6153",
+        "size": 3593
+      },
+      {
+        "file": "components/gestor/leitura/RotinaResumo.module.css",
+        "sha": "eb144ba03a966c63347b139f292151d90195c1f8",
+        "size": 2358
+      },
+      {
+        "file": "lib/gestor/rotina-resumo-qa.ts",
+        "sha": "b328e3bfb0aca00cea8c3d1abe82850015850a66",
+        "size": 628
+      },
+      {
+        "file": "lib/gestor/resumo-mensal.ts",
+        "sha": "0404bd8904b8ee07924cd90adb42395c0d17cda9",
+        "size": 4924
+      }
+    ],
+    "meta": {
+      "v2g_scope": "qa-only-rotina-resumo-2026-11-25",
+      "base_deployment": "dpl_5uueD43HupvVzvjkCgT8hTXorC64",
+      "charges": "off",
+      "sends": "off"
+    }
+  }
+}

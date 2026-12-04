@@ -1,0 +1,216 @@
+{
+  "canal": "meta",
+  "abertoEm": "2026-12-14",
+  "fases": [
+    {
+      "etapa": "abertura",
+      "data": "2026-12-14",
+      "chamado": {
+        "titulo": "Contatos fora da região atendida",
+        "id": "ee7fc7584384813e1c2738ad8761d05f98ae8c778f2dbaa3a8da5a8f5e5ac3bb",
+        "anunciante": "Empresa Exemplo",
+        "status": "A fazer",
+        "resultado": null,
+        "cartoes": [
+          {
+            "id": "05efaa01376c3cad2f468999f3c267e0266fb3d35c0119cd62cece36caf7e79a",
+            "acao": "Investigar a origem dos contatos e conferir a segmentação geográfica.",
+            "status": "A fazer"
+          }
+        ]
+      },
+      "aviso": [
+        {
+          "id": "f54e0275313dba246f6a68faeefc3444b50f0d584db227288ce6a74a58bb9cc9",
+          "tipo": "novo_chamado",
+          "destinatario": "gestor-demo",
+          "simulado": true
+        }
+      ],
+      "origem": {
+        "fonte": "whatsapp",
+        "trecho": "Os contatos da campanha de tráfego pago estão vindo de outros estados"
+      },
+      "evidencia": null,
+      "proximoPasso": "Investigar a origem dos contatos e conferir a segmentação geográfica.",
+      "retornoEm": "2026-12-16",
+      "rascunhos": [
+        {
+          "tipo": "abertura",
+          "destinatario": "agencia",
+          "autoria": "Assistente de tráfego da equipe do gestor",
+          "texto": "Registrei o chamado “Contatos fora da região atendida” para Empresa Exemplo. O gestor responsável vai investigar a origem dos contatos e conferir a segmentação geográfica. Próxima atualização prevista para 16/12/2026.",
+          "envio": false
+        }
+      ]
+    },
+    {
+      "etapa": "andamento",
+      "data": "2026-12-16",
+      "chamado": {
+        "titulo": "Contatos fora da região atendida",
+        "id": "ee7fc7584384813e1c2738ad8761d05f98ae8c778f2dbaa3a8da5a8f5e5ac3bb",
+        "anunciante": "Empresa Exemplo",
+        "status": "Em andamento",
+        "resultado": null,
+        "cartoes": [
+          {
+            "id": "05efaa01376c3cad2f468999f3c267e0266fb3d35c0119cd62cece36caf7e79a",
+            "acao": "Investigar a origem dos contatos e conferir a segmentação geográfica.",
+            "status": "Em andamento"
+          }
+        ]
+      },
+      "aviso": [
+        {
+          "id": "f54e0275313dba246f6a68faeefc3444b50f0d584db227288ce6a74a58bb9cc9",
+          "tipo": "novo_chamado",
+          "destinatario": "gestor-demo",
+          "simulado": true
+        }
+      ],
+      "origem": {
+        "fonte": "whatsapp",
+        "trecho": "Os contatos da campanha de tráfego pago estão vindo de outros estados"
+      },
+      "evidencia": null,
+      "proximoPasso": "Conferir a origem dos contatos com a área atendida pela campanha.",
+      "retornoEm": "2026-12-18",
+      "rascunhos": [
+        {
+          "tipo": "abertura",
+          "destinatario": "agencia",
+          "autoria": "Assistente de tráfego da equipe do gestor",
+          "texto": "Registrei o chamado “Contatos fora da região atendida” para Empresa Exemplo. O gestor responsável vai investigar a origem dos contatos e conferir a segmentação geográfica. Próxima atualização prevista para 16/12/2026.",
+          "envio": false
+        },
+        {
+          "tipo": "retorno",
+          "destinatario": "agencia",
+          "autoria": "Assistente de tráfego da equipe do gestor",
+          "texto": "O chamado “Contatos fora da região atendida” está em andamento. O próximo passo é conferir a origem dos contatos com a área atendida pela campanha. Próxima atualização prevista para 18/12/2026.",
+          "envio": false,
+          "dia": "2026-12-16",
+          "revisao": 1
+        }
+      ]
+    },
+    {
+      "etapa": "conclusao",
+      "data": "2026-12-18",
+      "chamado": {
+        "titulo": "Contatos fora da região atendida",
+        "id": "ee7fc7584384813e1c2738ad8761d05f98ae8c778f2dbaa3a8da5a8f5e5ac3bb",
+        "anunciante": "Empresa Exemplo",
+        "status": "Concluído",
+        "resultado": "A segmentação foi ajustada para a área atendida. O gestor vai acompanhar os próximos contatos para verificar o efeito.",
+        "cartoes": [
+          {
+            "id": "05efaa01376c3cad2f468999f3c267e0266fb3d35c0119cd62cece36caf7e79a",
+            "acao": "Investigar a origem dos contatos e conferir a segmentação geográfica.",
+            "status": "Concluído"
+          }
+        ]
+      },
+      "aviso": [
+        {
+          "id": "f54e0275313dba246f6a68faeefc3444b50f0d584db227288ce6a74a58bb9cc9",
+          "tipo": "novo_chamado",
+          "destinatario": "gestor-demo",
+          "simulado": true
+        }
+      ],
+      "origem": {
+        "fonte": "whatsapp",
+        "trecho": "Os contatos da campanha de tráfego pago estão vindo de outros estados"
+      },
+      "evidencia": "Registro fictício da alteração de localização em 17/12.",
+      "proximoPasso": null,
+      "retornoEm": null,
+      "rascunhos": [
+        {
+          "tipo": "abertura",
+          "destinatario": "agencia",
+          "autoria": "Assistente de tráfego da equipe do gestor",
+          "texto": "Registrei o chamado “Contatos fora da região atendida” para Empresa Exemplo. O gestor responsável vai investigar a origem dos contatos e conferir a segmentação geográfica. Próxima atualização prevista para 16/12/2026.",
+          "envio": false
+        },
+        {
+          "tipo": "retorno",
+          "destinatario": "agencia",
+          "autoria": "Assistente de tráfego da equipe do gestor",
+          "texto": "O chamado “Contatos fora da região atendida” está em andamento. O próximo passo é conferir a origem dos contatos com a área atendida pela campanha. Próxima atualização prevista para 18/12/2026.",
+          "envio": false,
+          "dia": "2026-12-16",
+          "revisao": 1
+        },
+        {
+          "tipo": "retorno",
+          "destinatario": "agencia",
+          "autoria": "Assistente de tráfego da equipe do gestor",
+          "texto": "O gestor concluiu o chamado “Contatos fora da região atendida”. A segmentação foi ajustada para a área atendida. O gestor vai acompanhar os próximos contatos para verificar o efeito.",
+          "envio": false,
+          "dia": "2026-12-18",
+          "revisao": 2
+        }
+      ]
+    },
+    {
+      "etapa": "sem-atualizacao",
+      "data": "2026-12-16",
+      "chamado": {
+        "titulo": "Contatos fora da região atendida",
+        "id": "ee7fc7584384813e1c2738ad8761d05f98ae8c778f2dbaa3a8da5a8f5e5ac3bb",
+        "anunciante": "Empresa Exemplo",
+        "status": "A fazer",
+        "resultado": null,
+        "cartoes": [
+          {
+            "id": "05efaa01376c3cad2f468999f3c267e0266fb3d35c0119cd62cece36caf7e79a",
+            "acao": "Investigar a origem dos contatos e conferir a segmentação geográfica.",
+            "status": "A fazer"
+          }
+        ]
+      },
+      "aviso": [
+        {
+          "id": "f54e0275313dba246f6a68faeefc3444b50f0d584db227288ce6a74a58bb9cc9",
+          "tipo": "novo_chamado",
+          "destinatario": "gestor-demo",
+          "simulado": true
+        },
+        {
+          "id": "26337e1034fbf1a64a8029e082e05ad866ccb893f673e35a926d4db5c3ca05cb",
+          "tipo": "prazo_chegou",
+          "destinatario": "gestor-demo",
+          "simulado": true
+        }
+      ],
+      "origem": {
+        "fonte": "whatsapp",
+        "trecho": "Os contatos da campanha de tráfego pago estão vindo de outros estados"
+      },
+      "evidencia": null,
+      "proximoPasso": "Investigar a origem dos contatos e conferir a segmentação geográfica.",
+      "retornoEm": "2026-12-16",
+      "rascunhos": [
+        {
+          "tipo": "abertura",
+          "destinatario": "agencia",
+          "autoria": "Assistente de tráfego da equipe do gestor",
+          "texto": "Registrei o chamado “Contatos fora da região atendida” para Empresa Exemplo. O gestor responsável vai investigar a origem dos contatos e conferir a segmentação geográfica. Próxima atualização prevista para 16/12/2026.",
+          "envio": false
+        },
+        {
+          "tipo": "retorno",
+          "destinatario": "agencia",
+          "autoria": "Assistente de tráfego da equipe do gestor",
+          "texto": "O chamado “Contatos fora da região atendida” aguarda o início da análise. O próximo passo é investigar a origem dos contatos e conferir a segmentação geográfica. A data combinada chegou e a confirmação do próximo prazo está pendente.",
+          "envio": false,
+          "dia": "2026-12-16",
+          "revisao": 0
+        }
+      ]
+    }
+  ]
+}

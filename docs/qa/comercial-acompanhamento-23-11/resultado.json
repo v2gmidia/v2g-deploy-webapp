@@ -1,0 +1,98 @@
+{
+  "date": "2026-11-23",
+  "scope": "QA/local; controles OFF; produção preservada",
+  "fiscal": {
+    "source": "https://mail.google.com/mail/u/?authuser=victor.cabral%40v2gmidia.com.br#all/1a208b7449a4c80f",
+    "emailTicket": "30397616",
+    "whatsappReference": "30397671",
+    "referencesLinked": false,
+    "respondedBy": "Pedro / Contabilizei",
+    "receivedAtBrt": "2026-11-23 11:02",
+    "result": "analysis_blocked_unregistered_sender",
+    "F1toF6Approved": false,
+    "next": "Victor indicar canal cadastrado ou sessão legítima no portal"
+  },
+  "legal": {
+    "source": "relato direto de Victor nesta conversa",
+    "outcome": "revisão favorável, sem alterações solicitadas; seguir versão atual",
+    "reviewerIdentityInvented": false,
+    "signedContractCreated": false
+  },
+  "test": {
+    "passed": 65,
+    "failed": 0,
+    "newCases": 1,
+    "remoteProviders": false,
+    "realCharges": false,
+    "realMessages": false,
+    "productSourceChanges": 0,
+    "publicationPerformed": false
+  },
+  "controls": [
+    {
+      "key": "V2G_COMMERCIAL_RECURRING_V1_ENABLED",
+      "type": "plain",
+      "value": "false",
+      "target": [
+        "production"
+      ]
+    },
+    {
+      "key": "V2G_COMMERCIAL_CHECKOUT_V1_ENABLED",
+      "type": "plain",
+      "value": "false",
+      "target": [
+        "production"
+      ]
+    },
+    {
+      "key": "V2G_COMMERCIAL_EMAIL_DISPATCH_V1_ENABLED",
+      "type": "plain",
+      "value": "false",
+      "target": [
+        "production"
+      ]
+    },
+    {
+      "key": "V2G_COMMERCIAL_FINANCIAL_V1_ENABLED",
+      "type": "plain",
+      "value": "false",
+      "target": [
+        "production"
+      ]
+    },
+    {
+      "key": "V2G_PAYMENT_EMAIL_ENABLED",
+      "type": "plain",
+      "value": "false",
+      "target": [
+        "production"
+      ]
+    },
+    {
+      "key": "V2G_CHECKOUT_ENABLED",
+      "type": "plain",
+      "value": "false",
+      "target": [
+        "production"
+      ]
+    },
+    {
+      "key": "V2G_CHECKOUT_API_ENABLED",
+      "type": "plain",
+      "value": "false",
+      "target": [
+        "production"
+      ]
+    }
+  ],
+  "plan": {
+    "spreadsheetId": "1aGJo0yv278rpr4Nb1409uFFP9ECO2DWFFB3GykBKR7o",
+    "uniqueCellsUpdated": 15,
+    "notesPreserved": true,
+    "formatAndValidationPreserved": true,
+    "visualSheetsReviewed": 4,
+    "zoom": "100%",
+    "visualLimits": "Algumas notas sobrepuseram células vizinhas; valores completos relidos pelo conector."
+  }
+}

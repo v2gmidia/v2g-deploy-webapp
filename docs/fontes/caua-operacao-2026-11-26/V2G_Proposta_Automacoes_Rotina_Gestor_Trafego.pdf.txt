@@ -1,0 +1,549 @@
+--- PAGE 1 ---
+V2G
+PROPOSTA INTERNA  /  GESTÃO DE TRÁFEGO
+Automação da rotina
+do gestor de tráfego
+O que automatizar, em que ordem e com quais
+travas para preservar a decisão humana.
+01
+Relatórios e comunicação
+02
+Saldo, recarga e Pix
+03
+Indicadores e gestão
+PARA AVALIAÇÃO DE VICTOR E CENTRAL
+Versão 1.0  |  26 de novembro de 2026
+Proposta de planejamento. Não autoriza envios, cobranças, anúncios ou deploys.
+
+
+--- PAGE 2 ---
+V2G
+PROPOSTA DE AUTOMAÇÃO OPERACIONAL
+Documento de discussão  |  26/11/2026  |  sem autorização de execução
+02
+01 / GUIA DE AUTOMAÇÃO
+Resumo executivo
+Objetivo: reduzir tarefas repetitivas e liberar tempo do gestor para diagnóstico, estratégia, relacionamento e desenvolvimento
+da V2G.
+Recomendação para decisão
+Começar com uma camada de observação e preparação: relatórios prontos para revisão, radar de saldo e painel de desvios. A
+execução externa fica sob aprovação humana até que integrações, políticas e evidências sejam verificadas.
+PRIORIDADE 1 | RELATÓRIOS
+Montar toda segunda-feira um resumo confiável por cliente,
+com texto sugerido, cobertura e fila de envio.
+PRIORIDADE 2 | SALDO
+Monitorar risco de interrupção, diferenciar pré-pago de
+pós-pago e registrar alertas.
+PRIORIDADE 3 | MÉTRICAS
+Comparar metas definidas por conta e detectar desvios,
+sem executar otimizações sozinho.
+PRIORIDADE 4 | ROTINAS
+Estruturar pedidos de criativos, onboarding, pendências e
+fechamento mensal.
+A mudança desejada
+Hoje: gestor verifica e executa
+Proposta: sistema prepara; gestor decide
+Abrir conta por conta e coletar números
+Leitura consolidada, carimbo de atualização, pendências e relatório
+rascunhado.
+Lembrar de verificar saldo e cobrar recarga
+Alertas por risco, priorização da carteira e aviso de cobrança revisado.
+Comparar métricas de cabeça ou planilha
+Parâmetros por anunciante e sinais de atenção explicáveis.
+Controlar pedidos, materiais e entregas em conversas
+Tarefas com responsável, prazo, status e histórico na Mesa.
+Limite fundamental
+Automatizar coleta, cálculo, classificação, rascunhos e acompanhamento não autoriza pausa/ativação de campanhas, mudança
+de orçamento, geração de cobrança ou envio automático ao cliente. Essas etapas exigem controles e aprovações específicas.
+
+
+--- PAGE 3 ---
+V2G
+PROPOSTA DE AUTOMAÇÃO OPERACIONAL
+Documento de discussão  |  26/11/2026  |  sem autorização de execução
+03
+02 / GUIA DE AUTOMAÇÃO
+Mapa priorizado de oportunidades
+Fases são recomendações, não afirmações de que os recursos já existem. Esforço e dependências precisam de validação
+técnica com a Central.
+Automação
+Gatilho / entrega
+Prioridade
+Controle
+Relatório semanal
+Segunda cedo; consolida período fechado, rascunha
+mensagem e aponta dado ausente.
+P0
+Gestor aprova antes de
+enviar.
+Saldo e regularidade
+Checagem recorrente; classifica saldo insuficiente, cartão
+pendente, consulta falha.
+P0
+Não inferir saldo sem
+fonte.
+Radar diário de métricas
+Compara KPIs por conta, meta e período; fila de anomalias.
+P0
+Sem alterar campanhas.
+Painel de prioridades
+Ordena risco de saldo, contas sem leitura e metas críticas.
+P0
+Gestor confirma ações.
+Aviso de recarga / Pix
+Quando risco for confirmado; sugere texto e pagamento válido
+quando existir.
+P1
+Financeiro confere
+beneficiário.
+Relatório mensal
+Fechamento do mês; variação, destaque, hipóteses e plano.
+P1
+Gestor valida
+interpretação.
+Metas por cliente
+Cadastro de objetivos; ajustes baseados em histórico confiável
+e aprovação.
+P1
+Sem benchmark
+universal.
+Critério de priorização
+• P0: poupa tempo todos os dias, tem resultado visível e pode funcionar inicialmente com leitura + aprovação humana.
+• P1: depende de contratos de dados, responsável financeiro, metas ou fluxo de comunicação homologado.
+• P2: inteligência de diagnóstico e execução assistida só após confiança operacional e acesso seguro.
+O que o playbook contribui
+A referência enviada descreve relatórios semanais e mensais, alertas de saldo, inspeção diária de contas e acompanhamento
+de indicadores. Na V2G, esses itens são oportunidades de produto; nenhum serviço da operação anterior deve ser presumido
+como já integrado.
+
+
+--- PAGE 4 ---
+V2G
+PROPOSTA DE AUTOMAÇÃO OPERACIONAL
+Documento de discussão  |  26/11/2026  |  sem autorização de execução
+04
+03 / GUIA DE AUTOMAÇÃO
+Oportunidades complementares
+Depois do primeiro ganho operacional, estruturar as atividades que normalmente ficam espalhadas em mensagens, planilhas e
+memória do gestor.
+Automação
+Gatilho / entrega
+Prioridade
+Controle
+Onboarding assistido
+Novo contrato; checklist de acessos, ativos e informações para
+primeira campanha.
+P1
+Acesso legítimo e
+atribuição.
+Estudo inicial do cliente
+Briefing; gera estrutura de estudo, perguntas e hipóteses para
+validar.
+P1
+Pesquisa e aprovação
+humana.
+Pedidos de materiais
+Criativo ausente ou saturação; rascunha briefing e abre tarefa.
+P1
+Cliente / design
+aprovam.
+Acompanhamento de criativos
+Prazo, status, arquivo, revisão e pendências da peça.
+P1
+Sem publicação
+automática.
+Qualidade do rastreio
+Evento inativo, discrepância relevante ou ausência de consulta.
+P2
+Diagnóstico antes de
+ação.
+Sugestão de otimização
+Queda sustentada de resultado + volume suficiente; hipótese e
+impacto.
+P2
+Decisão do gestor.
+Fechamento e auditoria
+Sexta e fim de mês; histórico de alertas, testes, resultados e
+pendências.
+P2
+Revisão de contexto.
+Níveis de automação propostos
+NÍVEL A | OBSERVAR
+Coletar, consolidar, detectar ausência de dado, produzir
+resumo e registrar evidência.
+NÍVEL B | ASSISTIR
+Criar rascunhos, recomendar próximas ações, solicitar
+aprovação e acompanhar retorno.
+NÍVEL C | EXECUTAR
+Somente tarefas explicitamente autorizadas, com trilha de
+auditoria, limites e reversão quando aplicável.
+NÃO AUTOMATIZAR NO INÍCIO
+Ativar/pausar anúncios, trocar verba, criar Pix sem fonte,
+cobrança automática ou publicação de criativos.
+
+
+--- PAGE 5 ---
+V2G
+PROPOSTA DE AUTOMAÇÃO OPERACIONAL
+Documento de discussão  |  26/11/2026  |  sem autorização de execução
+05
+04 / GUIA DE AUTOMAÇÃO
+MVP 1 | Relatório de segunda
+O maior ganho de tempo imediato é transformar a rotina de coletar dados e escrever dezenas de mensagens em uma fila de
+relatórios revisáveis.
+01
+Agendar e congelar o recorte
+Toda segunda-feira de manhã; analisar semana anterior fechada no fuso da conta.
+02
+Consultar fontes autorizadas
+Identificar agência, anunciante, conta, plataforma, moeda, janela e cobertura da leitura.
+03
+Validar antes de redigir
+Separar cliques totais de cliques no link; conversas atribuídas não são vendas; ausência de medição não é zero.
+04
+Gerar mensagem e resumo
+Investimento, impressões, cliques, resultado principal, custo por resultado e nota curta do gestor.
+05
+Revisar e registrar entrega
+Gestor aprova destinatário e texto; envio manual ao grupo até canal oficial validado. Registrar data e responsável.
+Critérios mínimos de aceite
+• Cobertura - Dado incompleto vira aviso visível; relatório não afirma completude.
+• Destino - Cliente e agência são resolvidos pelo vínculo vigente, nunca pelo nome parecido.
+• Período - Datas explícitas e consistentes; taxa e moeda corretamente identificadas.
+• Envio - Prévia editável, aprovação humana e registro enviado / não enviado / falha.
+• Exceções - Conta sem acesso, métrica ausente ou sincronização atrasada entra na fila de correção.
+Atenção ao WhatsApp
+O usuário relata envio em grupos. Não assumir que a integração oficial permita automação desse mesmo formato. MVP
+recomendado: gerar o rascunho e oferecer um fluxo assistido de copiar/enviar. Envio programático só após validação do
+canal, das políticas, do consentimento e da operação.
+
+
+--- PAGE 6 ---
+V2G
+PROPOSTA DE AUTOMAÇÃO OPERACIONAL
+Documento de discussão  |  26/11/2026  |  sem autorização de execução
+06
+05 / GUIA DE AUTOMAÇÃO
+MVP 2 | Saldo, pagamento e Pix
+A intenção não é só reagir ao saldo zero: é antecipar o risco de interrupção e deixar o aviso correto pronto para o gestor.
+01
+Classificar a forma de pagamento
+Distinguir pré-pago, pós-pago/cartão, faturamento e situações não identificadas.
+02
+Ler o estado financeiro disponível
+Consultar fonte oficial permitida; registrar valor, atualização, moeda e confiabilidade. Campo financeiro ausente não
+vira “saldo zero”.
+03
+Calcular risco quando houver base
+Em pré-pago com saldo confirmado, estimar cobertura: saldo disponível / gasto diário médio válido. Projeção não é
+saldo oficial.
+04
+Abrir alerta e mensagem revisável
+Alertar responsável por conta; sugerir recarga ou regularização. Deduplicar alertas até mudança de estado.
+05
+Conferir pagamento e encerrar
+Somente fonte financeira legítima confirma pagamento; registrar evidência e eventual retorno da entrega.
+Situação
+Resposta sugerida
+Proibição
+Pré-pago confirmado e baixo
+Aviso com valor atualizado, data, instrução de recarga e próximo
+acompanhamento.
+Não gerar Pix fictício.
+Cartão ou pagamento pendente
+Avisar sobre regularização e mostrar meio oficial de pagamento,
+se disponível.
+Não apresentar “saldo”
+inventado.
+Sem fonte ou erro
+Marcar “não verificado”; solicitar conferência humana.
+Não dizer que a conta zerou.
+Regra financeira obrigatória
+Pix, QR Code e link de pagamento precisam vir de fonte legítima, com beneficiário, valor, validade e conta conferidos.
+Geração, cobrança, envio e confirmação de pagamento ficam desligados por padrão e exigem autorização separada.
+
+
+--- PAGE 7 ---
+V2G
+PROPOSTA DE AUTOMAÇÃO OPERACIONAL
+Documento de discussão  |  26/11/2026  |  sem autorização de execução
+07
+06 / GUIA DE AUTOMAÇÃO
+MVP 3 | Metas e diagnóstico por conta
+Não existe um CTR, CPM ou CPC “ideal” para todos os negócios. A meta útil combina objetivo comercial, fonte de medição,
+histórico comparável e validação do gestor.
+Indicador
+Comparação recomendada
+Cuidado de qualidade
+CTR do link
+Meta e faixa histórica do próprio cliente para objetivo,
+placement e janela semelhantes.
+Não misturar CTR total e link.
+CPC do link / CPM
+Tendência de 7 a 28 dias, contexto de alcance,
+sazonalidade e entrega.
+CPC sem volume não decide pausa.
+Frequência
+Mudança relativa e desempenho dos criativos ao longo do
+período.
+Limites variam por público.
+Custo por resultado
+Meta econômica estabelecida pela conta e resultado
+efetivamente atribuído.
+Conversa não equivale a venda.
+Investimento / ritmo
+Gasto acumulado vs teto aprovado, janela e dias úteis
+restantes.
+Não inferir verba aprovada.
+Mensuração
+Cobertura, data da última leitura, eventos e histórico de
+alterações.
+Sem dado ≠ zero.
+Como criar a primeira régua após a entrada do negócio
+• Entrada: objetivo, tipo de campanha, canal, ticket/margem se informados, orçamento aprovado e métrica de sucesso.
+• Aprendizado: primeiras leituras verificadas; registrar mediana, volume, dispersão e mudanças relevantes.
+• Calibração: propor faixas preliminares; gestor e responsável aprovam após volume suficiente. Sem volume: “meta provisória /
+dado insuficiente”.
+• Monitoramento: alertas de desvio sustentado, com explicação, confiança e recomendação - nunca alteração automática.
+Exemplo de regra, não parâmetro aprovado
+“Alertar se custo por resultado superar a faixa aprovada por três leituras válidas com volume mínimo.” O limiar, período e
+amostra são configurados pela equipe para cada conta; não copiar benchmarks fixos do playbook antigo como padrão
+universal da V2G.
+
+
+--- PAGE 8 ---
+V2G
+PROPOSTA DE AUTOMAÇÃO OPERACIONAL
+Documento de discussão  |  26/11/2026  |  sem autorização de execução
+08
+07 / GUIA DE AUTOMAÇÃO
+Automações de apoio ao operacional
+Depois do radar inicial, organizar o trabalho que depende de comunicação, materiais e decisões em uma fila confiável.
+Entrada de um novo anunciante
+• Criar checklist por agência → anunciante → conta de anúncios; registrar consentimento, titularidade de ativos, conta/Página e
+acesso do gestor.
+• Abrir tarefas para briefing, material de marca, meta comercial, baseline e validação da primeira leitura.
+• Gerar um esboço do estudo inicial de nicho e hipóteses de criativos; análise e aprovação continuam humanas.
+Solicitação e ciclo de criativos
+• Detectar pedidos abertos, peças pendentes e sinais de saturação; gerar briefing de novo material com contexto e objetivo.
+• Acompanhar status: solicitado → recebido → em revisão → aprovado para próxima etapa → concluído.
+• Integrar com a fila já existente na Mesa quando validada; aprovação de peça não equivale a publicação na Meta.
+Rastreamento e rotina de sexta-feira
+• Sinalizar queda abrupta de eventos, coleta interrompida, campanha sem leitura válida e divergências entre fontes.
+• Preparar fechamento semanal: testes, alterações feitas, hipóteses a validar, pendências do cliente e saldo de cobertura do fim de
+semana.
+• Manter campos “evidência” e “última verificação” para evitar conclusões artificiais.
+Separação recomendada
+Sistema: coleta, classifica, abre tarefa, calcula prazo, rascunha. Gestor: decide campanha, criativo, orçamento, mensagem,
+priorização e estratégia. Central: valida integrações e controles compartilhados.
+
+
+--- PAGE 9 ---
+V2G
+PROPOSTA DE AUTOMAÇÃO OPERACIONAL
+Documento de discussão  |  26/11/2026  |  sem autorização de execução
+09
+08 / GUIA DE AUTOMAÇÃO
+Arquitetura proposta e dependências
+A V2G já possui uma Mesa com carteira, atribuição de gestor e leitura de alguns números por backend. A proposta abaixo é
+uma evolução a validar, não uma descrição de implementação concluída.
+01
+Fontes e vínculos autorizados
+Agência/anunciante/conta; dados da Meta pela camada backend_v2g; Google e pagamentos somente onde houver
+conector legítimo.
+02
+Coleta controlada e qualidade
+Serviço de consulta, normalização, moeda/fuso, origem da credencial, cobertura, atualização, erros e deduplicação.
+03
+Motor de regras por negócio
+Teto, tipo de pagamento, metas aprovadas, preferências de comunicação, limites de amostra e horário.
+04
+Fila na Mesa do Gestor
+Cartões de relatório, alerta de saldo, dados incompletos, pedido de material e recomendação, com dono e status.
+05
+Aprovação e trilha de auditoria
+Preview do gestor, eventual canal externo homologado e evidência de resultado, erro ou não envio.
+Contrato mínimo dos dados (proposta)
+Família
+Campos indispensáveis
+Identidade e escopo
+agencia_id, negocio_id, ad_account_id, plataforma, gestor_atribuido, permissao_vigente.
+Leitura
+inicio, fim, moeda, fuso, consultado_em, origem, status_cobertura, métricas com definição.
+Financeiro
+modalidade_pagamento, valor_confirmado_se_disponivel, atualizado_em, limiar, fonte e qualidade.
+Comunicação
+destinatario_confirmado, texto, versao, aprovador, status, horario, evidência de entrega.
+Dependência de App Review
+O nível de acesso da Marketing API e os escopos aprovados precisam corresponder ao uso demonstrável. Não ampliar
+permissões, forçar volume de chamadas ou afirmar que uma credencial OAuth gerou consulta feita por System User. Validar
+primeiro a arquitetura em runtime com a Central.
+
+
+--- PAGE 10 ---
+V2G
+PROPOSTA DE AUTOMAÇÃO OPERACIONAL
+Documento de discussão  |  26/11/2026  |  sem autorização de execução
+10
+09 / GUIA DE AUTOMAÇÃO
+Plano de implantação em 90 dias
+Janelas indicativas, condicionadas a recursos, acessos, QA e validação de requisitos. O objetivo é entregar blocos pequenos,
+testados e reversíveis.
+Etapa
+Entrega e escopo
+Critério de saída
+0 | Preparação
+Inventário de clientes, canais e contas; titularidade; tipo de
+pagamento; origem dos dados; métricas; restrições do
+WhatsApp.
+Contratos e bloqueios listados; piloto
+aprovado.
+1 | Dias 1–30
+Relatórios semanais em rascunho e radar de saldo com leitura,
+sem envio automático; painel de falhas de dados.
+Sem cliente trocado; sem dado falso;
+aprovação humana e log funcionando.
+2 | Dias 31–60
+Régua de alerta e recarga assistida; metas por conta; filtros de
+risco; confirmação de acompanhamento.
+Histórico por cliente; alarmes ajustáveis;
+fluxo financeiro validado.
+3 | Dias 61–90
+Anomalias e hipóteses; pedidos de criativos; relatório mensal e
+planejamento; estudo de expansão de canais.
+Taxa de acerto e tempo economizado
+medidos; ampliação aprovada.
+Piloto recomendado
+• Selecionar uma pequena amostra autorizada de contas com perfis distintos: pagamento pré-pago, pós-pago e estágio inicial, se
+existentes.
+• Rodar o primeiro ciclo em paralelo ao processo manual; confrontar toda mensagem, data, valor e destinatário.
+• Abrir correções em branch separada; revisão da Central/Victor antes de QA compartilhada, produção ou novas integrações.
+• Expandir somente após documentar falhas, exceções, tempo antes/depois e responsáveis.
+Primeira entrega efetivamente recomendada
+Uma tela na Mesa com Relatórios pendentes, Alertas de saldo, Dados a conferir e Minhas contas, cada item com status,
+última atualização e próximo responsável. Sem acionar campanhas ou pagamentos.
+
+
+--- PAGE 11 ---
+V2G
+PROPOSTA DE AUTOMAÇÃO OPERACIONAL
+Documento de discussão  |  26/11/2026  |  sem autorização de execução
+11
+10 / GUIA DE AUTOMAÇÃO
+Segurança, qualidade e responsabilidades
+A automação só gera ganho sustentável se for auditável, isolada por anunciante e incapaz de fabricar sucesso ou atravessar
+permissões.
+Risco
+Proteção mínima
+Dado de cliente errado
+IDs persistentes e verificação agência → negócio → conta → responsável em cada leitura e
+rascunho.
+Saldo falso / pagamento errado
+Modalidade financeira explícita; valor e beneficiário da fonte oficial; sem Pix inventado.
+Métrica incompleta
+Estado “não medido”, cobertura parcial, data, período e moeda; sem zeros por omissão.
+Acesso indevido e segredo
+Sessão legítima, permissões mínimas, backend_v2g para Meta, tokens e chaves fora de
+mensagens/logs.
+Automação de WhatsApp indevida
+Aprovação de destinatário e texto; canal oficial, política e capacidade para grupos previamente
+verificados.
+Mutação de anúncios sem decisão
+Separar leitura de execução; não ativar, pausar, publicar, alterar verba nem gastar sem
+autorização.
+Falha silenciosa
+Retry controlado, idempotência, status de tentativa, alarme técnico e opção manual de
+contingência.
+Responsabilidades sugeridas
+Papel
+Ponto de decisão
+Victor | Sponsor
+Aprova prioridades, política de envios/cobranças, orçamento de desenvolvimento e passagem de
+ambiente.
+Central | Engenharia
+Valida API, App Review, fonte dos números, isolamento e segurança; implementa ou revisa
+código.
+Gestor | Operação
+Define metas, revisa relatórios, aprova avisos, confirma efeito e registra hipóteses.
+Financeiro / Atendimento
+Valida instrução de pagamento, canal do cliente e acompanhamento de recarga.
+
+
+--- PAGE 12 ---
+V2G
+PROPOSTA DE AUTOMAÇÃO OPERACIONAL
+Documento de discussão  |  26/11/2026  |  sem autorização de execução
+12
+11 / GUIA DE AUTOMAÇÃO
+Medição de resultado e exemplos de saída
+Os números de ganho devem ser medidos após o piloto, não prometidos antes. Abaixo, critérios para instrumentar o efeito da
+automação.
+Indicador do piloto
+Como medir
+Tempo gasto com relatório
+Tempo manual por cliente antes vs preparação + revisão depois.
+Cobertura de contas
+% com leitura válida dentro do prazo e identidade conferida.
+Alertas úteis
+% de alertas de saldo confirmados; falsos positivos e contas sem fonte.
+Cumprimento das entregas
+% de rascunhos revisados e efetivamente enviados no prazo.
+Maturidade de indicadores
+% de contas com objetivo, fonte, baseline e meta aprovados.
+Tempo de resposta
+Intervalo entre risco detectado, aviso aprovado e regularização conferida.
+Modelo 1 | relatório semanal revisável
+Rascunho para WhatsApp
+Olá! Segue o resumo da conta [CLIENTE] de [INÍCIO] a [FIM]: investimento [VALOR], impressões [N], cliques [TIPO E N] e
+resultado principal [RESULTADO + UNIDADE]. [RESSALVA DE COBERTURA, SE HOUVER]. Nossa próxima ação é [AÇÃO
+VALIDADA PELO GESTOR].
+Modelo 2 | aviso de saldo / regularização
+Rascunho para confirmação humana
+Olá! Ao conferir a conta [CLIENTE/PLATAFORMA], identificamos [SALDO OU PENDÊNCIA VERIFICADA] em [HORÁRIO].
+Para reduzir o risco de interrupção, precisamos [AÇÃO OFICIAL]. A instrução de pagamento será enviada somente após
+conferência do responsável. Retornamos com a atualização após confirmar a regularização.
+Os dois modelos são exemplos; não representam uma mensagem enviada nem um dado de cliente real.
+
+
+--- PAGE 13 ---
+V2G
+PROPOSTA DE AUTOMAÇÃO OPERACIONAL
+Documento de discussão  |  26/11/2026  |  sem autorização de execução
+13
+12 / GUIA DE AUTOMAÇÃO
+Decisões solicitadas ao Victor
+Proposta de escopo para transformar uma rotina manual em um fluxo assistido, mensurável e compatível com a arquitetura da
+V2G.
+01
+Validar as quatro prioridades
+Relatório semanal, saldo, radar de métricas e pendências operacionais - nessa ordem inicial.
+02
+Definir o piloto e responsáveis
+Selecionar contas autorizadas; escolher quem aprova metas, mensagens, alertas e regras financeiras.
+03
+Autorizar apenas descoberta técnica
+Central confere APIs, identidade, cobertura de dados, App Review e integração legítima com WhatsApp.
+04
+Aprovar um MVP sem envio externo
+Prototipar lista de rascunhos e alertas na Mesa, com registro de auditoria e sem mutações.
+05
+Revisar resultados e próxima fase
+Comparar tempo, erros, alertas úteis e satisfação da operação antes de liberar qualquer execução automática.
+Perguntas que precisam de resposta
+• Qual o número real de contas ativas e quanto tempo cada relatório e checagem consomem hoje?
+• Quais contas usam pré-pago, cartão ou faturamento, e de onde vem o saldo confiável?
+• O envio atual ocorre em grupos ou conversas 1:1? Há canal oficial apropriado para o formato?
+• Quais metas e custos são aprovados por segmento, cliente e objetivo?
+• Qual recorte da Marketing API está aprovado e quais leituras o backend realmente utiliza?
+Solicitação objetiva
+Aprovar a fase de descoberta e o desenho do MVP de relatórios + radar de saldo, sem automações de cobrança, envio,
+compra de mídia ou deploy. A Central devolve viabilidade e dependências; o gestor define critérios; Victor autoriza a próxima
+fase.
+Bases e ressalvas
+Material elaborado a partir da rotina descrita pelo gestor em 26/11/2026 e do playbook operacional de referência fornecido (v3.0, maio/2026,
+especialmente pp. 3–12). O playbook é referência de processos, não política vigente da V2G. Arquitetura e controles internos referidos ao
+AGENTS.md e aos documentos compartilhados da Mesa/App Review; estado efetivo das integrações deve ser confirmado pela Central.
+Referências técnicas para validação: documentação da Meta para contas de anúncios
+(developers.facebook.com/docs/graph-api/reference/ad-account/); visão geral da WhatsApp Business Platform
+(developers.facebook.com/documentation/business-messaging/whatsapp/overview); política do WhatsApp Business
+(whatsappbusiness.com/policy/).

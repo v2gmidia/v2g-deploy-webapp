@@ -14,6 +14,40 @@ Decisão sem data não vale; decisão sem motivo é ordem, não decisão.
 
 ---
 
+### 2026-11-25 — Posicionamento em 26–27/11, Google e planejamento de 2027
+
+**Direção posterior e explícita de Victor na Central.** Os dias 26 e 27/11 ficam dedicados ao posicionamento para agência, nas frentes já responsáveis (processo comercial, LP e conteúdo). Depois, Google real é prioridade técnica forte na frente Supergestor — automações Meta e Google. A etapa seguinte deve facilitar receber agências e aumentar a capacidade comprovada de atendimento do gestor. CRM de vendas e CRM de atendimento entram no desenho dessa operação; não estão autorizados como dois novos sistemas nem como sincronização automática por consequência desta decisão.
+
+**A partir de 14/12, a pauta estratégica principal é estruturar 2027 de ponta a ponta:** metas de clientes/agências e receita, aquisição e CAC por canal, investimento em tráfego, custos/caixa, capacidade e contratações, eventos/prospecção e calendário anual com metas/dependências mensais e trimestrais. Eventos de marketing/agências ganham prioridade como canal a avaliar, com público/custo/fonte verificados antes de escolher. Não presumir taxa de conversão, CAC, receita, agenda de evento, contratação ou orçamento aprovado. Compra válida, entrada em lotes e regressão existentes permanecem pendentes em faixa operacional, sem ocupar o foco estratégico inteiro de 14–23/12.
+
+**Bloco RevOps R1 autorizado:** reconciliar V0 com fluxo atual e preparar linha do tempo somente de leitura para QA, reutilizando IDs e fontes canônicas. Desenvolvimento/testes em candidata local isolada, sem aplicar migration, publicar, criar cobrança, ligar envios, conceder acesso ou alterar produção. A frente REVOPS é dona; a Central coordena e não implementa outra linha do tempo em paralelo. Não voltar a perguntar pela implementação deste recorte já autorizada. Dados fictícios identificados nas provas locais; ausência de schema/vínculo é estado explícito, nunca sucesso inventado.
+
+**Coordenação autorizada:** avisar os chats pertinentes antes de Victor fechar o notebook. Calendário único continua no Sheets existente, aba Dezembro | Agências, sem apagar pendências de novembro. App Review permanece integralmente em Supergestor Cauã. Nenhuma autorização para campanhas, pagamentos, envios, alteração de permissões ou produção nasce deste planejamento.
+
+### 2026-11-25 — Agência como centro do produto e capacidade por vagas
+
+**Decisão direta de Victor na Central, com duas confirmações explícitas.** A prioridade passa a ser a agência compradora que administra a carteira e contrata mídia da V2G. O cliente da agência não acessa a plataforma. Venda direta permanece possível, sem orientar a comunicação principal. Preservar a identidade visual V2G e o vínculo separado agência, anunciante, conta de anúncios e gestor.
+
+**Unidade aprovada:** uma vaga cobre **uma conta de anúncios**, inicialmente. Não agrupar Meta e Google numa única vaga por dedução. Referência comercial vigente: R$ 500/mês por vaga/conta; mídia separada. Agência compra quantidade de vagas e escolhe os anunciantes que as ocupam; cadastrar cliente não deve criar cobrança. Victor aprovou permitir substituir o ocupante durante o período já pago, com encerramento/implantação controlados e histórico preservado. Troca não permite duas contas simultâneas na mesma vaga nem expande o acesso a outro negócio.
+
+**Condições novas:** Victor declarou ausência de prazo mínimo de permanência V2G e manutenção do desconto à vista. Isso substitui a direção de seis ciclos mínimos D2 de 20/11 **para a preparação da nova oferta**, sem reescrever contratos aceitos, cobranças, permissões ou histórico. Regras precisas de antecipação/devolução, proporcionalidade, redução/renovação e congelamento ainda precisam de proposta e validação próprias. A indicação de a agência contratar seu cliente por seis meses é orientação comercial separada do contrato V2G. Pix e cartão devem aparecer na contratação mensal; Pix recorrente comum não é débito automático por si só.
+
+**Experiência:** carteira, capacidade contratada e pendências por cliente no Início da agência. Referências de anúncios/sites por nicho e materiais enviados ganham prioridade sobre geração de imagens. Reaproveitar Jev com origem/data/recorte; score de pertinência não comprova resultado comercial. Prompt copiável é proposta a preparar. Cadastro em lote e conexão guiada devem reduzir repetição, preservando seleção explícita e autorização dos ativos; nenhum consentimento ou acesso é inferido por nome.
+
+**Autorização deste bloco:** registrar decisões, passar entendimento aos chats **Analisar LP da V2G Mídia** e **CENTRAL GERAL**, organizar a planilha existente para transição a partir de 26/11 e dezembro, carregando pendências de novembro. Não implementar nem publicar produto por consequência do planejamento. App Review fica integralmente em **Supergestor Cauã**; Google/relatórios em **Supergestor — automações Meta e Google**. Não duplicar as frentes.
+
+**Registro:** `handoffs/agencias-vagas-transicao-dezembro-25-11.md`. Datas do calendário são janelas-alvo iniciais sujeitas a dependências, não promessa de ativação. Cobranças/envios, produção, banco e anúncios não foram alterados.
+
+### 2026-11-20 — Condições B2B2B aprovadas para revisão jurídica e fiscal
+
+**Decisão direta de Victor na Central.** Aprovadas as três recomendações do pacote de revisão de 20/11: **D1**, assinatura da versão final antes de habilitar o pagamento da primeira contratação assistida, com início e primeiro vencimento iguais na data acordada e aniversário seguinte compatível; **D2**, seis ciclos mínimos por unidade e multa de saída de 20% do saldo restante dentro do mínimo, limitada a uma mensalidade equivalente por unidade, sem recomposição cumulativa de descontos; **D3**, painel por conta/período e resumo mensal curto preparado pelo gestor para a agência, sem reunião mensal, PDF com marca própria ou envio automático incluídos.
+
+**Motivo:** concluir as condições da oferta de agência e submeter uma redação única aos revisores, em vez de manter alternativas comerciais indefinidas. D1 substitui a ordem histórica pagamento → acesso → assinatura somente no recorte da primeira contratação assistida; checkout público não foi alterado. D2 escolhe a alternativa limitada para validação jurídica, substituindo a intenção histórica de cobrar integralmente o saldo futuro. D3 amplia a nova minuta além do painel, sem alterar retroativamente contratos existentes.
+
+**Escopo autorizado:** atualizar a minuta e preparar os pacotes do jurídico e da Contabilizei para Victor revisar antes de enviar. Aprovação comercial não é parecer jurídico/fiscal nem libera assinatura. Exigibilidade, exceções, ciclo parcial, antecipados, restituição, tributos e emissão continuam dependentes dos revisores. Nenhum envio, cobrança, código, banco ou produção autorizado por este bloco; controles financeiros/envios permanecem OFF.
+
+**Registro:** `estado/n26-minuta-v2-pacotes-revisores-20-11.md`.
+
 ### 2026-11-06 — Domínio da compra e do aplicativo V2G
 
 **Decisão direta de Victor no Central.** A landing page permanece em `v2gmidia.com.br`; compra e aplicativo usarão `app.v2gmidia.com.br`, com contratação em `https://app.v2gmidia.com.br/contratar`. O endereço `v2g-deploy-webapp.vercel.app/contratar` não é o endereço produtivo aprovado. O futuro `/contratar` da LP encaminhará para o aplicativo somente depois do ensaio completo aprovado.

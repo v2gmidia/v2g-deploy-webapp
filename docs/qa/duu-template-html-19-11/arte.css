@@ -1,0 +1,20 @@
+@font-face{font-family:Oswald;src:url('assets/oswald.ttf') format('truetype');font-weight:200 700;font-display:block}
+@font-face{font-family:Archivo;src:url('assets/archivo.woff2') format('woff2');font-weight:100 900;font-display:block}
+*{box-sizing:border-box}html,body{margin:0;padding:0;background:#2b1b3f;overflow:hidden}
+.arte{position:relative;width:1080px;height:1080px;overflow:hidden;background:#2b1b3f;color:#fff6ee;transform-origin:top left;isolation:isolate}
+.produto{position:absolute;right:0;top:0;width:555px;height:1080px;overflow:hidden}
+.produto img{position:absolute;right:0;top:0;display:block;width:1080px;height:1080px;max-width:none}
+.transicao{position:absolute;inset:0;background:linear-gradient(90deg,#2b1b3f 0%,#2b1b3f 43%,rgb(43 27 63 / .94) 46%,rgb(43 27 63 / .52) 51%,transparent 60%);pointer-events:none}
+.logo{position:absolute;left:60px;top:62px;width:300px;height:143px;overflow:hidden;background:#2b1b3f}
+.logo img{position:absolute;left:-32.927px;top:-109.756px;width:365.854px;height:365.854px;max-width:none}
+.mensagem{position:absolute;left:64px;top:290px;width:510px}
+h1{font-family:Oswald,sans-serif;font-weight:600;letter-spacing:-.02em;line-height:1.04;margin:0;text-transform:uppercase}
+h1 span{display:block;white-space:nowrap}
+.tenha{font-size:57px;font-weight:400;margin-bottom:3px}
+.nome{font-size:103px;color:#e9b7f9;letter-spacing:-.025em;line-height:1.1}
+.onde{font-size:63px;font-weight:400;margin-top:8px}
+.estabelecimento{font-size:49px;letter-spacing:-.025em;line-height:1.2;margin-top:1px}
+.apoio{font:400 28px/1.36 Archivo,sans-serif;margin:36px 0 0;letter-spacing:-.02em;color:#fff6ee}
+.chamada{position:relative;width:421px;margin:42px 0 0;padding:22px 66px 23px 25px;background:#bacc9e;color:#2b1b3f;font:650 26px/1.15 Archivo,sans-serif;letter-spacing:-.025em}
+.chamada svg{position:absolute;right:19px;top:33px;width:35px;height:35px;fill:none;stroke:currentColor;stroke-width:2;stroke-linecap:round;stroke-linejoin:round}
+.moderacao{position:absolute;left:64px;bottom:43px;margin:0;font:400 13px/1.3 Archivo,sans-serif;letter-spacing:.17em;text-transform:uppercase;color:#f3e8f7}

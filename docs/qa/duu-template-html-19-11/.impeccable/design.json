@@ -1,0 +1,70 @@
+{
+  "schemaVersion": 2,
+  "generatedAt": "2026-11-19T18:16:10.3895050-03:00",
+  "title": "Design System: Dúú Gomes — prévia HTML local",
+  "extensions": {
+    "scope": "Somente docs/qa/duu-template-html-19-11; composição estática HTML/CSS para avaliação local.",
+    "colorMeta": {
+      "primary": { "role": "primary", "displayName": "Roxo Dúú" },
+      "secondary": { "role": "secondary", "displayName": "Lilás Dúú" },
+      "tertiary": { "role": "tertiary", "displayName": "Verde Dúú" },
+      "text": { "role": "neutral", "displayName": "Texto claro" },
+      "moderation": { "role": "neutral", "displayName": "Moderação clara" }
+    },
+    "typographyMeta": {
+      "headline": { "displayName": "Título condensado", "purpose": "Oswald local; aproximação visual, sem confirmação da fonte original." },
+      "body": { "displayName": "Apoio", "purpose": "Archivo local no apoio, chamada e moderação." }
+    },
+    "shadows": [
+      { "name": "preview-desktop", "value": "0 15px 36px rgb(43 27 63 / .12)", "purpose": "Somente página auxiliar desktop; arte sem sombra e mobile sem sombra." }
+    ],
+    "breakpoints": [{ "name": "preview-single-column", "value": "850px" }],
+    "motion": [],
+    "assets": {
+      "product": "assets/produto-referencia.jpg: cópia intacta de arte própria existente, recortada por CSS; não é foto limpa.",
+      "logo": "assets/logo.png: cópia intacta, recorte CSS da região interna, sem redesenho.",
+      "provenance": "materiais.json",
+      "output": { "file": "Duu-Gomes-template-HTML.jpg", "format": "JPEG", "width": 1080, "height": 1080, "evidence": "conferencia-local.json" }
+    },
+    "limits": [
+      "Prévia local para avaliação; sem produção ou publicação.",
+      "Sem gerador automatizado instalado ou prova de desempenho.",
+      "Zero chamadas de IA de imagem ou texto registradas; trabalho local não precificado.",
+      "Sem geração paga nesta construção; utiliza arte já pronta, não fotografia nova.",
+      "Tokens descritos a partir de arte.css; documento não estabelece identidade global da V2G."
+    ],
+    "sources": ["DIRECAO.md", "arte.html", "arte.css", "previa.html", "materiais.json", "conferencia-local.json"]
+  },
+  "components": [
+    {
+      "name": "Título em quatro linhas",
+      "kind": "custom",
+      "description": "Amostra estática da hierarquia da arte; depende da fonte local Oswald para fidelidade.",
+      "html": "<div class=\"ds-headline\"><span class=\"ds-tenha\">Tenha</span><span class=\"ds-nome\">Dúú Gomes</span><span class=\"ds-onde\">no seu</span><span class=\"ds-estabelecimento\">estabelecimento</span></div>",
+      "css": ".ds-headline{width:510px;background:#2b1b3f;color:#fff6ee;font-family:Oswald,sans-serif;font-weight:600;letter-spacing:-.02em;line-height:1.04;text-transform:uppercase}.ds-headline span{display:block;white-space:nowrap}.ds-tenha{font-size:57px;font-weight:400;margin-bottom:3px}.ds-nome{font-size:103px;color:#e9b7f9;letter-spacing:-.025em;line-height:1.1}.ds-onde{font-size:63px;font-weight:400;margin-top:8px}.ds-estabelecimento{font-size:49px;letter-spacing:-.025em;line-height:1.2;margin-top:1px}"
+    },
+    {
+      "name": "Chamada comercial estática",
+      "kind": "custom",
+      "refersTo": "callout",
+      "description": "Bloco retangular da arte, sem ação interativa; depende de Archivo local para fidelidade.",
+      "html": "<p class=\"ds-callout\">Peça condições<br>para revenda <svg viewBox=\"0 0 48 48\" aria-hidden=\"true\"><path d=\"M8 24h30M26 12l12 12-12 12\"/></svg></p>",
+      "css": ".ds-callout{box-sizing:border-box;position:relative;width:421px;margin:0;padding:22px 66px 23px 25px;background:#bacc9e;color:#2b1b3f;font:650 26px/1.15 Archivo,sans-serif;letter-spacing:-.025em}.ds-callout svg{position:absolute;right:19px;top:33px;width:35px;height:35px;fill:none;stroke:currentColor;stroke-width:2;stroke-linecap:round;stroke-linejoin:round}"
+    }
+  ],
+  "narrative": {
+    "northStar": "Marca própria, produto em cena",
+    "overview": "Prévia estática construída em HTML/CSS para avaliação de Victor. A identidade é do anunciante Dúú; este documento vale somente para esta pasta.",
+    "keyCharacteristics": ["Fundo roxo contínuo, título condensado e produto à direita.", "Materiais próprios preservados, com enquadramento por CSS."],
+    "rules": [],
+    "dos": [
+      "**Do** preservar a copy, a logo atual e os arquivos próprios; origem e SHA estão em `materiais.json`.",
+      "**Do** usar `Duu-Gomes-template-HTML.jpg` como saída JPEG final de 1080×1080, conforme `conferencia-local.json`."
+    ],
+    "donts": [
+      "**Don't** tratar o recorte da arte existente como foto limpa ou fotografia nova.",
+      "**Don't** aplicar a identidade da interface V2G, inventar claims ou apresentar esta prévia como gerador instalado.",
+      "**Don't** inferir produção, publicação, geração paga ou desempenho comprovado: esta entrega é local, com zero chamadas de IA registradas; trabalho local não foi precificado."
+    ]
+  }
+}

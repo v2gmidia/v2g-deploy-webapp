@@ -1,0 +1,26 @@
+{
+  "lib/contratacao/preparo-assinatura.ts": {
+    "sha1": "46cb9b55fa4ef444e0e53669214e2d767151985b",
+    "sameAsPublishedManifest": true
+  },
+  "lib/contratacao/checkout-contexto-v1-servidor.ts": {
+    "sha1": "c4661243a6576a6e1e45293b5bf6585f5f261563",
+    "sameAsPublishedManifest": true
+  },
+  "lib/contratacao/checkout-contexto-v1.ts": {
+    "sha1": "023de6f0ded58d9645d502568aba25c379c5d69f",
+    "sameAsPublishedManifest": true
+  },
+  "lib/contratacao/assinatura-apos-3ds.ts": {
+    "sha1": "91b1c889d47086b65c8c1d639ffe7c210bb6e87c",
+    "sameAsPublishedManifest": true
+  },
+  "lib/contratacao/recorrencia-contexto-v1.ts": {
+    "sha1": "2104dd5a7440e055694064664e12a1bb6fab3d55",
+    "sameAsPublishedManifest": true
+  },
+  "lib/contratacao/fluxo-cartao-mensal.ts": {
+    "sha1": "b02be153ae8d74a635aafcb5685559b9ed2e0ad4",
+    "sameAsPublishedManifest": true
+  }
+}

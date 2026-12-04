@@ -1,0 +1,15 @@
+{
+  "pdf": "C:\\Users\\victo\\v2g-deploy\\webapp\\output\\pdf\\V2G-Minuta-B2B2B-v3-25-11-2026-REVISAO.pdf",
+  "sourceSha256": "630b4a11c04a633b5bb0047db0927441f4c95d42a0e6a423209404c62710a2bd",
+  "pdfSha256": "2b1d69f1321359ab5001377babb624330f00d065ab766c402b63dba63272c80b",
+  "pages": 7,
+  "paragraphs": 87,
+  "allParagraphsExtracted": true,
+  "sent": true,
+  "recipient": "Elizabeth Beth - contato conferido, final 2202",
+  "sentAtLocal": "2026-11-25 11:44 America/Sao_Paulo",
+  "messageStatus": "Entregue",
+  "documentStatus": "Entregue",
+  "specificV3ApprovalReceived": false,
+  "checkpoint": "docs/estado/n26-minuta-v3-enviada-elizabeth-25-11.md"
+}

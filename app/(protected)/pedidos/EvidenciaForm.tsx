@@ -16,7 +16,7 @@ export function EvidenciaForm({businessId,referencia,hoje}:{businessId:string;re
     <input type="hidden" name="id" value={referencia}/><input type="hidden" name="businessId" value={businessId}/>
     <div className={styles.campos}>
       <div className="field"><label htmlFor="evidencia-email">E-mail indicado para o cliente</label><input id="evidencia-email" name="email" type="email" required maxLength={254}/></div>
-      <div className="field"><label htmlFor="evidencia-cnpj">CPF ou CNPJ do contratante</label><input id="evidencia-cnpj" name="cnpj" inputMode="numeric" required maxLength={18}/></div>
+      <div className="field"><label htmlFor="evidencia-cnpj">CPF ou CNPJ do contratante</label><input id="evidencia-cnpj" name="cnpj" autoCapitalize="characters" required maxLength={18}/></div>
       <div className="field"><label htmlFor="evidencia-order">ID do pedido existente, se houver</label><input id="evidencia-order" name="orderId" maxLength={36}/></div>
       <div className="field"><label htmlFor="evidencia-profile">ID do perfil existente, se houver</label><input id="evidencia-profile" name="profileId" maxLength={36}/></div>
       <div className="field"><label htmlFor="evidencia-source">Origem da evidência</label><select id="evidencia-source" name="source" required defaultValue="">

@@ -121,6 +121,7 @@ export function Casco({
   rotaAtiva,
   previa = false,
   contextoAgencia,
+  navegacaoDaPrevia,
   children,
 }: {
   previa?: boolean;
@@ -136,6 +137,7 @@ export function Casco({
   ehOperador?: boolean;
   rotaAtiva?: "/inicio" | "/criativos" | "/anuncios" | "/alertas" | "/conta";
   contextoAgencia?: ContextoDoCascoAgencia;
+  navegacaoDaPrevia?: ReactNode;
   children: ReactNode;
 }) {
   const adicionarHref = "/entrar?adicionar=1";
@@ -160,6 +162,7 @@ export function Casco({
             Anúncios
           </NavItem>
           </>}
+          {previa && navegacaoDaPrevia}
           <NavItem href="/conta" icone={<IcoConta />} ativo={rotaAtiva ? rotaAtiva === "/conta" : undefined}>
             Conta
           </NavItem>

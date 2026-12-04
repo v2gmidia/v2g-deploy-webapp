@@ -1,10 +1,15 @@
+import { cnpj } from "cpf-cnpj-validator";
+
 export type TipoDocumentoContratante = "cpf" | "cnpj";
 export type DocumentoContratante = { numero: string; tipo: TipoDocumentoContratante };
 
-/** Retira apenas máscara/espaços; letras e outros caracteres não viram documento válido. */
+const FORMATO_CNPJ = /^[0-9A-Z]{12}[0-9]{2}$/;
+
+/** Retira a máscara e canonicaliza o CNPJ alfanumérico. CPF continua numérico. */
 export function normalizarDocumentoContratante(valor: unknown): string {
-  if (typeof valor !== "string" || !/^[\d.\-/\s]+$/.test(valor)) return "";
-  return valor.replace(/[.\-/\s]/g, "");
+  if (typeof valor !== "string" || !/^[0-9A-Za-z.\-/\s]+$/.test(valor)) return "";
+  const numero = valor.replace(/[.\-/\s]/g, "").toUpperCase();
+  return /^\d+$/.test(numero) || FORMATO_CNPJ.test(numero) ? numero : "";
 }
 export function cpfTemDigitosValidos(cpf: string): boolean {
   if (!/^\d{11}$/.test(cpf) || /^(\d)\1{10}$/.test(cpf)) return false;
@@ -15,15 +20,8 @@ export function cpfTemDigitosValidos(cpf: string): boolean {
   }
   return true;
 }
-export function cnpjTemDigitosValidos(cnpj: string): boolean {
-  if (!/^\d{14}$/.test(cnpj) || /^(\d)\1{13}$/.test(cnpj)) return false;
-  const digitos = [...cnpj].map(Number);
-  for (const tamanho of [12, 13]) {
-    const pesos = tamanho === 12 ? [5,4,3,2,9,8,7,6,5,4,3,2] : [6,5,4,3,2,9,8,7,6,5,4,3,2];
-    const resto = digitos.slice(0, tamanho).reduce((soma, d, i) => soma + d * pesos[i]!, 0) % 11;
-    if (digitos[tamanho] !== (resto < 2 ? 0 : 11 - resto)) return false;
-  }
-  return true;
+export function cnpjTemDigitosValidos(numero: string): boolean {
+  return FORMATO_CNPJ.test(numero) && cnpj.isValid(numero, true);
 }
 /** Só dígitos verificadores. Não consulta Receita nem comprova titularidade/situação cadastral. */
 export function lerDocumentoContratante(valor: unknown): DocumentoContratante | null {
@@ -36,7 +34,7 @@ export function lerDocumentoContratante(valor: unknown): DocumentoContratante | 
 export function formatarDocumentoContratante(valor: unknown): string | null {
   const n = normalizarDocumentoContratante(valor);
   if (n.length === 11) return n.replace(/^(\d{3})(\d{3})(\d{3})(\d{2})$/, "$1.$2.$3-$4");
-  if (n.length === 14) return n.replace(/^(\d{2})(\d{3})(\d{3})(\d{4})(\d{2})$/, "$1.$2.$3/$4-$5");
+  if (FORMATO_CNPJ.test(n)) return cnpj.format(n);
   return null;
 }
 export function identificarDocumentoContratante(valor: unknown): string {

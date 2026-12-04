@@ -1,0 +1,51 @@
+{
+  "date": "2026-11-20",
+  "version": "v2",
+  "status": "D1-D3 aprovadas comercialmente; fiscal enviado manualmente em 21/11; resposta pendente; juridico sem destinatario, nao enviado",
+  "master": "https://docs.google.com/document/d/1xKugwKF3nHgwMI_Wik7UmEp61Im097tvhfy9Ppwp9dg/edit",
+  "juridico": "https://docs.google.com/document/d/1eo4Mmk-VFzBrSBL5h4XCjNR9mS3icXz0Pi5Slqv2WAg/edit",
+  "contabilizei": "https://docs.google.com/document/d/1MSkKIpeb8EqFIevzwVmgmn6n0z3B_PtA2U4DRwkMuzQ/edit",
+  "files": [
+    {
+      "file": "REVISAO.md",
+      "sha256": "4a02e8ef90b63a4de871dd2feae20052fe4541f2d830f02fdbe40c059c4c2ac5"
+    },
+    {
+      "file": "MINUTA-B2B2B.md",
+      "sha256": "c1de04b895ba217700225aa66a0908ad918fc97951963414c0c2d753d8170a53"
+    },
+    {
+      "file": "PROCEDIMENTO-FISCAL.md",
+      "sha256": "cdfe8edc8615c6c693abe9e89d2c8381cab4a69c78c1dc9928633abccd93c701"
+    },
+    {
+      "file": "EVIDENCIAS.md",
+      "sha256": "c0c4198658ff7228dc0aa4fe0714df14890619d5a229cb618d5103e80bdb061d"
+    },
+    {
+      "file": "ENCAMINHAMENTO-JURIDICO.md",
+      "sha256": "11dc757079db9c158d3d3d06e140919a79e6f3b25e99f28d3896e8f076dbadf3"
+    },
+    {
+      "file": "ENCAMINHAMENTO-CONTABILIZEI.md",
+      "sha256": "42f441e1774c980a1441abf638cda1508cd01e16aa836a815fab7014c9df537e"
+    },
+    {
+      "file": "CONTROLE-REVISAO-V2.md",
+      "sha256": "30ecd1d90566b4911797bc18b0f0cbbca6ac8b8eac3019e8472d5c3bd7b1be0f"
+    },
+    {
+      "file": "REVISAO-v2.pdf",
+      "sha256": "eaf1a5d9ba3cb3590748cbdcd344b122f81ee12997fa2627e1df3662dbb59b5a"
+    },
+    {
+      "file": "PACOTE-JURIDICO-v2.pdf",
+      "sha256": "794899dec523ba386eeaf376f5e91d6720807dab09f89fb9d0f4ba37a211bc35"
+    },
+    {
+      "file": "PACOTE-CONTABILIZEI-v2.pdf",
+      "sha256": "a3b0fdd526ac5f10b17421d2a1b7c8e3f9e8e72d0ff49ae06bd17dd01687ffe7"
+    }
+  ],
+  "acompanhamento": "C:/Users/victo/v2g-deploy/webapp/docs/estado/n26-contabilizei-enviado-juridico-sem-destinatario-21-11.md"
+}

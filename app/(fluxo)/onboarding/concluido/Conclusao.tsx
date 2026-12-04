@@ -3,6 +3,7 @@ import { identificarDocumentoContratante } from "@/lib/contratacao/documento-con
 import { AgendaPropria } from "./AgendaPropria";
 import { AgendaExterna } from "./AgendaExterna";
 import type { EstadoAgenda } from "./agenda-actions";
+import type { AgendamentoDoAnunciante } from "@/lib/agencia/agenda-da-mesa-servidor";
 import styles from "./Conclusao.module.css";
 
 /** URL publica da agenda piloto. O clique não registra reserva no WebApp. */
@@ -15,7 +16,26 @@ type Estado = { erro: string } | {
   contasProntas: boolean;
 };
 
-export function Conclusao({ estado, cnpj = null, agenda = { status: "legado" } }: { estado: Estado; cnpj?: string | null; agenda?: EstadoAgenda }) {
+const FORMATO_HORARIO = new Intl.DateTimeFormat("pt-BR", { dateStyle: "long", timeStyle: "short", timeZone: "UTC" });
+
+function AgendaDaAgencia({ agenda, businessId }: { agenda: AgendamentoDoAnunciante; businessId: string }) {
+  if (agenda.status === "aberto")
+    return <AgendaExterna businessId={businessId} url={agenda.url} codigo={agenda.codigo} documento={null} />;
+  if (agenda.status === "confirmado") return <section className={styles.reservaFeita}>
+    <div><h2>Reunião confirmada</h2><p>{FORMATO_HORARIO.format(new Date(`${agenda.horario}Z`))}</p>
+      <p>Use o e-mail de confirmação do Google para remarcar ou cancelar.</p></div>
+  </section>;
+  const mensagens = {
+    aguardando_gestor: "A agenda será liberada quando a V2G definir o gestor da sua agência.",
+    indisponivel: "A agenda do gestor está indisponível agora. Recarregue a página para tentar novamente.",
+    em_revisao: "Ainda não conseguimos confirmar esta reserva. Confira o e-mail do Google antes de escolher outro horário.",
+  };
+  return <p className="form-warning" role="status">{mensagens[agenda.status]}</p>;
+}
+
+export function Conclusao({ estado, cnpj = null, agenda = { status: "legado" }, agendaDaAgencia }: {
+  estado: Estado; cnpj?: string | null; agenda?: EstadoAgenda; agendaDaAgencia?: AgendamentoDoAnunciante;
+}) {
   const cnpjExibido = cnpj ? identificarDocumentoContratante(cnpj) : null;
   return <div className="onb-v2 onb-v2-etapa">
     <header className="onb-v2-topo"><Marca editorial href="/inicio" /><a href="/onboarding/marca">Rever minhas respostas</a></header>
@@ -34,7 +54,8 @@ export function Conclusao({ estado, cnpj = null, agenda = { status: "legado" } }
       <p className="mission-tag">Sua primeira missão · passo 3 de 3</p>
       <h1 className="auth-h">Respostas guardadas. Vamos conversar?</h1>
       <p className="auth-sub">Escolha um horário de 25 minutos para alinhar seus anúncios com o gestor.</p>
-      {agenda.status === "legado"
+      {agendaDaAgencia ? <AgendaDaAgencia agenda={agendaDaAgencia} businessId={estado.businessId} />
+      : agenda.status === "legado"
         ? <AgendaExterna businessId={estado.businessId} url={AGENDA_INICIAL_URL} documento={cnpjExibido} />
         : <AgendaPropria inicial={agenda} businessId={estado.businessId} />}
       <section className={styles.reuniao}>

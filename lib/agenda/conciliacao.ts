@@ -43,18 +43,21 @@ export type ConciliacaoDaReserva =
 export type EventoExternoParaConciliar = {
   id: string; etag: string | null; status: string; resumo: string | null; descricao: string | null;
   inicio: string | null; fim: string | null; participantes: string[]; htmlLink: string | null;
+  businessId?: string | null;
 };
 
 export type ReservaExternaSelecionada = {
-  status: "encontrada"; evento: EventoExternoParaConciliar;
+  status: "encontrada"; evento: EventoExternoParaConciliar; businessId: string; orderId: string;
 } | { status: "ausente" } | { status: "revisao"; motivo: string };
 
 function documentoDoFormulario(descricao: string | null): string | null {
   if (!descricao) return null;
   const legivel = descricao.replace(/<[^>]*>/g, " ").replace(/\*+/g, " ")
     .replace(/&nbsp;|&#160;/gi, " ").replace(/\s+/g, " ");
-  const trecho = legivel.match(/CNPJ do neg[oó]cio atendido\s*:?\s*(?:CNPJ|CPF)?\s*([0-9.\/-]+)/i)?.[1];
-  return trecho ? lerDocumentoContratante(trecho)?.numero ?? null : null;
+  const trecho = legivel.match(/CNPJ do neg[oó]cio atendido\s*:?\s*(?:(?:CNPJ|CPF)\s+)?([0-9A-Z.\/-]+)(?=\s|$)/i)?.[1];
+  if (!trecho) return null;
+  const numericoLegado = trecho.match(/^(?:CNPJ|CPF)([0-9.\/-]+)$/i)?.[1];
+  return lerDocumentoContratante(trecho)?.numero ?? lerDocumentoContratante(numericoLegado)?.numero ?? null;
 }
 
 /**
@@ -66,24 +69,44 @@ export function selecionarReservaExterna(
 ): ReservaExternaSelecionada {
   let encontrouIdentidadeExterna = false;
   const compativeis = eventos.flatMap((evento) => {
-    if (evento.status !== "confirmed" || !evento.resumo?.startsWith("Reunião inicial V2G")
+    if (evento.businessId != null || evento.status !== "confirmed" || !evento.resumo?.startsWith("Reunião inicial V2G")
       || !evento.etag || !evento.inicio || !evento.fim) return [];
     const documentos = documentoDoFormulario(evento.descricao);
     if (!documentos) return [];
     const emails = [...new Set(evento.participantes.map((email) => email.trim().toLowerCase()))];
-    if (candidatos.some((candidato) => cnpjNumerico(candidato.cnpj) === documentos
+    if (candidatos.some((candidato) => documentoCanonico(candidato.cnpj) === documentos
       && emails.includes(candidato.emailVerificado.trim().toLowerCase()))) encontrouIdentidadeExterna = true;
     const conciliacoes = emails.map((emailParticipante) => conciliarReserva({
       calendarId, eventId: evento.id, etag: evento.etag!, status: "confirmed",
       inicio: evento.inicio!, fim: evento.fim!, emailParticipante, cnpjInformado: documentos,
     }, calendarId, candidatos)).filter((resultado) => resultado.status === "reservado");
-    return conciliacoes.length === 1 ? [evento] : [];
+    const [vinculo] = conciliacoes;
+    return conciliacoes.length === 1 && vinculo ? [{ evento, businessId: vinculo.businessId, orderId: vinculo.orderId }] : [];
   });
   if (compativeis.length === 0) return encontrouIdentidadeExterna
     ? { status: "revisao", motivo: "vinculo_ambiguo_ou_ausente" }
     : { status: "ausente" };
   if (compativeis.length > 1) return { status: "revisao", motivo: "mais_de_um_evento" };
-  return { status: "encontrada", evento: compativeis[0]! };
+  return { status: "encontrada", ...compativeis[0]! };
+}
+
+/** Revalida a identidade do mesmo evento antes de usar uma data alterada no Google. */
+export function confirmarEventoDaReserva(evento: EventoExternoParaConciliar & { businessId: string | null }, reserva: {
+  calendarId: string; eventId: string; businessId: string; orderId: string; status: "confirmed" | "pending";
+}, candidatos: VinculoEsperado[]) {
+  if (evento.id !== reserva.eventId || evento.status !== "confirmed" || !evento.etag) return null;
+  const horario = horarioConfirmadoGoogle(evento.inicio, evento.fim);
+  if (!horario) return null;
+  if (evento.businessId !== null) {
+    return evento.businessId === reserva.businessId ? { ...horario, etag: evento.etag, origem: "propria" as const } : null;
+  }
+  if (reserva.status !== "confirmed") return null;
+  // Para revalidar um registro já vinculado, compare com o pedido original do negócio.
+  // Outros negócios com a mesma identidade continuam na conferência de ambiguidade.
+  const esperados = candidatos.filter(vinculo => vinculo.businessId !== reserva.businessId || vinculo.orderId === reserva.orderId);
+  const selecao = selecionarReservaExterna([evento], reserva.calendarId, esperados);
+  if (selecao.status !== "encontrada" || selecao.businessId !== reserva.businessId || selecao.orderId !== reserva.orderId) return null;
+  return { ...horario, etag: evento.etag, origem: "externa" as const };
 }
 
 /** Uma mudança de calendário não prova que o evento antigo desapareceu. */
@@ -93,7 +116,7 @@ export function calendarioDaReservaAindaConfigurado(
   return Boolean(calendarIdAtual) && calendarIdDaReserva === calendarIdAtual;
 }
 
-function cnpjNumerico(valor: string): string | null {
+function documentoCanonico(valor: string): string | null {
   return lerDocumentoContratante(valor)?.numero ?? null;
 }
 
@@ -133,13 +156,13 @@ export function conciliarReserva(
   if (!evento.etag) return { status: "revisao", motivo: "evento_ou_calendario" };
   if (!evento.emailParticipante)
     return { status: "revisao", motivo: "email" };
-  const cnpj = evento.cnpjInformado ? cnpjNumerico(evento.cnpjInformado) : null;
+  const cnpj = evento.cnpjInformado ? documentoCanonico(evento.cnpjInformado) : null;
   if (!cnpj)
     return { status: "revisao", motivo: "cnpj" };
   const correspondentes = candidatos.filter((candidato) => candidato.businessId && candidato.orderId
     && candidato.paymentStatus === "payment_approved"
     && candidato.emailVerificado.trim().toLowerCase() === evento.emailParticipante?.trim().toLowerCase()
-    && cnpjNumerico(candidato.cnpj) === cnpj);
+    && documentoCanonico(candidato.cnpj) === cnpj);
   if (correspondentes.length !== 1) return { status: "revisao", motivo: "vinculo_ambiguo_ou_ausente" };
   const vinculo = correspondentes[0]!;
   const inicioMs = instanteComFuso(evento.inicio);

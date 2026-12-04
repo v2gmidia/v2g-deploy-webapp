@@ -1,0 +1,34 @@
+{
+  "date": "2026-11-25",
+  "status": "Local",
+  "changedCells": [
+    "C22",
+    "F22",
+    "G22"
+  ],
+  "readbackMatched": true,
+  "fieldsChanged": [
+    "userEnteredValue",
+    "note"
+  ],
+  "remoteQaPublished": false,
+  "canonicalAdapterConnected": false,
+  "tests": {
+    "r1": 18,
+    "legacy": 16,
+    "typecheck": "pass",
+    "build": "pass",
+    "pages": 54
+  },
+  "visual": {
+    "browser": "Chrome",
+    "origin": "http://127.0.0.1:3018",
+    "routes": [
+      "/exemplo/revops-r1",
+      "/exemplo/revops-r1?estado=indisponivel"
+    ],
+    "data": "fictitious fixtures only",
+    "result": "checked"
+  },
+  "candidate": "C:/Users/victo/v2g-deploy/webapp-revops-r1-local-25-11"
+}

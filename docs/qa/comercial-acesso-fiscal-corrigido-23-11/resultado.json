@@ -1,0 +1,77 @@
+{
+  "date": "2026-11-23",
+  "tenantCorrection": {
+    "availableAccountingTenant": "Piligrin",
+    "V2GAccountingAccessWith": "Gabriel",
+    "source": "relato direto atual de Victor",
+    "accountingAccessObtained": false,
+    "companyOrTaxIdChanged": false
+  },
+  "handoff": {
+    "title": "Preparar minuta parametrizada V2G",
+    "threadId": "01a1171a-fc25-73c3-af66-05811ebe5836",
+    "hostId": "local",
+    "turnId": "01a2090f-3d42-72c0-804e-c85b1fc5f4c4",
+    "delivered": true,
+    "completed": true
+  },
+  "technical": {
+    "package": "C:/Users/victo/v2g-deploy/webapp-contrato-calendario-qa-21-11/docs/qa/retomada-comercial-23-11/REVISAO.md",
+    "state": "local_ready_for_review",
+    "productFilesChanged": 10,
+    "testsPassed": 75,
+    "newReturnTests": 10,
+    "types": "passed",
+    "build": "passed",
+    "remotePublished": false,
+    "realPasswordChanged": false,
+    "realMessagesSent": false,
+    "nextGap": "cadastro legítimo antes do contrato sem concessão de cobertura"
+  },
+  "plan": {
+    "cellsUpdated": 15,
+    "notesPreserved": true,
+    "formatValidationPreserved": true,
+    "visualSheetsReviewed": 4,
+    "zoom": "100%",
+    "visualLimit": "Nota histórica sobreposta em Decisões e riscos; células completas relidas pelo conector."
+  },
+  "controls": [
+    {
+      "key": "V2G_COMMERCIAL_RECURRING_V1_ENABLED",
+      "type": "plain",
+      "value": "false"
+    },
+    {
+      "key": "V2G_COMMERCIAL_CHECKOUT_V1_ENABLED",
+      "type": "plain",
+      "value": "false"
+    },
+    {
+      "key": "V2G_COMMERCIAL_EMAIL_DISPATCH_V1_ENABLED",
+      "type": "plain",
+      "value": "false"
+    },
+    {
+      "key": "V2G_COMMERCIAL_FINANCIAL_V1_ENABLED",
+      "type": "plain",
+      "value": "false"
+    },
+    {
+      "key": "V2G_PAYMENT_EMAIL_ENABLED",
+      "type": "plain",
+      "value": "false"
+    },
+    {
+      "key": "V2G_CHECKOUT_ENABLED",
+      "type": "plain",
+      "value": "false"
+    },
+    {
+      "key": "V2G_CHECKOUT_API_ENABLED",
+      "type": "plain",
+      "value": "false"
+    }
+  ],
+  "productionChanged": false
+}

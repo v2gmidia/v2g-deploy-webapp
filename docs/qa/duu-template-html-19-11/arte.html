@@ -1,0 +1,37 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="color-scheme" content="dark">
+  <title>Dúú Gomes — peça em HTML</title>
+  <link rel="stylesheet" href="arte.css">
+</head>
+<body>
+  <main class="arte" aria-label="Proposta de anúncio do Dúú Gomes, composta em HTML">
+    <div class="produto" aria-hidden="true">
+      <img src="assets/produto-referencia.jpg" alt="" width="1254" height="1254">
+    </div>
+    <div class="transicao" aria-hidden="true"></div>
+    <div class="logo" role="img" aria-label="Logo atual Chopp Dúú Gomes">
+      <img src="assets/logo.png" alt="" width="1000" height="1000">
+    </div>
+    <section class="mensagem">
+      <h1><span class="tenha">Tenha</span><span class="nome">Dúú Gomes</span><span class="onde">no seu</span><span class="estabelecimento">estabelecimento</span></h1>
+      <p class="apoio">Chope de vinho para<br>bares e pontos de venda.</p>
+      <p class="chamada">Peça condições<br>para revenda <svg viewBox="0 0 48 48" aria-hidden="true"><path d="M8 24h30M26 12l12 12-12 12"/></svg></p>
+    </section>
+    <p class="moderacao">Beba com moderação.</p>
+  </main>
+  <script>
+    const ajustar = () => {
+      const largura = window.innerWidth;
+      const escala = largura / 1080;
+      document.querySelector('.arte').style.transform = `scale(${escala})`;
+      document.body.style.height = `${1080 * escala}px`;
+    };
+    ajustar();
+    window.addEventListener('resize', ajustar);
+  </script>
+</body>
+</html>

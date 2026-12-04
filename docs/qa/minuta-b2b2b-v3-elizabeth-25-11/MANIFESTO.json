@@ -1,0 +1,58 @@
+{
+  "package_version": "b2b2b-revisao-2026-11-25-v3-package-v1",
+  "created_on": "2026-11-25",
+  "purpose": "revisao_juridica_e_fiscal",
+  "source": {
+    "path": "docs/qa/condicoes-contrato-fiscal-20-11/MINUTA-B2B2B.md",
+    "version": "b2b2b-revisao-2026-11-20-v2",
+    "sha256": "C1DE04B895BA217700225AA66A0908AD918FC97951963414C0C2D753D8170A53",
+    "preserved": true
+  },
+  "draft": {
+    "path": "docs/qa/minuta-b2b2b-v3-elizabeth-25-11/MINUTA-B2B2B-v3.md",
+    "version": "b2b2b-revisao-2026-11-25-v3",
+    "sha256": "630B4A11C04A633B5BB0047DB0927441F4C95D42A0E6A423209404C62710A2BD",
+    "line_count": 171
+  },
+  "supporting_files": [
+    {
+      "path": "docs/qa/minuta-b2b2b-v3-elizabeth-25-11/RESUMO-ALTERACOES.md",
+      "sha256": "6C348912FF1479BF9BDB63129420C2C85181C4EF17A73BDEBB514C574A2DAA65"
+    },
+    {
+      "path": "docs/qa/minuta-b2b2b-v3-elizabeth-25-11/EXEMPLOS-CALCULO.md",
+      "sha256": "22054C223F3947ECA6E684E77221290AA077BB157CF7FA931B2B55FD2985918E"
+    },
+    {
+      "path": "docs/qa/minuta-b2b2b-v3-elizabeth-25-11/MENSAGEM-ELIZABETH.md",
+      "sha256": "AA8DB0E80B2C576CF354AB2218843A6AABB88352C3005E104730B756BDBE450C"
+    }
+  ],
+  "approvals": {
+    "commercial_rules_approved_by_victor": true,
+    "approved_for_signature": false,
+    "approved_for_billing": false,
+    "approved_for_refund_execution": false,
+    "approved_for_tax_action": false,
+    "approved_for_external_send": false
+  },
+  "integrity": {
+    "source_preserved": true,
+    "signed_contracts_changed": false,
+    "all_v2_subject_sections_present_in_v3": true,
+    "m1_to_m9_alternatives_removed": true,
+    "genuine_pending_fields_retained": true,
+    "day_4_day_8_and_five_business_day_rules_consistent": true,
+    "prepaid_examples_recalculated": true,
+    "partial_cycle_rounding_rule_documented": true,
+    "financial_refund_and_tax_events_separated": true,
+    "piligrin_account_excluded_from_v2g_tax_parameterization": true,
+    "external_message_sent": false
+  },
+  "verified_examples_brl": {
+    "semiannual_after_two_full_cycles_refund": 1520.00,
+    "annual_after_four_full_cycles_refund": 3344.00,
+    "annual_after_eight_full_cycles_refund": 1760.00,
+    "semiannual_after_two_cycles_plus_ten_of_thirty_days_refund": 1393.34
+  }
+}

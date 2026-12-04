@@ -36,7 +36,7 @@ export function TelaEntrada({
   const [mostrarSenha, setMostrarSenha] = useState(false);
   const [mostrarRepeticao, setMostrarRepeticao] = useState(false);
   const [emailLogin, setEmailLogin] = useState("");
-  const cnpjInvalido = cnpj.replace(/\D/g, "").length >= 11 && !lerDocumentoContratante(cnpj);
+  const cnpjInvalido = cnpj.replace(/[.\-/\s]/g, "").length >= 11 && !lerDocumentoContratante(cnpj);
   const forca = forcaDaSenha(senhaNova);
   const repeticaoDiferente = senhaRepetida.length > 0 && senhaNova !== senhaRepetida;
   const destino = (modo: "cadastro" | "login") => {
@@ -164,12 +164,12 @@ export function TelaEntrada({
               </div>
               <div className="field">
                 <label htmlFor="cnpj-cadastro">CPF ou CNPJ do contratante</label>
-                <input id="cnpj-cadastro" name="cnpj" type="text" inputMode="numeric"
+                <input id="cnpj-cadastro" name="cnpj" type="text" autoCapitalize="characters"
                   minLength={11} maxLength={18} value={cnpj}
                   onChange={evento => setCnpj(evento.target.value)}
                   placeholder="CPF ou CNPJ usado na compra" autoComplete="off"
                   aria-invalid={cnpjInvalido} aria-describedby="cnpj-ajuda" required />
-                {cnpjInvalido && <p className="entrada-validacao entrada-validacao-erro" id="cnpj-ajuda" role="status">Confira os 11 dígitos do CPF ou os 14 do CNPJ.</p>}
+                {cnpjInvalido && <p className="entrada-validacao entrada-validacao-erro" id="cnpj-ajuda" role="status">Confira os 11 dígitos do CPF ou os 14 caracteres do CNPJ.</p>}
                 {!cnpjInvalido && <p className="note" id="cnpj-ajuda">Use o CPF ou CNPJ do contratante informado no pedido, com ou sem pontuação.</p>}
                 <p className="note">Um login pode acessar mais de um negócio. O documento não junta os cadastros.</p>
               </div>

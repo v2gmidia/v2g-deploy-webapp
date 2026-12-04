@@ -1,0 +1,359 @@
+{
+  "date": "2026-11-25",
+  "spreadsheetId": "1aGJo0yv278rpr4Nb1409uFFP9ECO2DWFFB3GykBKR7o",
+  "tab": "Dezembro | Agências",
+  "range": "A6:G34",
+  "verifiedCells": 212,
+  "failures": [],
+  "table": {
+    "tableId": "280482828",
+    "name": "PlanoDezembro2026",
+    "range": {
+      "sheetId": 2026120101,
+      "startRowIndex": 5,
+      "endRowIndex": 34,
+      "startColumnIndex": 0,
+      "endColumnIndex": 7
+    },
+    "rowsProperties": {
+      "headerColorStyle": {
+        "rgbColor": {
+          "red": 0.019607844,
+          "green": 0.07058824,
+          "blue": 0.14509805
+        }
+      },
+      "firstBandColorStyle": {
+        "rgbColor": {
+          "red": 1,
+          "green": 1,
+          "blue": 1
+        }
+      },
+      "secondBandColorStyle": {
+        "rgbColor": {
+          "red": 0.95686275,
+          "green": 0.96862745,
+          "blue": 0.9764706
+        }
+      }
+    },
+    "columnProperties": [
+      {
+        "columnName": "ID / prioridade",
+        "columnType": "TEXT"
+      },
+      {
+        "columnIndex": 1,
+        "columnName": "Entrega",
+        "columnType": "TEXT"
+      },
+      {
+        "columnIndex": 2,
+        "columnName": "Estado",
+        "columnType": "DROPDOWN",
+        "dataValidationRule": {
+          "condition": {
+            "type": "ONE_OF_LIST",
+            "values": [
+              {
+                "userEnteredValue": "Planejado"
+              },
+              {
+                "userEnteredValue": "Em andamento"
+              },
+              {
+                "userEnteredValue": "Bloqueado"
+              },
+              {
+                "userEnteredValue": "Local"
+              },
+              {
+                "userEnteredValue": "QA"
+              },
+              {
+                "userEnteredValue": "Produção"
+              }
+            ]
+          }
+        }
+      },
+      {
+        "columnIndex": 3,
+        "columnName": "Responsável",
+        "columnType": "TEXT"
+      },
+      {
+        "columnIndex": 4,
+        "columnName": "Janela-alvo / esforço",
+        "columnType": "TEXT"
+      },
+      {
+        "columnIndex": 5,
+        "columnName": "Prova para concluir",
+        "columnType": "TEXT"
+      },
+      {
+        "columnIndex": 6,
+        "columnName": "Dependência / próxima ação",
+        "columnType": "TEXT"
+      }
+    ]
+  },
+  "rows": [
+    [
+      "AG-03 · P0",
+      "Consolidar posicionamento para agências",
+      "Planejado",
+      "Processo comercial + LP + Conteúdo; Victor",
+      "26 e 27/11 · foco exclusivo",
+      "ICP, problema, valor/escopo, oferta, prova/limites, objeções e CTAs coerentes num posicionamento canônico.",
+      "Dois dias 100% posicionamento. Usar agentes atuais; adaptar LP/conteúdo sem anunciar recurso futuro como entregue. Publicação exige bloco próprio."
+    ],
+    [
+      "N26-20 · P0",
+      "Fechar novembro por evidência",
+      "Planejado",
+      "Central + Victor",
+      "30/11 · revisão curta",
+      "Entregas encerradas com prova e ambiente; restantes ligadas a este calendário com dono e dependência.",
+      "Preservar pendências e IDs. Reconciliar com a nova ordem; não encerrar Google, comercial ou App Review por teste local."
+    ],
+    [
+      "GOO-01 · P0",
+      "Conferir Google real e ligação à Mesa",
+      "Bloqueado",
+      "Chat automações Meta e Google",
+      "Após 27/11 · prioridade técnica; alvo 30/11–04/12",
+      "Customer autorizado por ID, período/moeda/fuso/conversões conferidos com Google; isolamento e fonte documentados.",
+      "Dono exclusivo: chat de automações. Fleetlink candidata se houver acesso; sem concorrência com posicionamento. Acesso desconhecido não prova falta de implementação."
+    ],
+    [
+      "AG-01 · P0",
+      "Fechar regras de vagas e transição",
+      "Planejado",
+      "Central + Victor",
+      "Após 27/11 · 0,5–1 dia, sem competir com Google",
+      "Uma vaga = uma conta; troca no período pago sem simultaneidade, perda de histórico ou acesso cruzado.",
+      "Aprovadas por Victor as duas regras. Definir redução, ciclo comum, antecipados e congelamento antes do código."
+    ],
+    [
+      "AG-02 · P0",
+      "Revisar prévia da agência",
+      "Planejado",
+      "UI/UX + Central + Victor",
+      "Após posicionamento e marco Google · reestimar",
+      "Carteira, vagas, período, números e pendências claros; detalhe do anunciante e retorno funcionais na prévia.",
+      "Reutilizar prévia/identidade. Carteira deve facilitar recepção da agência e operação; não consumir os dias 26–27 com redesign técnico."
+    ],
+    [
+      "AG-04 · P0",
+      "Preparar modelo de vagas e ocupações",
+      "Planejado",
+      "Central · WebApp/backend",
+      "Após regras e prioridade Google · 2 dias",
+      "Capacidade separada de cadastro e ocupação; troca auditável; idempotência e isolamento testados localmente.",
+      "Reaproveitar unidades pagas e vínculos exatos. Preservar contratos/dados; esquema somente revisável, sem aplicar."
+    ],
+    [
+      "AG-05 · P0",
+      "Mensal com Pix e cartão",
+      "Planejado",
+      "Central · comercial + LP",
+      "Após regras/vagas · 2 dias; reestimar",
+      "Ambos aparecem no mensal; renovação, falha, cancelamento e confirmação testados sem cobrança real.",
+      "Mensal precisa Pix e cartão; confirmar versão vista por Matheus. Depende de AG-01/04, sem cobrança real ou Pix Automático presumido."
+    ],
+    [
+      "AG-06 · P0",
+      "Contrato sem mínimo e calendário",
+      "Planejado",
+      "Central + chat de contratos + Victor",
+      "Após regras · 2 dias + revisão",
+      "Oferta, contrato, pagamento e cancelamento coerentes; versões aceitas e direitos pagos preservados.",
+      "Sem mínimo apenas para nova oferta; preservar contratos aceitos. Condições abertas/fiscal sem resposta inventada; não bloquear posicionamento."
+    ],
+    [
+      "AG-07 · P0",
+      "Implementar carteira e capacidade da agência",
+      "Planejado",
+      "Central + UI/UX",
+      "Após Google e prévia · alvo 07–11/12, a reestimar",
+      "Carteira exibe vagas ocupadas/disponíveis e pendências; agência só abre contas autorizadas; período governa números.",
+      "Após AG-02/04; foco em menor esforço por agência/conta. Testar local/QA no bloco autorizado, sem ampliar permissões."
+    ],
+    [
+      "OPS-01 · P0",
+      "Medir e reduzir trabalho do gestor",
+      "Planejado",
+      "Central + automações + UI/UX; gestor valida",
+      "Após Google · alvo 07–11/12",
+      "Medir tempo de entrada e rotina por conta; localizar gargalos, passos repetidos e capacidade sustentável, com amostra e fonte.",
+      "A meta é atender mais contas com qualidade. Não inventar ganho, SLA ou número máximo; usar a medida como entrada do plano 2027."
+    ],
+    [
+      "CRM-01 · P1",
+      "Desenhar CRM de vendas e atendimento",
+      "Planejado",
+      "REVOPS + Comercial + Central; WhatsApp/Finance consultados",
+      "Após Google e OPS-01 · recorte a definir",
+      "Fonte de etapa/dono/próximo passo definida; vendas, implantação e atendimento ligados por IDs, responsabilidades e evidência.",
+      "R1 é leitura, não novo CRM. Não duplicar Finance/WhatsApp nem ligar sincronização/envios; implementação completa depende de decisão própria."
+    ],
+    [
+      "REL-01 · P1",
+      "Integrar relatórios Meta e Google",
+      "Planejado",
+      "Chat automações Meta e Google",
+      "Após Google comprovado · alvo 07–11/12, a reestimar",
+      "Semana/mês com comparação, fonte/coleta, ausentes e persistência sem duplicação; revisão manual pela agência.",
+      "30 testes locais existentes; faltam coleta real e integração. Sem envio automático; depende de GOO-01 e prova Meta."
+    ],
+    [
+      "AG-08 · P1",
+      "Cadastrar carteira em lote e conectar",
+      "Planejado",
+      "Central + UI/UX + backend",
+      "Após Google/vagas/OPS-01 · reestimar",
+      "Cadastro mínimo em lote; seleção explícita dos ativos, briefing progressivo e erros recuperáveis por cliente.",
+      "Reduzir esforço de recepção da agência. Cadastro em lote e ativos autorizados; sem cobrança/ativação por importação ou identidade inferida."
+    ],
+    [
+      "AG-09 · P2",
+      "Referências Jev na visão da agência",
+      "Planejado",
+      "Central · referências + UI/UX",
+      "Backlog após entrada e capacidade · sem data fixa",
+      "Anúncios/páginas por nicho com fonte/data, pertinência e contexto do cliente; revisão e materiais preservados.",
+      "Reusar Jev/deduplicação. Referências vêm após a prioridade Google/escala; 80% é pertinência, não resultado comercial."
+    ],
+    [
+      "AG-10 · P2",
+      "Preparar direção e prompt copiável",
+      "Planejado",
+      "Central · referências + UI/UX",
+      "Após AG-09 · backlog",
+      "Agência copia proposta baseada em contexto/material próprio e fontes; texto não inventa resultados ou provas.",
+      "Proposta copiável para materiais próprios; não disputar foco de posicionamento, Google, capacidade ou plano anual."
+    ],
+    [
+      "R1-REV · P1",
+      "Reconciliar V0 e preparar linha do tempo QA",
+      "Em andamento",
+      "Chat REVOPS; Central acompanha",
+      "Bloco autorizado em 25/11 · candidata local QA",
+      "Contrato atual, IDs/namespace e leitura por oportunidade; fontes, desconhecidos, idempotência e isolamento testados com fixtures.",
+      "Autorizado: implementar/testar local isolado. Sem migration/deploy, cobranças, envios, dados reais copiados ou produção; não criar CRM paralelo."
+    ],
+    [
+      "N26-17 · P0",
+      "Concluir procedimento fiscal V2G",
+      "Bloqueado",
+      "Victor + Gabriel/contabilidade V2G",
+      "Em paralelo · retorno externo, sem prazo",
+      "Emissor, dados fiscais e rito de emissão/restituição confirmados pela contabilidade correta.",
+      "Gabriel/contabilidade V2G; preservar fonte e emissor corretos. Não consumir foco de 26–27/11 nem presumir resposta/alteração de CNPJ."
+    ],
+    [
+      "N26-12 · P0",
+      "App Review e homologação de agência",
+      "Em andamento",
+      "Cauã + chat Supergestor Cauã",
+      "Em paralelo · prazo externo",
+      "Credencial efetiva explicada, agência/anunciante de homologação e vídeos revisados; submissão só após aprovação.",
+      "Supergestor Cauã mantém App Review 100%; confirmar credencial/homologação. Não deslocar Cauã para Google/CRM/planejamento."
+    ],
+    [
+      "N26-04 · P1",
+      "Concluir prova do resumo manual QA",
+      "Bloqueado",
+      "Central + Victor",
+      "Faixa operacional · após sessão legítima",
+      "Resumo do mesmo anunciante/conta/período revisado por sessão legítima; copiar não equivale a entregar.",
+      "Prova manual pendente; não reatribuir Dúú nem repetir consultas para encerrar plano. Sem competir com Google/posicionamento."
+    ],
+    [
+      "N26-01 · P0",
+      "Primeira contratação válida da nova oferta",
+      "Bloqueado",
+      "Victor + Matheus + Central",
+      "Faixa operacional · após prontidão e comprador",
+      "Cadastro → contrato → pagamento válido → e-mails recebidos → agência na vaga/conta correta, sem duplicação.",
+      "Sai da reserva fixa de 14–18/12. Matheus cria a conta; depende de fiscal/termos e ativação própria. Brotherhood candidata; Versan preservada."
+    ],
+    [
+      "N26-09/15 · P1",
+      "Trazer clientes atuais por lotes",
+      "Planejado",
+      "Central + Victor + agências",
+      "Faixa operacional · após prova e aceite",
+      "Cada anunciante tem vínculo, cobertura/período, ativo e responsável; histórico e números isolados.",
+      "Sem reservar o foco estratégico de 14–23/12. Lotes continuam pendentes; conciliar pagamentos e ativos; FamFire adiada."
+    ],
+    [
+      "ALR-01 · P2",
+      "Alertas internos com fonte comprovada",
+      "Planejado",
+      "Chat automações Meta e Google",
+      "Backlog após leituras estáveis · reestimar",
+      "Falha/incompletude/interrupção com origem e sem causa presumida; prevenção de duplicatas.",
+      "Depois da base Google/rotina. Não competir com 2027 desde 14/12; saldo exige fonte, destinatários e envios decisão própria."
+    ],
+    [
+      "REG-01 · P0",
+      "Revisão integrada e pacote de liberação",
+      "Planejado",
+      "Central + donos das frentes + Victor",
+      "Faixa operacional após pacote pronto · reestimar",
+      "LP → agência → vagas → conta → relatório; troca, cancelamento e isolamento testados; evidências por ambiente.",
+      "N26-05/08 e N26-19 preservados. Não ocupar 14–23/12 como pauta principal; teste/aceite antes de liberação própria."
+    ],
+    [
+      "Y27-01 · P0",
+      "Metas 2027 e aquisição por canal",
+      "Planejado",
+      "Victor + Central + Processo comercial",
+      "14–16/12 · pauta estratégica principal",
+      "Plano mensal/trimestral de agências e contas, retenção/churn, receita e funil por canal; premissas e dados faltantes identificados.",
+      "Planejar 2027 inteiro; metas dependem de Victor. Separar taxa histórica comprovada de cenário; eventos, indicação e tráfego ligados ao funil."
+    ],
+    [
+      "Y27-02 · P0",
+      "Orçamento, CAC, tráfego e caixa de 2027",
+      "Planejado",
+      "Victor + FINANCEIRO + Central",
+      "14–18/12 · com Y27-01",
+      "Cenários mensais ligam aquisição, CAC por canal, investimento, receita recebida, custos, margem e caixa, com fórmulas e fontes.",
+      "Finance é fonte financeira. Sem inventar CAC, conversão ou saldo; explicitar teto/risco e necessidade de capital antes de aprovar gasto."
+    ],
+    [
+      "Y27-03 · P0",
+      "Equipe e capacidade para o plano anual",
+      "Planejado",
+      "Victor + Central + FINANCEIRO; operação valida",
+      "17–18/12 · com Y27-01/02",
+      "Demanda por conta ligada à capacidade medida, papéis, custos e gatilhos de contratação; qualidade e rotina consideradas.",
+      "Depende de OPS-01 e orçamento. Não prometer contas por gestor sem medida nem contratar, alterar remuneração ou criar compromisso."
+    ],
+    [
+      "Y27-04 · P0",
+      "Calendário anual e eventos de prospecção",
+      "Planejado",
+      "Victor + Central + Consultor eventos + Comercial",
+      "21–23/12 · plano 2027 mês a mês",
+      "Calendário anual com marcos comerciais/operacionais, eventos de agências por público/custo/fonte e metas de contatos/oportunidades rastreáveis.",
+      "Datas futuras só com fonte verificada. Priorizar acesso a decisores; não encher agenda nem confundir networking com venda. Sem inscrição/compra."
+    ],
+    [
+      "DEC-20 · P0",
+      "Consolidar 2027 e execução de janeiro",
+      "Planejado",
+      "Victor + Central + responsáveis",
+      "28–30/12 · fechamento e decisão",
+      "Plano anual aprovado por etapas, cenários e orçamento coerentes, responsáveis e primeiro mês executável; novembro/dezembro fechados por evidência.",
+      "Consolidar Y27-01 a 04 e capacidade real. Pendências operacionais continuam visíveis; nenhuma meta/orçamento ou ativação se aprova por silêncio."
+    ]
+  ],
+  "footerShift": 7,
+  "scope": "planejamento e coordenacao; sem aplicacao ou publicacao"
+}

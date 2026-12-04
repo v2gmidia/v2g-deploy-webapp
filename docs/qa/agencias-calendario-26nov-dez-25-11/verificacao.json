@@ -1,0 +1,867 @@
+{
+  "changes": [
+    {
+      "title": "Visão geral",
+      "sheetId": 2026110801,
+      "row": 1,
+      "col": 1,
+      "old": {
+        "userEnteredValue": {
+          "stringValue": "V2G | Onde estamos e como fechar o comercial"
+        },
+        "userEnteredFormat": {
+          "verticalAlignment": "TOP",
+          "wrapStrategy": "WRAP",
+          "textFormat": {
+            "foregroundColor": {
+              "red": 0.047058824,
+              "green": 0.09803922,
+              "blue": 0.14901961
+            },
+            "fontFamily": "Arial",
+            "fontSize": 16,
+            "bold": true,
+            "foregroundColorStyle": {
+              "rgbColor": {
+                "red": 0.047058824,
+                "green": 0.09803922,
+                "blue": 0.14901961
+              }
+            }
+          }
+        },
+        "note": "\n\nReconciliação 15/11/2026 — Central. Fonte: prova produtiva 14/11; checkpoint comercial/manual 15/11. Valor anterior preservado: V2G | Jornada até o piloto"
+      },
+      "value": "V2G | Agência, carteira e operação de mídia",
+      "note": "\n\nReconciliação 15/11/2026 — Central. Fonte: prova produtiva 14/11; checkpoint comercial/manual 15/11. Valor anterior preservado: V2G | Jornada até o piloto\n\n25/11/2026 — Central, planejamento autorizado por Victor a partir de 26/11. Fonte: docs/decisoes.md, entrada Agência como centro do produto; docs/handoffs/agencias-vagas-transicao-dezembro-25-11.md. LP e CENTRAL GERAL receberam e responderam ao handoff. Novas funcionalidades são plano, não implementação; histórico preservado.\nAnterior: V2G | Onde estamos e como fechar o comercial\nAtual: V2G | Agência, carteira e operação de mídia"
+    },
+    {
+      "title": "Visão geral",
+      "sheetId": 2026110801,
+      "row": 3,
+      "col": 1,
+      "old": {
+        "userEnteredValue": {
+          "stringValue": "Até 30/11: fechar pendências e registrar dependências. Cauã 100% App Review; Google/relatórios no chat Supergestor. Dezembro é proposta."
+        },
+        "userEnteredFormat": {
+          "verticalAlignment": "TOP",
+          "wrapStrategy": "WRAP",
+          "textFormat": {
+            "foregroundColor": {
+              "red": 0.078431375,
+              "green": 0.11764706,
+              "blue": 0.14901961
+            },
+            "fontFamily": "Arial",
+            "fontSize": 10,
+            "foregroundColorStyle": {
+              "rgbColor": {
+                "red": 0.078431375,
+                "green": 0.11764706,
+                "blue": 0.14901961
+              }
+            }
+          }
+        },
+        "note": "\n\nEstado anterior à reconciliação de 10/11:\nPiloto atual: Piligrin / Dúú Gomes. Foco: números na tela, peça/revisão e primeira rodada assistida com Cauã.\n\nReconciliação em 10/11/2026, 00:25 BRT. Fontes: docs/estado/n26-historico-publicado-qa-09-11.md (publicação, sessão Piligrin e histórico, noite de 09/11), docs/estado/n26-onboarding-duu-validado-piligrin-qa-09-11.md (cadastro 9/9 e revisão). Sem novas consultas Meta ou banco nesta reconciliação.\n\n10/11/2026: ordem de execução definida por Victor e evidências comerciais reconciliadas pela Central em docs/estado/n26-comercial-prioridade-reconciliada-10-11.md. Valor anterior: Piloto Piligrin / Dúú em QA: números, cadastro e revisão comprovados. Próximo marco: rodada assistida e aceite.\n\nReconciliação 15/11/2026 — Central. Fonte: prova produtiva 14/11; checkpoint comercial/manual 15/11. Valor anterior preservado: Prioridade atual: fechar o comercial. Depois, clientes + App Review em paralelo; em seguida, criativos + rotina e experiência. Piloto aguarda Cauã; FamFire fora desta rodada.\n\n16/11/2026 — pacote oficial preparado para revisão, não aplicação. Fonte: docs/qa/comercial-oficial-revisao-v1/README.md e n26-comercial-oficial-pacote-revisao-16-11.md. SELECT de metadados confirmou dez tabelas e 34 funções WebApp nominais ausentes em produção; base legada existe. Núcleo precisa de quatro colunas no pedido/quatro na unidade; outras diferenças não copiadas automaticamente. Captura LP oficial adicional proposta; cadastro produtivo tem outro hash. LP pública mantém Entrar antigo e WhatsApp direto. Sete blocos e 26 critérios; P1–P5 implementação local futura, P6 aplicação fechada autorizada separadamente, P7 abertura. Integridade offline aprovada: 661 fontes produto, sete LP e seis SQLs selados preservados. Nenhum teste funcional do ramo oficial ainda inexistente foi declarado aprovado; 202 testes QA anteriores não repetidos. Sem escrita remota, publicação, cobrança/envio ou produção. Estimativas anteriores não cobrem escopo oficial agora auditado; data não prometida.\nValor anterior: Previsão: 4–6 dias de trabalho técnico até a primeira compra; 5–8 dias técnicos até os seis anunciantes da Nota. Somar espera humana. Veja a ordem e os critérios na aba Próximos passos.\n\n17/11/2026 — candidato oficial implementado/testado LOCALMENTE. Fonte: docs/estado/n26-comercial-oficial-local-testado-17-11.md e pacote docs/qa/comercial-oficial-implementacao-v1. Nada aplicado/publicado; provedores fictícios. Comercial continua Em andamento.\nValor anterior: Prazo de abertura ainda não confirmado: reestimar após candidato oficial e ensaio. Estimativas anteriores não cobrem o banco, cadastro e LP produtivos auditados agora.\n\nFonte: publicação e leituras verificadas em 17/11/2026. WebApp dpl_7QVw8auDs7pPiEhJ9BzbeUbV9hPH; LP dpl_AmUwyb2aiX5fHt4mfrSCuHz2ehvC; banco 20261117125516_comercial_oficial_fechado_v1. 52 tabelas antigas iguais; 11 novas com RLS e acesso direto negado. Restauração local de 19 tabelas/42 linhas; Auth e credenciais fora do backup. Não houve cobrança nem envio. Prova de pagamento/email reais continua pendente.\n\nFechamento da configuração em 17/11/2026. Três campos privados confirmados por metadados Secret/sensitive/Production; mesma assinatura confirmada por Victor, valores não lidos. Asaas conferido em nova página de dados salvos: chave habilitada e permissão de saques/transferências OFF, sem necessidade de outro SMS. Novas reimplantações READY, source=redeploy, posteriores aos salvamentos; Central não as disparou neste bloco. Webhook 503, LP configuração 404, compra sem campos de pagamento e Entrar oficial. Não houve cobrança, mensagem, novo comprador nem teste de handshake. Árvores: LP 55/55 fontes coincidem; WebApp 353/663 visíveis coincidem, restante omitido pelo conector. Gerador local encerrado.\n\n17/11/2026 — revisão final antes de abrir, sem ativação. Fonte: docs/estado/n26-revisao-abertura-vendas-17-11.md. Victor confirmou agência com carteira, clientes sem login. Valores não secretos das opções comerciais relidos: OFF. Contrato/fiscal e condições precisam de aceite; prova externa acompanhará contratação válida, sem cobrança artificial. Valor anterior: Próximo: revisar a abertura e acompanhar a primeira contratação válida. Nenhuma nova cópia de chave ou SMS pendente neste bloco.\n\n17/11/2026 — pacote de ativação Nota/Brotherhood preparado, não aplicado. Fonte: n26-ativacao-nota-preparada-17-11.md. 17 controles propostos + webhook/fila; 42 verificações locais com dados sintéticos, sem rede. Limite de exclusividade explicitado: controls globais, falta restrição real de servidor ou aceite explícito do limite. LP permanece 0/0. Nenhum efeito financeiro/envio/configuração/publicação. Valor anterior: Próximo: fechar condições da primeira venda e aprovar ativação separada. Agência acessa a carteira; clientes dela não recebem login.\n\n17/11/2026 — trava exclusiva implementada/testada LOCALMENTE na candidata webapp-comercial-qa. Fonte: docs/estado/n26-trava-nota-brotherhood-local-qa-17-11.md. 16 testes novos; 111/111 finais, typecheck/build isolado. Sem publicação/configuração, migração, usuário ou dado real alterado. QA financeiro/envio false conferido por metadados; produção não alterada. Configuração e sessão real pendentes; guard é QA/Sandbox e recusa identidade produtiva. Valor anterior: Próximo: titular/condições e restrição efetiva do piloto na QA. Controles atuais são globais; botão oculto não limita a compra à Nota.\n\n17/11/2026 — publicação autorizada somente QA. Base QA dpl_FkxZrcfG64aDWHMd7Ni6j8KqzZyC preservada; seis fontes alteradas e duas novas (663 totais); não foi publicado o ramo oficial inteiro. Composição exata: 77/77 dirigidos incluindo 16 casos do piloto, TypeScript/build aprovados. Nova versão dpl_6odAcruprtVU8i1fKZhFA5yk2Mns READY; alias QA confirmado. Única variável nova V2G_COMMERCIAL_QA_PILOT_MODE=closed; sete controles financeiros/envio false; demais metadados sem alteração. POST público sem sessão/dados do comprador recusado antes de Auth/banco/provedor: O pagamento está indisponível neste ambiente. 337/663 hashes visíveis coincidem; árvore parcial, demais omitidos. Conteúdos do conector truncados, sem declaração de hash completo para esses retornos. Testes locais cobrem troca de comprador/vínculo/conta, policy inválida e bypass legado; seletividade real autenticada não comprovada, pois closed bloqueia todos. Sem política real/IDs de Matheus, DDL, cobrança/envio, Git de escrita, backend ou produção. Fonte: docs/estado/n26-trava-nota-publicada-qa-17-11.md. Comercial permanece Em andamento.\nValor anterior: Próximo: revisar e publicar/configurar a trava somente na QA em bloco autorizado. Identidade/IDs/contexto reais e prova autenticada pendentes.\n\n20/11/2026 — Central. Fonte: publicação nominal QA e autorização de Victor para mudar o foco; prioridade seguinte é proposta, sem ativação. Anterior preservado: Próximo: confirmar titular/condições da Nota e preparar identidade/contexto reais. Caminho permitido depende da sessão legítima; produção exige revisão própria.\n\n20/11/2026 — Central. Fonte: docs/estado/n26-operacao-comercial-testada-local-qa-20-11.md; candidata webapp-operacao-comercial-qa-20-11. 71/71 testes (8 novos), rede bloqueada e compilação aprovada. Dois arquivos de entrega corrigidos: destinatários independentes, reconferência do pedido e falha isolada de fila. Sete controles QA false relidos, sem alteração. Nenhuma cobrança, envio, migração, configuração remota ou publicação. Cancelamento/estorno reais permanecem assistidos; prova de nova compra e caixa de entrada não realizada.\nAnterior preservado: Próximo bloco proposto: operação comercial e rotina do gestor. App Review em paralelo. Matheus faz cadastro próprio depois; evolução de imagens fora da prioridade.\n\n20/11/2026 — Central. Publicação autorizada somente QA, dpl_3BuvtsGuNbKykMnhVwW1F4cCJA5k READY e alias QA confirmado. 679 fontes; só 2 alteradas. 522 hashes remotos visíveis iguais, 157 omitidos pelo conector. Sessão legítima Operador QA; consulta de Pedidos atualizada, listas vazias sem erro. Sete controles false e metadados de configuração intactos; produção dpl_DUtYW5zqknhSHGh6M6ttmo1Wzy5t preservada. Nenhuma cobrança/envio/migração, fixture ou operação financeira. 71 testes/build do pacote revisado preservados, sem repetir sem mudança. Prova real de nova compra/recebimento segue pendente. Fonte: docs/estado/n26-operacao-comercial-publicada-operador-qa-20-11.md.\nAnterior preservado: Próximo: revisar e publicar as correções somente QA. Depois, rotina do gestor e App Review; cadastro próprio e compra válida da Nota ficam para o momento combinado.\n\n20/11/2026 — revisão documental preparada. https://docs.google.com/document/d/1xKugwKF3nHgwMI_Wik7UmEp61Im097tvhfy9Ppwp9dg/edit. Fontes: docs/qa/condicoes-contrato-fiscal-20-11; checkpoint n26-condicoes-contrato-fiscal-revisao-20-11.md. 155 parágrafos relidos no Google Doc e PDF final de 12 páginas conferido. Três decisões: ordem assinatura/calendário, regra de saída do mínimo histórico de seis meses e padrão de relatório. Novas propostas não substituem decisão vigente nem minuta final. Contabilidade valida cadastro/código, competência, valores, ISS/retenções e cancelamento. Sem edição de produto, emissão, assinatura, cobrança, envio ou produção. Sete controles QA false relidos.\nAnterior preservado: Próximo: rotina do gestor e condições/contrato/fiscal; App Review em paralelo. Compra válida e recebimento ficam para o momento combinado; imagens fora da prioridade.\n\n20/11/2026 — Victor aprovou D1–D3: assinatura antes do pagamento assistido e calendário alinhado; seis ciclos, saída a 20% do saldo do mínimo com teto de uma mensalidade equivalente por unidade e sem recomposição cumulativa de desconto; painel e resumo mensal pelo gestor. Minuta v2 e pacotes preparados, sem envio ou parecer final. Jurídico: https://docs.google.com/document/d/1eo4Mmk-VFzBrSBL5h4XCjNR9mS3icXz0Pi5Slqv2WAg/edit. Contabilizei: https://docs.google.com/document/d/1MSkKIpeb8EqFIevzwVmgmn6n0z3B_PtA2U4DRwkMuzQ/edit. Fonte: n26-minuta-v2-pacotes-revisores-20-11.md. Sem produto, produção, cobrança/envio ou assinatura. Não marcar contrato aprovado juridicamente.\nAnterior preservado: Próximo: Victor decide D1–D3; advogado e Contabilizei validam versão e procedimento. Depois revisar o delta do produto. Sem data de abertura; rotina do gestor e App Review seguem no plano.\n\n21/11/2026 — contrato/calendário apenas preparado para revisão; protótipo puro local, 46 testes + tipos. Nenhuma rota/action/DDL/integração aplicada. Base de seis fontes publicada preservada por hash. Protocolo Contabilizei 30397671: resposta do Contador Inteligente às19h58 confirmou recebimento e citou RJ; histórico era Curitiba. Pedido de validação humana/cadastro enviado, sem uso de parâmetros. Jurídico no radar de Victor; texto de stories preparado, sem contratar profissional. Fontes: docs/qa/contrato-calendario-21-11/README.md e n26-contrato-calendario-preparado-contabilizei-21-11.md. Vendas/processamento/envios continuam OFF; produção preservada.\nAnterior preservado: Próximo: Victor revisa os dois encaminhamentos e autoriza envio. Jurídico e Contabilizei validam suas partes; depois revisar o delta do produto. Sem data de abertura.\n\n23/11/2026 — Central. Fontes atuais: checkpoint n26-contrato-calendario-publicado-qa-23-11.md; QA dpl_Fz3TCnt6NjNuyhStAko1Wp6uiSAQ READY; prova integrada local no teste conferir-contrato-calendario-qa.mjs (65/65, rede/provedores substituídos). Nenhuma alteração de produto ou nova publicação neste acompanhamento. Resposta fiscal Pedro/Contabilizei, 23/11 11h02 BRT, chamado 30397616: remetente não cadastrado, análise fiscal não realizada. Fio: https://mail.google.com/mail/u/?authuser=victor.cabral%40v2gmidia.com.br#all/1a208b7449a4c80f. Protocolo WhatsApp 30397671 preservado separadamente; não há confirmação de que sejam o mesmo chamado. Victor relatou revisão favorável de amigos advogados e autorizou continuar com a versão atual; não houve nova assinatura de contratação. Sete controles financeiros/envios permanecem OFF; sem produção.\nAnterior preservado: Próximo: validar o fiscal e revisar o pacote QA. Jurídico no radar de Victor. Depois implementação autorizada e primeira contratação válida; sem data de abertura.\n\n23/11/2026 — Correção direta de Victor: a Contabilizei disponível é da Piligrin, não da V2G. A conta V2G está com Gabriel; não há acesso autorizado disponível nem orientação fiscal validada para V2G. Frente societária enviada por pedido de Victor ao chat Preparar minuta parametrizada V2G (01a1171a-fc25-73c3-af66-05811ebe5836); sem alteração de empresa/CNPJ/acessos. Retomada de senha comercial corrigida somente LOCALMENTE na candidata QA, 75 testes dirigidos, tipos e build aprovados. Defeito reproduzido: o destino era perdido entre recuperar/redefinir/login. Lacuna nova mapeada: cadastro geral exige compra paga, mas contrato pré-pagamento exige titular confirmado; fluxo pré-contrato precisa de pacote próprio sem concessão antecipada. Fonte: n26-fiscal-v2g-acesso-gabriel-retomada-local-qa-23-11.md. Sem publicação, banco, cobrança/envio ou produção.\nAnterior preservado: Próximo: retomar fiscal pelo canal cadastrado, concluir dados/assinaturas da contratação e combinar primeira compra válida. Sem data de abertura.\n\n23/11/2026 — Reconciliação após confirmação do comprador QA e aceite da prévia por Victor.\nAnterior: Próximo: Victor concluir senha/confirmação; Central validar contrato pendente e nenhum acesso aos anunciantes. Fiscal/documento específico seguem separados.\nAtual: Próximo: completar qualificação e calendário; resolver fiscal V2G. Depois, ativação autorizada e primeira contratação válida. Cauã/App Review em paralelo.\nFontes: n26-cadastro-confirmado-contrato-validado-qa-23-11.md; n26-documento-calendario-comprador-novo-revisao-qa-23-11.md; aceite nesta conversa. Não autoriza ativação comercial.\n\n25/11/2026 — Central. Panorama reconciliado e App Review com responsável indicado por Victor. Anterior: Próximo: completar qualificação e calendário; resolver fiscal V2G. Depois, ativação autorizada e primeira contratação válida. Cauã/App Review em paralelo.\nAtual: Agora: App Review com Kawan + suporte da Central. Matheus aguarda disponibilidade; fiscal V2G segue com Gabriel. Sem nova mensagem a Elizabeth.\nFontes: n26-revisao-metas-novembro-25-11.md; cadastro Nota 25/11; minuta v3 e aprovação relatada por Victor; painel Meta consultado neste bloco. Sem submissão, anúncio ou ativação financeira.\n\n25/11 — Victor confirmou: Kawan é Cauã Carlos. Papel Desenvolvedor no app verificado no painel; contato profissional conferido. Anterior: Agora: App Review com Kawan + suporte da Central. Matheus aguarda disponibilidade; fiscal V2G segue com Gabriel. Sem nova mensagem a Elizabeth.\n\n25/11/2026 — Central. Fechamento de novembro e proposta de dezembro. Google/relatórios no chat Supergestor; Cauã 100% App Review.\nAnterior: Agora: App Review com Cauã Carlos + suporte da Central. Matheus aguarda disponibilidade; fiscal V2G segue com Gabriel. Sem nova mensagem a Elizabeth.\nAtual: Até 30/11: fechar pendências e registrar dependências. Cauã 100% App Review; Google/relatórios no chat Supergestor. Dezembro é proposta.\nFontes: n26-rotina-resumo-publicado-qa-25-11.md; pacote Supergestor local com 30 testes, sem coleta real. Direção de Victor neste chat. Histórico preservado; sem cobrança/anúncio/produção."
+      },
+      "value": "A partir de 26/11: agência e vagas orientam o produto. Calendário único em Dezembro | Agências; novembro mantém histórico e pendências.",
+      "note": "\n\nEstado anterior à reconciliação de 10/11:\nPiloto atual: Piligrin / Dúú Gomes. Foco: números na tela, peça/revisão e primeira rodada assistida com Cauã.\n\nReconciliação em 10/11/2026, 00:25 BRT. Fontes: docs/estado/n26-historico-publicado-qa-09-11.md (publicação, sessão Piligrin e histórico, noite de 09/11), docs/estado/n26-onboarding-duu-validado-piligrin-qa-09-11.md (cadastro 9/9 e revisão). Sem novas consultas Meta ou banco nesta reconciliação.\n\n10/11/2026: ordem de execução definida por Victor e evidências comerciais reconciliadas pela Central em docs/estado/n26-comercial-prioridade-reconciliada-10-11.md. Valor anterior: Piloto Piligrin / Dúú em QA: números, cadastro e revisão comprovados. Próximo marco: rodada assistida e aceite.\n\nReconciliação 15/11/2026 — Central. Fonte: prova produtiva 14/11; checkpoint comercial/manual 15/11. Valor anterior preservado: Prioridade atual: fechar o comercial. Depois, clientes + App Review em paralelo; em seguida, criativos + rotina e experiência. Piloto aguarda Cauã; FamFire fora desta rodada.\n\n16/11/2026 — pacote oficial preparado para revisão, não aplicação. Fonte: docs/qa/comercial-oficial-revisao-v1/README.md e n26-comercial-oficial-pacote-revisao-16-11.md. SELECT de metadados confirmou dez tabelas e 34 funções WebApp nominais ausentes em produção; base legada existe. Núcleo precisa de quatro colunas no pedido/quatro na unidade; outras diferenças não copiadas automaticamente. Captura LP oficial adicional proposta; cadastro produtivo tem outro hash. LP pública mantém Entrar antigo e WhatsApp direto. Sete blocos e 26 critérios; P1–P5 implementação local futura, P6 aplicação fechada autorizada separadamente, P7 abertura. Integridade offline aprovada: 661 fontes produto, sete LP e seis SQLs selados preservados. Nenhum teste funcional do ramo oficial ainda inexistente foi declarado aprovado; 202 testes QA anteriores não repetidos. Sem escrita remota, publicação, cobrança/envio ou produção. Estimativas anteriores não cobrem escopo oficial agora auditado; data não prometida.\nValor anterior: Previsão: 4–6 dias de trabalho técnico até a primeira compra; 5–8 dias técnicos até os seis anunciantes da Nota. Somar espera humana. Veja a ordem e os critérios na aba Próximos passos.\n\n17/11/2026 — candidato oficial implementado/testado LOCALMENTE. Fonte: docs/estado/n26-comercial-oficial-local-testado-17-11.md e pacote docs/qa/comercial-oficial-implementacao-v1. Nada aplicado/publicado; provedores fictícios. Comercial continua Em andamento.\nValor anterior: Prazo de abertura ainda não confirmado: reestimar após candidato oficial e ensaio. Estimativas anteriores não cobrem o banco, cadastro e LP produtivos auditados agora.\n\nFonte: publicação e leituras verificadas em 17/11/2026. WebApp dpl_7QVw8auDs7pPiEhJ9BzbeUbV9hPH; LP dpl_AmUwyb2aiX5fHt4mfrSCuHz2ehvC; banco 20261117125516_comercial_oficial_fechado_v1. 52 tabelas antigas iguais; 11 novas com RLS e acesso direto negado. Restauração local de 19 tabelas/42 linhas; Auth e credenciais fora do backup. Não houve cobrança nem envio. Prova de pagamento/email reais continua pendente.\n\nFechamento da configuração em 17/11/2026. Três campos privados confirmados por metadados Secret/sensitive/Production; mesma assinatura confirmada por Victor, valores não lidos. Asaas conferido em nova página de dados salvos: chave habilitada e permissão de saques/transferências OFF, sem necessidade de outro SMS. Novas reimplantações READY, source=redeploy, posteriores aos salvamentos; Central não as disparou neste bloco. Webhook 503, LP configuração 404, compra sem campos de pagamento e Entrar oficial. Não houve cobrança, mensagem, novo comprador nem teste de handshake. Árvores: LP 55/55 fontes coincidem; WebApp 353/663 visíveis coincidem, restante omitido pelo conector. Gerador local encerrado.\n\n17/11/2026 — revisão final antes de abrir, sem ativação. Fonte: docs/estado/n26-revisao-abertura-vendas-17-11.md. Victor confirmou agência com carteira, clientes sem login. Valores não secretos das opções comerciais relidos: OFF. Contrato/fiscal e condições precisam de aceite; prova externa acompanhará contratação válida, sem cobrança artificial. Valor anterior: Próximo: revisar a abertura e acompanhar a primeira contratação válida. Nenhuma nova cópia de chave ou SMS pendente neste bloco.\n\n17/11/2026 — pacote de ativação Nota/Brotherhood preparado, não aplicado. Fonte: n26-ativacao-nota-preparada-17-11.md. 17 controles propostos + webhook/fila; 42 verificações locais com dados sintéticos, sem rede. Limite de exclusividade explicitado: controls globais, falta restrição real de servidor ou aceite explícito do limite. LP permanece 0/0. Nenhum efeito financeiro/envio/configuração/publicação. Valor anterior: Próximo: fechar condições da primeira venda e aprovar ativação separada. Agência acessa a carteira; clientes dela não recebem login.\n\n17/11/2026 — trava exclusiva implementada/testada LOCALMENTE na candidata webapp-comercial-qa. Fonte: docs/estado/n26-trava-nota-brotherhood-local-qa-17-11.md. 16 testes novos; 111/111 finais, typecheck/build isolado. Sem publicação/configuração, migração, usuário ou dado real alterado. QA financeiro/envio false conferido por metadados; produção não alterada. Configuração e sessão real pendentes; guard é QA/Sandbox e recusa identidade produtiva. Valor anterior: Próximo: titular/condições e restrição efetiva do piloto na QA. Controles atuais são globais; botão oculto não limita a compra à Nota.\n\n17/11/2026 — publicação autorizada somente QA. Base QA dpl_FkxZrcfG64aDWHMd7Ni6j8KqzZyC preservada; seis fontes alteradas e duas novas (663 totais); não foi publicado o ramo oficial inteiro. Composição exata: 77/77 dirigidos incluindo 16 casos do piloto, TypeScript/build aprovados. Nova versão dpl_6odAcruprtVU8i1fKZhFA5yk2Mns READY; alias QA confirmado. Única variável nova V2G_COMMERCIAL_QA_PILOT_MODE=closed; sete controles financeiros/envio false; demais metadados sem alteração. POST público sem sessão/dados do comprador recusado antes de Auth/banco/provedor: O pagamento está indisponível neste ambiente. 337/663 hashes visíveis coincidem; árvore parcial, demais omitidos. Conteúdos do conector truncados, sem declaração de hash completo para esses retornos. Testes locais cobrem troca de comprador/vínculo/conta, policy inválida e bypass legado; seletividade real autenticada não comprovada, pois closed bloqueia todos. Sem política real/IDs de Matheus, DDL, cobrança/envio, Git de escrita, backend ou produção. Fonte: docs/estado/n26-trava-nota-publicada-qa-17-11.md. Comercial permanece Em andamento.\nValor anterior: Próximo: revisar e publicar/configurar a trava somente na QA em bloco autorizado. Identidade/IDs/contexto reais e prova autenticada pendentes.\n\n20/11/2026 — Central. Fonte: publicação nominal QA e autorização de Victor para mudar o foco; prioridade seguinte é proposta, sem ativação. Anterior preservado: Próximo: confirmar titular/condições da Nota e preparar identidade/contexto reais. Caminho permitido depende da sessão legítima; produção exige revisão própria.\n\n20/11/2026 — Central. Fonte: docs/estado/n26-operacao-comercial-testada-local-qa-20-11.md; candidata webapp-operacao-comercial-qa-20-11. 71/71 testes (8 novos), rede bloqueada e compilação aprovada. Dois arquivos de entrega corrigidos: destinatários independentes, reconferência do pedido e falha isolada de fila. Sete controles QA false relidos, sem alteração. Nenhuma cobrança, envio, migração, configuração remota ou publicação. Cancelamento/estorno reais permanecem assistidos; prova de nova compra e caixa de entrada não realizada.\nAnterior preservado: Próximo bloco proposto: operação comercial e rotina do gestor. App Review em paralelo. Matheus faz cadastro próprio depois; evolução de imagens fora da prioridade.\n\n20/11/2026 — Central. Publicação autorizada somente QA, dpl_3BuvtsGuNbKykMnhVwW1F4cCJA5k READY e alias QA confirmado. 679 fontes; só 2 alteradas. 522 hashes remotos visíveis iguais, 157 omitidos pelo conector. Sessão legítima Operador QA; consulta de Pedidos atualizada, listas vazias sem erro. Sete controles false e metadados de configuração intactos; produção dpl_DUtYW5zqknhSHGh6M6ttmo1Wzy5t preservada. Nenhuma cobrança/envio/migração, fixture ou operação financeira. 71 testes/build do pacote revisado preservados, sem repetir sem mudança. Prova real de nova compra/recebimento segue pendente. Fonte: docs/estado/n26-operacao-comercial-publicada-operador-qa-20-11.md.\nAnterior preservado: Próximo: revisar e publicar as correções somente QA. Depois, rotina do gestor e App Review; cadastro próprio e compra válida da Nota ficam para o momento combinado.\n\n20/11/2026 — revisão documental preparada. https://docs.google.com/document/d/1xKugwKF3nHgwMI_Wik7UmEp61Im097tvhfy9Ppwp9dg/edit. Fontes: docs/qa/condicoes-contrato-fiscal-20-11; checkpoint n26-condicoes-contrato-fiscal-revisao-20-11.md. 155 parágrafos relidos no Google Doc e PDF final de 12 páginas conferido. Três decisões: ordem assinatura/calendário, regra de saída do mínimo histórico de seis meses e padrão de relatório. Novas propostas não substituem decisão vigente nem minuta final. Contabilidade valida cadastro/código, competência, valores, ISS/retenções e cancelamento. Sem edição de produto, emissão, assinatura, cobrança, envio ou produção. Sete controles QA false relidos.\nAnterior preservado: Próximo: rotina do gestor e condições/contrato/fiscal; App Review em paralelo. Compra válida e recebimento ficam para o momento combinado; imagens fora da prioridade.\n\n20/11/2026 — Victor aprovou D1–D3: assinatura antes do pagamento assistido e calendário alinhado; seis ciclos, saída a 20% do saldo do mínimo com teto de uma mensalidade equivalente por unidade e sem recomposição cumulativa de desconto; painel e resumo mensal pelo gestor. Minuta v2 e pacotes preparados, sem envio ou parecer final. Jurídico: https://docs.google.com/document/d/1eo4Mmk-VFzBrSBL5h4XCjNR9mS3icXz0Pi5Slqv2WAg/edit. Contabilizei: https://docs.google.com/document/d/1MSkKIpeb8EqFIevzwVmgmn6n0z3B_PtA2U4DRwkMuzQ/edit. Fonte: n26-minuta-v2-pacotes-revisores-20-11.md. Sem produto, produção, cobrança/envio ou assinatura. Não marcar contrato aprovado juridicamente.\nAnterior preservado: Próximo: Victor decide D1–D3; advogado e Contabilizei validam versão e procedimento. Depois revisar o delta do produto. Sem data de abertura; rotina do gestor e App Review seguem no plano.\n\n21/11/2026 — contrato/calendário apenas preparado para revisão; protótipo puro local, 46 testes + tipos. Nenhuma rota/action/DDL/integração aplicada. Base de seis fontes publicada preservada por hash. Protocolo Contabilizei 30397671: resposta do Contador Inteligente às19h58 confirmou recebimento e citou RJ; histórico era Curitiba. Pedido de validação humana/cadastro enviado, sem uso de parâmetros. Jurídico no radar de Victor; texto de stories preparado, sem contratar profissional. Fontes: docs/qa/contrato-calendario-21-11/README.md e n26-contrato-calendario-preparado-contabilizei-21-11.md. Vendas/processamento/envios continuam OFF; produção preservada.\nAnterior preservado: Próximo: Victor revisa os dois encaminhamentos e autoriza envio. Jurídico e Contabilizei validam suas partes; depois revisar o delta do produto. Sem data de abertura.\n\n23/11/2026 — Central. Fontes atuais: checkpoint n26-contrato-calendario-publicado-qa-23-11.md; QA dpl_Fz3TCnt6NjNuyhStAko1Wp6uiSAQ READY; prova integrada local no teste conferir-contrato-calendario-qa.mjs (65/65, rede/provedores substituídos). Nenhuma alteração de produto ou nova publicação neste acompanhamento. Resposta fiscal Pedro/Contabilizei, 23/11 11h02 BRT, chamado 30397616: remetente não cadastrado, análise fiscal não realizada. Fio: https://mail.google.com/mail/u/?authuser=victor.cabral%40v2gmidia.com.br#all/1a208b7449a4c80f. Protocolo WhatsApp 30397671 preservado separadamente; não há confirmação de que sejam o mesmo chamado. Victor relatou revisão favorável de amigos advogados e autorizou continuar com a versão atual; não houve nova assinatura de contratação. Sete controles financeiros/envios permanecem OFF; sem produção.\nAnterior preservado: Próximo: validar o fiscal e revisar o pacote QA. Jurídico no radar de Victor. Depois implementação autorizada e primeira contratação válida; sem data de abertura.\n\n23/11/2026 — Correção direta de Victor: a Contabilizei disponível é da Piligrin, não da V2G. A conta V2G está com Gabriel; não há acesso autorizado disponível nem orientação fiscal validada para V2G. Frente societária enviada por pedido de Victor ao chat Preparar minuta parametrizada V2G (01a1171a-fc25-73c3-af66-05811ebe5836); sem alteração de empresa/CNPJ/acessos. Retomada de senha comercial corrigida somente LOCALMENTE na candidata QA, 75 testes dirigidos, tipos e build aprovados. Defeito reproduzido: o destino era perdido entre recuperar/redefinir/login. Lacuna nova mapeada: cadastro geral exige compra paga, mas contrato pré-pagamento exige titular confirmado; fluxo pré-contrato precisa de pacote próprio sem concessão antecipada. Fonte: n26-fiscal-v2g-acesso-gabriel-retomada-local-qa-23-11.md. Sem publicação, banco, cobrança/envio ou produção.\nAnterior preservado: Próximo: retomar fiscal pelo canal cadastrado, concluir dados/assinaturas da contratação e combinar primeira compra válida. Sem data de abertura.\n\n23/11/2026 — Reconciliação após confirmação do comprador QA e aceite da prévia por Victor.\nAnterior: Próximo: Victor concluir senha/confirmação; Central validar contrato pendente e nenhum acesso aos anunciantes. Fiscal/documento específico seguem separados.\nAtual: Próximo: completar qualificação e calendário; resolver fiscal V2G. Depois, ativação autorizada e primeira contratação válida. Cauã/App Review em paralelo.\nFontes: n26-cadastro-confirmado-contrato-validado-qa-23-11.md; n26-documento-calendario-comprador-novo-revisao-qa-23-11.md; aceite nesta conversa. Não autoriza ativação comercial.\n\n25/11/2026 — Central. Panorama reconciliado e App Review com responsável indicado por Victor. Anterior: Próximo: completar qualificação e calendário; resolver fiscal V2G. Depois, ativação autorizada e primeira contratação válida. Cauã/App Review em paralelo.\nAtual: Agora: App Review com Kawan + suporte da Central. Matheus aguarda disponibilidade; fiscal V2G segue com Gabriel. Sem nova mensagem a Elizabeth.\nFontes: n26-revisao-metas-novembro-25-11.md; cadastro Nota 25/11; minuta v3 e aprovação relatada por Victor; painel Meta consultado neste bloco. Sem submissão, anúncio ou ativação financeira.\n\n25/11 — Victor confirmou: Kawan é Cauã Carlos. Papel Desenvolvedor no app verificado no painel; contato profissional conferido. Anterior: Agora: App Review com Kawan + suporte da Central. Matheus aguarda disponibilidade; fiscal V2G segue com Gabriel. Sem nova mensagem a Elizabeth.\n\n25/11/2026 — Central. Fechamento de novembro e proposta de dezembro. Google/relatórios no chat Supergestor; Cauã 100% App Review.\nAnterior: Agora: App Review com Cauã Carlos + suporte da Central. Matheus aguarda disponibilidade; fiscal V2G segue com Gabriel. Sem nova mensagem a Elizabeth.\nAtual: Até 30/11: fechar pendências e registrar dependências. Cauã 100% App Review; Google/relatórios no chat Supergestor. Dezembro é proposta.\nFontes: n26-rotina-resumo-publicado-qa-25-11.md; pacote Supergestor local com 30 testes, sem coleta real. Direção de Victor neste chat. Histórico preservado; sem cobrança/anúncio/produção.\n\n25/11/2026 — Central, planejamento autorizado por Victor a partir de 26/11. Fonte: docs/decisoes.md, entrada Agência como centro do produto; docs/handoffs/agencias-vagas-transicao-dezembro-25-11.md. LP e CENTRAL GERAL receberam e responderam ao handoff. Novas funcionalidades são plano, não implementação; histórico preservado.\nAnterior: Até 30/11: fechar pendências e registrar dependências. Cauã 100% App Review; Google/relatórios no chat Supergestor. Dezembro é proposta.\nAtual: A partir de 26/11: agência e vagas orientam o produto. Calendário único em Dezembro | Agências; novembro mantém histórico e pendências."
+    },
+    {
+      "title": "Visão geral",
+      "sheetId": 2026110801,
+      "row": 4,
+      "col": 1,
+      "old": {
+        "userEnteredValue": {
+          "stringValue": "Plano e prazos →"
+        },
+        "userEnteredFormat": {
+          "verticalAlignment": "TOP",
+          "wrapStrategy": "WRAP",
+          "textFormat": {
+            "foregroundColor": {
+              "red": 0.078431375,
+              "green": 0.11764706,
+              "blue": 0.14901961
+            },
+            "fontFamily": "Arial",
+            "fontSize": 10,
+            "foregroundColorStyle": {
+              "rgbColor": {
+                "red": 0.078431375,
+                "green": 0.11764706,
+                "blue": 0.14901961
+              }
+            }
+          }
+        },
+        "note": "\n\nReconciliação 15/11/2026 — Central. Fonte: prova produtiva 14/11; checkpoint comercial/manual 15/11. Valor anterior preservado: (vazio)"
+      },
+      "value": "Calendário 26/11 a dezembro →",
+      "note": "\n\nReconciliação 15/11/2026 — Central. Fonte: prova produtiva 14/11; checkpoint comercial/manual 15/11. Valor anterior preservado: (vazio)\n\n25/11/2026 — Central, planejamento autorizado por Victor a partir de 26/11. Fonte: docs/decisoes.md, entrada Agência como centro do produto; docs/handoffs/agencias-vagas-transicao-dezembro-25-11.md. LP e CENTRAL GERAL receberam e responderam ao handoff. Novas funcionalidades são plano, não implementação; histórico preservado.\nAnterior: Plano e prazos →\nAtual: Calendário 26/11 a dezembro →"
+    },
+    {
+      "title": "Visão geral",
+      "sheetId": 2026110801,
+      "row": 4,
+      "col": 2,
+      "old": {
+        "userEnteredValue": {
+          "stringValue": "Abrir a sequência de execução e os prazos"
+        },
+        "userEnteredFormat": {
+          "verticalAlignment": "TOP",
+          "wrapStrategy": "WRAP",
+          "textFormat": {
+            "foregroundColor": {
+              "red": 0.078431375,
+              "green": 0.11764706,
+              "blue": 0.14901961
+            },
+            "fontFamily": "Arial",
+            "fontSize": 10,
+            "foregroundColorStyle": {
+              "rgbColor": {
+                "red": 0.078431375,
+                "green": 0.11764706,
+                "blue": 0.14901961
+              }
+            }
+          }
+        },
+        "note": "\n\nReconciliação 15/11/2026 — Central. Fonte: prova produtiva 14/11; checkpoint comercial/manual 15/11. Valor anterior preservado: (vazio)"
+      },
+      "value": "Abrir prioridades, responsáveis, janelas e provas para concluir",
+      "note": "\n\nReconciliação 15/11/2026 — Central. Fonte: prova produtiva 14/11; checkpoint comercial/manual 15/11. Valor anterior preservado: (vazio)\n\n25/11/2026 — Central, planejamento autorizado por Victor a partir de 26/11. Fonte: docs/decisoes.md, entrada Agência como centro do produto; docs/handoffs/agencias-vagas-transicao-dezembro-25-11.md. LP e CENTRAL GERAL receberam e responderam ao handoff. Novas funcionalidades são plano, não implementação; histórico preservado.\nAnterior: Abrir a sequência de execução e os prazos\nAtual: Abrir prioridades, responsáveis, janelas e provas para concluir"
+    },
+    {
+      "title": "Próximos passos",
+      "sheetId": 2026111501,
+      "row": 1,
+      "col": 1,
+      "old": {
+        "userEnteredValue": {
+          "stringValue": "V2G | Próximos passos — comercial primeiro"
+        },
+        "userEnteredFormat": {
+          "verticalAlignment": "TOP",
+          "wrapStrategy": "WRAP",
+          "textFormat": {
+            "foregroundColor": {
+              "red": 0.047058824,
+              "green": 0.09803922,
+              "blue": 0.14901961
+            },
+            "fontFamily": "Arial",
+            "fontSize": 16,
+            "bold": true,
+            "foregroundColorStyle": {
+              "rgbColor": {
+                "red": 0.047058824,
+                "green": 0.09803922,
+                "blue": 0.14901961
+              }
+            }
+          }
+        }
+      },
+      "value": "V2G | Pendências comerciais e transição para agências",
+      "note": "\n\n25/11/2026 — Central, planejamento autorizado por Victor a partir de 26/11. Fonte: docs/decisoes.md, entrada Agência como centro do produto; docs/handoffs/agencias-vagas-transicao-dezembro-25-11.md. LP e CENTRAL GERAL receberam e responderam ao handoff. Novas funcionalidades são plano, não implementação; histórico preservado.\nAnterior: V2G | Próximos passos — comercial primeiro\nAtual: V2G | Pendências comerciais e transição para agências"
+    },
+    {
+      "title": "Próximos passos",
+      "sheetId": 2026111501,
+      "row": 2,
+      "col": 1,
+      "old": {
+        "userEnteredValue": {
+          "stringValue": "RESULTADO: receber a primeira compra válida da Brotherhood e entregar acesso à Nota, sem cobrar novamente a Versan."
+        },
+        "userEnteredFormat": {
+          "verticalAlignment": "TOP",
+          "wrapStrategy": "WRAP",
+          "textFormat": {
+            "foregroundColor": {
+              "red": 0.047058824,
+              "green": 0.09803922,
+              "blue": 0.14901961
+            },
+            "fontFamily": "Arial",
+            "fontSize": 10,
+            "foregroundColorStyle": {
+              "rgbColor": {
+                "red": 0.047058824,
+                "green": 0.09803922,
+                "blue": 0.14901961
+              }
+            }
+          }
+        }
+      },
+      "value": "RESULTADO: agência contrata vagas e opera sua carteira. Uma vaga = uma conta; substituição controlada no período pago. Versan preservada.",
+      "note": "\n\n25/11/2026 — Central, planejamento autorizado por Victor a partir de 26/11. Fonte: docs/decisoes.md, entrada Agência como centro do produto; docs/handoffs/agencias-vagas-transicao-dezembro-25-11.md. LP e CENTRAL GERAL receberam e responderam ao handoff. Novas funcionalidades são plano, não implementação; histórico preservado.\nAnterior: RESULTADO: receber a primeira compra válida da Brotherhood e entregar acesso à Nota, sem cobrar novamente a Versan.\nAtual: RESULTADO: agência contrata vagas e opera sua carteira. Uma vaga = uma conta; substituição controlada no período pago. Versan preservada."
+    },
+    {
+      "title": "Próximos passos",
+      "sheetId": 2026111501,
+      "row": 3,
+      "col": 1,
+      "old": {
+        "userEnteredValue": {
+          "stringValue": "AGORA: fechamento de novembro na Central; App Review com Cauã; Google/Fleetlink e relatórios no chat Supergestor."
+        },
+        "userEnteredFormat": {
+          "backgroundColor": {
+            "red": 0.91764706,
+            "green": 0.95686275,
+            "blue": 1
+          },
+          "verticalAlignment": "TOP",
+          "wrapStrategy": "WRAP",
+          "textFormat": {
+            "foregroundColor": {
+              "red": 0.047058824,
+              "green": 0.09803922,
+              "blue": 0.14901961
+            },
+            "fontFamily": "Arial",
+            "fontSize": 12,
+            "bold": true,
+            "foregroundColorStyle": {
+              "rgbColor": {
+                "red": 0.047058824,
+                "green": 0.09803922,
+                "blue": 0.14901961
+              }
+            }
+          },
+          "backgroundColorStyle": {
+            "rgbColor": {
+              "red": 0.91764706,
+              "green": 0.95686275,
+              "blue": 1
+            }
+          }
+        },
+        "note": "\n\n20/11 — Ajuste de leitura/prazo após verificação visual; histórico anterior: PREVISÃO: primeira compra em 4–6 dias de trabalho técnico; Nota com seis anunciantes em 5–8 dias técnicos no total.\n\n23/11/2026 — Sequência alinhada à resposta fiscal humana e à prova integrada QA; revisão favorável da minuta relatada por Victor. Sem ativação. Anterior: PRÓXIMA ENTREGA: revisar operação comercial e rotina do gestor. Abertura depende das condições e da primeira compra válida; sem data prometida.\n\n23/11/2026 — Correção direta de Victor: a Contabilizei disponível é da Piligrin, não da V2G. A conta V2G está com Gabriel; não há acesso autorizado disponível nem orientação fiscal validada para V2G. Frente societária enviada por pedido de Victor ao chat Preparar minuta parametrizada V2G (01a1171a-fc25-73c3-af66-05811ebe5836); sem alteração de empresa/CNPJ/acessos. Retomada de senha comercial corrigida somente LOCALMENTE na candidata QA, 75 testes dirigidos, tipos e build aprovados. Defeito reproduzido: o destino era perdido entre recuperar/redefinir/login. Lacuna nova mapeada: cadastro geral exige compra paga, mas contrato pré-pagamento exige titular confirmado; fluxo pré-contrato precisa de pacote próprio sem concessão antecipada. Fonte: n26-fiscal-v2g-acesso-gabriel-retomada-local-qa-23-11.md. Sem publicação, banco, cobrança/envio ou produção.\nAnterior preservado: PRÓXIMA ENTREGA: resolver o canal fiscal cadastrado. Depois, contratação válida acompanhada e acesso da agência.\n\n23/11/2026 — Reconciliação após confirmação do comprador QA e aceite da prévia por Victor.\nAnterior: PRÓXIMA ENTREGA: revisar retomada de acesso e resolver cadastro pré-contrato na QA.\nAtual: PRÓXIMA ENTREGA: completar documento/calendário específico e fiscal V2G; cadastro e confirmação já validados na QA.\nFontes: n26-cadastro-confirmado-contrato-validado-qa-23-11.md; n26-documento-calendario-comprador-novo-revisao-qa-23-11.md; aceite nesta conversa. Não autoriza ativação comercial.\n\n25/11/2026 — Central. Panorama reconciliado e App Review com responsável indicado por Victor. Anterior: PRÓXIMA ENTREGA: completar documento/calendário específico e fiscal V2G; cadastro e confirmação já validados na QA.\nAtual: PRÓXIMA ENTREGA: pacote App Review com Kawan, acessos e evidências por permissão; revisão de Victor antes de submeter.\nFontes: n26-revisao-metas-novembro-25-11.md; cadastro Nota 25/11; minuta v3 e aprovação relatada por Victor; painel Meta consultado neste bloco. Sem submissão, anúncio ou ativação financeira.\n\n25/11 — Victor confirmou: Kawan é Cauã Carlos. Papel Desenvolvedor no app verificado no painel; contato profissional conferido. Anterior: PRÓXIMA ENTREGA: pacote App Review com Kawan, acessos e evidências por permissão; revisão de Victor antes de submeter.\n\n25/11/2026 — Central. Fechamento de novembro e proposta de dezembro. Google/relatórios no chat Supergestor; Cauã 100% App Review.\nAnterior: PRÓXIMA ENTREGA: pacote App Review com Cauã Carlos, acessos e evidências por permissão; revisão de Victor antes de submeter.\nAtual: AGORA: fechamento de novembro na Central; App Review com Cauã; Google/Fleetlink e relatórios no chat Supergestor.\nFontes: n26-rotina-resumo-publicado-qa-25-11.md; pacote Supergestor local com 30 testes, sem coleta real. Direção de Victor neste chat. Histórico preservado; sem cobrança/anúncio/produção."
+      },
+      "value": "CALENDÁRIO ÚNICO: Dezembro | Agências, a partir de 26/11. Esta aba preserva a sequência comercial e suas provas anteriores.",
+      "note": "\n\n20/11 — Ajuste de leitura/prazo após verificação visual; histórico anterior: PREVISÃO: primeira compra em 4–6 dias de trabalho técnico; Nota com seis anunciantes em 5–8 dias técnicos no total.\n\n23/11/2026 — Sequência alinhada à resposta fiscal humana e à prova integrada QA; revisão favorável da minuta relatada por Victor. Sem ativação. Anterior: PRÓXIMA ENTREGA: revisar operação comercial e rotina do gestor. Abertura depende das condições e da primeira compra válida; sem data prometida.\n\n23/11/2026 — Correção direta de Victor: a Contabilizei disponível é da Piligrin, não da V2G. A conta V2G está com Gabriel; não há acesso autorizado disponível nem orientação fiscal validada para V2G. Frente societária enviada por pedido de Victor ao chat Preparar minuta parametrizada V2G (01a1171a-fc25-73c3-af66-05811ebe5836); sem alteração de empresa/CNPJ/acessos. Retomada de senha comercial corrigida somente LOCALMENTE na candidata QA, 75 testes dirigidos, tipos e build aprovados. Defeito reproduzido: o destino era perdido entre recuperar/redefinir/login. Lacuna nova mapeada: cadastro geral exige compra paga, mas contrato pré-pagamento exige titular confirmado; fluxo pré-contrato precisa de pacote próprio sem concessão antecipada. Fonte: n26-fiscal-v2g-acesso-gabriel-retomada-local-qa-23-11.md. Sem publicação, banco, cobrança/envio ou produção.\nAnterior preservado: PRÓXIMA ENTREGA: resolver o canal fiscal cadastrado. Depois, contratação válida acompanhada e acesso da agência.\n\n23/11/2026 — Reconciliação após confirmação do comprador QA e aceite da prévia por Victor.\nAnterior: PRÓXIMA ENTREGA: revisar retomada de acesso e resolver cadastro pré-contrato na QA.\nAtual: PRÓXIMA ENTREGA: completar documento/calendário específico e fiscal V2G; cadastro e confirmação já validados na QA.\nFontes: n26-cadastro-confirmado-contrato-validado-qa-23-11.md; n26-documento-calendario-comprador-novo-revisao-qa-23-11.md; aceite nesta conversa. Não autoriza ativação comercial.\n\n25/11/2026 — Central. Panorama reconciliado e App Review com responsável indicado por Victor. Anterior: PRÓXIMA ENTREGA: completar documento/calendário específico e fiscal V2G; cadastro e confirmação já validados na QA.\nAtual: PRÓXIMA ENTREGA: pacote App Review com Kawan, acessos e evidências por permissão; revisão de Victor antes de submeter.\nFontes: n26-revisao-metas-novembro-25-11.md; cadastro Nota 25/11; minuta v3 e aprovação relatada por Victor; painel Meta consultado neste bloco. Sem submissão, anúncio ou ativação financeira.\n\n25/11 — Victor confirmou: Kawan é Cauã Carlos. Papel Desenvolvedor no app verificado no painel; contato profissional conferido. Anterior: PRÓXIMA ENTREGA: pacote App Review com Kawan, acessos e evidências por permissão; revisão de Victor antes de submeter.\n\n25/11/2026 — Central. Fechamento de novembro e proposta de dezembro. Google/relatórios no chat Supergestor; Cauã 100% App Review.\nAnterior: PRÓXIMA ENTREGA: pacote App Review com Cauã Carlos, acessos e evidências por permissão; revisão de Victor antes de submeter.\nAtual: AGORA: fechamento de novembro na Central; App Review com Cauã; Google/Fleetlink e relatórios no chat Supergestor.\nFontes: n26-rotina-resumo-publicado-qa-25-11.md; pacote Supergestor local com 30 testes, sem coleta real. Direção de Victor neste chat. Histórico preservado; sem cobrança/anúncio/produção.\n\n25/11/2026 — Central, planejamento autorizado por Victor a partir de 26/11. Fonte: docs/decisoes.md, entrada Agência como centro do produto; docs/handoffs/agencias-vagas-transicao-dezembro-25-11.md. LP e CENTRAL GERAL receberam e responderam ao handoff. Novas funcionalidades são plano, não implementação; histórico preservado.\nAnterior: AGORA: fechamento de novembro na Central; App Review com Cauã; Google/Fleetlink e relatórios no chat Supergestor.\nAtual: CALENDÁRIO ÚNICO: Dezembro | Agências, a partir de 26/11. Esta aba preserva a sequência comercial e suas provas anteriores."
+    },
+    {
+      "title": "Próximos passos",
+      "sheetId": 2026111501,
+      "row": 4,
+      "col": 1,
+      "old": {
+        "userEnteredValue": {
+          "stringValue": "ATÉ 30/11: fechar o que tem prova; registrar compra/fiscal/aceites pendentes. Dezembro proposto na nova aba, sem promessa de aprovação Meta."
+        },
+        "userEnteredFormat": {
+          "verticalAlignment": "TOP",
+          "wrapStrategy": "WRAP",
+          "textFormat": {
+            "foregroundColor": {
+              "red": 0.047058824,
+              "green": 0.09803922,
+              "blue": 0.14901961
+            },
+            "fontFamily": "Arial",
+            "fontSize": 10,
+            "foregroundColorStyle": {
+              "rgbColor": {
+                "red": 0.047058824,
+                "green": 0.09803922,
+                "blue": 0.14901961
+              }
+            }
+          }
+        },
+        "note": "\n\n23/11/2026 — Sequência alinhada à resposta fiscal humana e à prova integrada QA; revisão favorável da minuta relatada por Victor. Sem ativação. Anterior: PRAZO CONDICIONAL: contar a partir do início efetivo do pacote. Somar espera por Victor, Matheus, acessos e validações jurídica/contábil.\n\n23/11/2026 — Correção direta de Victor: a Contabilizei disponível é da Piligrin, não da V2G. A conta V2G está com Gabriel; não há acesso autorizado disponível nem orientação fiscal validada para V2G. Frente societária enviada por pedido de Victor ao chat Preparar minuta parametrizada V2G (01a1171a-fc25-73c3-af66-05811ebe5836); sem alteração de empresa/CNPJ/acessos. Retomada de senha comercial corrigida somente LOCALMENTE na candidata QA, 75 testes dirigidos, tipos e build aprovados. Defeito reproduzido: o destino era perdido entre recuperar/redefinir/login. Lacuna nova mapeada: cadastro geral exige compra paga, mas contrato pré-pagamento exige titular confirmado; fluxo pré-contrato precisa de pacote próprio sem concessão antecipada. Fonte: n26-fiscal-v2g-acesso-gabriel-retomada-local-qa-23-11.md. Sem publicação, banco, cobrança/envio ou produção.\nAnterior preservado: PRAZO: depende do retorno fiscal e do comprador. Preparação/testes QA concluídos; sem data de abertura prometida.\n\n23/11/2026 — Reconciliação após confirmação do comprador QA e aceite da prévia por Victor.\nAnterior: PRAZO: técnico depende da revisão; fiscal depende do acesso V2G com Gabriel. Sem data de abertura prometida.\nAtual: PROPOSTA ATÉ 30/11: fechar contratação válida e rotina do gestor; preparar App Review. Comprador, fiscal e análise Meta têm dependências externas.\nFontes: n26-cadastro-confirmado-contrato-validado-qa-23-11.md; n26-documento-calendario-comprador-novo-revisao-qa-23-11.md; aceite nesta conversa. Não autoriza ativação comercial.\n\n25/11/2026 — Central. Panorama reconciliado e App Review com responsável indicado por Victor. Anterior: PROPOSTA ATÉ 30/11: fechar contratação válida e rotina do gestor; preparar App Review. Comprador, fiscal e análise Meta têm dependências externas.\nAtual: ATÉ 30/11: preparar App Review, rotina do gestor e fiscal. Compra da Nota aguarda Matheus; resposta Meta tem prazo externo.\nFontes: n26-revisao-metas-novembro-25-11.md; cadastro Nota 25/11; minuta v3 e aprovação relatada por Victor; painel Meta consultado neste bloco. Sem submissão, anúncio ou ativação financeira.\n\n25/11/2026 — Central. Fechamento de novembro e proposta de dezembro. Google/relatórios no chat Supergestor; Cauã 100% App Review.\nAnterior: ATÉ 30/11: preparar App Review, rotina do gestor e fiscal. Compra da Nota aguarda Matheus; resposta Meta tem prazo externo.\nAtual: ATÉ 30/11: fechar o que tem prova; registrar compra/fiscal/aceites pendentes. Dezembro proposto na nova aba, sem promessa de aprovação Meta.\nFontes: n26-rotina-resumo-publicado-qa-25-11.md; pacote Supergestor local com 30 testes, sem coleta real. Direção de Victor neste chat. Histórico preservado; sem cobrança/anúncio/produção."
+      },
+      "value": "Pendências de novembro continuam com dono e evidência. App Review: Supergestor Cauã. Google/relatórios: chat de automações. Janelas sujeitas às dependências.",
+      "note": "\n\n23/11/2026 — Sequência alinhada à resposta fiscal humana e à prova integrada QA; revisão favorável da minuta relatada por Victor. Sem ativação. Anterior: PRAZO CONDICIONAL: contar a partir do início efetivo do pacote. Somar espera por Victor, Matheus, acessos e validações jurídica/contábil.\n\n23/11/2026 — Correção direta de Victor: a Contabilizei disponível é da Piligrin, não da V2G. A conta V2G está com Gabriel; não há acesso autorizado disponível nem orientação fiscal validada para V2G. Frente societária enviada por pedido de Victor ao chat Preparar minuta parametrizada V2G (01a1171a-fc25-73c3-af66-05811ebe5836); sem alteração de empresa/CNPJ/acessos. Retomada de senha comercial corrigida somente LOCALMENTE na candidata QA, 75 testes dirigidos, tipos e build aprovados. Defeito reproduzido: o destino era perdido entre recuperar/redefinir/login. Lacuna nova mapeada: cadastro geral exige compra paga, mas contrato pré-pagamento exige titular confirmado; fluxo pré-contrato precisa de pacote próprio sem concessão antecipada. Fonte: n26-fiscal-v2g-acesso-gabriel-retomada-local-qa-23-11.md. Sem publicação, banco, cobrança/envio ou produção.\nAnterior preservado: PRAZO: depende do retorno fiscal e do comprador. Preparação/testes QA concluídos; sem data de abertura prometida.\n\n23/11/2026 — Reconciliação após confirmação do comprador QA e aceite da prévia por Victor.\nAnterior: PRAZO: técnico depende da revisão; fiscal depende do acesso V2G com Gabriel. Sem data de abertura prometida.\nAtual: PROPOSTA ATÉ 30/11: fechar contratação válida e rotina do gestor; preparar App Review. Comprador, fiscal e análise Meta têm dependências externas.\nFontes: n26-cadastro-confirmado-contrato-validado-qa-23-11.md; n26-documento-calendario-comprador-novo-revisao-qa-23-11.md; aceite nesta conversa. Não autoriza ativação comercial.\n\n25/11/2026 — Central. Panorama reconciliado e App Review com responsável indicado por Victor. Anterior: PROPOSTA ATÉ 30/11: fechar contratação válida e rotina do gestor; preparar App Review. Comprador, fiscal e análise Meta têm dependências externas.\nAtual: ATÉ 30/11: preparar App Review, rotina do gestor e fiscal. Compra da Nota aguarda Matheus; resposta Meta tem prazo externo.\nFontes: n26-revisao-metas-novembro-25-11.md; cadastro Nota 25/11; minuta v3 e aprovação relatada por Victor; painel Meta consultado neste bloco. Sem submissão, anúncio ou ativação financeira.\n\n25/11/2026 — Central. Fechamento de novembro e proposta de dezembro. Google/relatórios no chat Supergestor; Cauã 100% App Review.\nAnterior: ATÉ 30/11: preparar App Review, rotina do gestor e fiscal. Compra da Nota aguarda Matheus; resposta Meta tem prazo externo.\nAtual: ATÉ 30/11: fechar o que tem prova; registrar compra/fiscal/aceites pendentes. Dezembro proposto na nova aba, sem promessa de aprovação Meta.\nFontes: n26-rotina-resumo-publicado-qa-25-11.md; pacote Supergestor local com 30 testes, sem coleta real. Direção de Victor neste chat. Histórico preservado; sem cobrança/anúncio/produção.\n\n25/11/2026 — Central, planejamento autorizado por Victor a partir de 26/11. Fonte: docs/decisoes.md, entrada Agência como centro do produto; docs/handoffs/agencias-vagas-transicao-dezembro-25-11.md. LP e CENTRAL GERAL receberam e responderam ao handoff. Novas funcionalidades são plano, não implementação; histórico preservado.\nAnterior: ATÉ 30/11: fechar o que tem prova; registrar compra/fiscal/aceites pendentes. Dezembro proposto na nova aba, sem promessa de aprovação Meta.\nAtual: Pendências de novembro continuam com dono e evidência. App Review: Supergestor Cauã. Google/relatórios: chat de automações. Janelas sujeitas às dependências."
+    },
+    {
+      "title": "Próximos passos",
+      "sheetId": 2026111501,
+      "row": 18,
+      "col": 6,
+      "old": {
+        "userEnteredValue": {
+          "stringValue": "Pontos de feedback de Victor; preservar identidade e métricas."
+        },
+        "userEnteredFormat": {
+          "verticalAlignment": "TOP",
+          "wrapStrategy": "WRAP",
+          "textFormat": {
+            "foregroundColor": {
+              "red": 0.047058824,
+              "green": 0.09803922,
+              "blue": 0.14901961
+            },
+            "fontFamily": "Arial",
+            "fontSize": 10,
+            "foregroundColorStyle": {
+              "rgbColor": {
+                "red": 0.047058824,
+                "green": 0.09803922,
+                "blue": 0.14901961
+              }
+            }
+          }
+        }
+      },
+      "value": "AG-02/07 no calendário único: prévia e implementação da visão de agência; preservar números, identidade e filtros. Estado Local é o da prévia anterior.",
+      "note": "\n\n25/11/2026 — Central, planejamento autorizado por Victor a partir de 26/11. Fonte: docs/decisoes.md, entrada Agência como centro do produto; docs/handoffs/agencias-vagas-transicao-dezembro-25-11.md. LP e CENTRAL GERAL receberam e responderam ao handoff. Novas funcionalidades são plano, não implementação; histórico preservado.\nAnterior: Pontos de feedback de Victor; preservar identidade e métricas.\nAtual: AG-02/07 no calendário único: prévia e implementação da visão de agência; preservar números, identidade e filtros. Estado Local é o da prévia anterior."
+    },
+    {
+      "title": "Próximos passos",
+      "sheetId": 2026111501,
+      "row": 19,
+      "col": 6,
+      "old": {
+        "userEnteredValue": {
+          "stringValue": "V3 aprovada conforme Victor. Faltam dados/anexos da contratação específica e orientação fiscal V2G."
+        },
+        "userEnteredFormat": {
+          "verticalAlignment": "TOP",
+          "wrapStrategy": "WRAP",
+          "textFormat": {
+            "foregroundColor": {
+              "red": 0.047058824,
+              "green": 0.09803922,
+              "blue": 0.14901961
+            },
+            "fontFamily": "Arial",
+            "fontSize": 10,
+            "foregroundColorStyle": {
+              "rgbColor": {
+                "red": 0.047058824,
+                "green": 0.09803922,
+                "blue": 0.14901961
+              }
+            }
+          }
+        },
+        "note": "\n\n25/11/2026 — Central. Panorama reconciliado e App Review com responsável indicado por Victor. Anterior: Versão final aprovada e procedimento de emissão/assinatura.\nAtual: V3 aprovada conforme Victor. Faltam dados/anexos da contratação específica e orientação fiscal V2G.\nFontes: n26-revisao-metas-novembro-25-11.md; cadastro Nota 25/11; minuta v3 e aprovação relatada por Victor; painel Meta consultado neste bloco. Sem submissão, anúncio ou ativação financeira."
+      },
+      "value": "Minuta v3 anterior preservada. A nova oferta sem mínimo requer AG-06; antecipados/devolução e fiscal V2G continuam pendentes.",
+      "note": "\n\n25/11/2026 — Central. Panorama reconciliado e App Review com responsável indicado por Victor. Anterior: Versão final aprovada e procedimento de emissão/assinatura.\nAtual: V3 aprovada conforme Victor. Faltam dados/anexos da contratação específica e orientação fiscal V2G.\nFontes: n26-revisao-metas-novembro-25-11.md; cadastro Nota 25/11; minuta v3 e aprovação relatada por Victor; painel Meta consultado neste bloco. Sem submissão, anúncio ou ativação financeira.\n\n25/11/2026 — Central, planejamento autorizado por Victor a partir de 26/11. Fonte: docs/decisoes.md, entrada Agência como centro do produto; docs/handoffs/agencias-vagas-transicao-dezembro-25-11.md. LP e CENTRAL GERAL receberam e responderam ao handoff. Novas funcionalidades são plano, não implementação; histórico preservado.\nAnterior: V3 aprovada conforme Victor. Faltam dados/anexos da contratação específica e orientação fiscal V2G.\nAtual: Minuta v3 anterior preservada. A nova oferta sem mínimo requer AG-06; antecipados/devolução e fiscal V2G continuam pendentes."
+    },
+    {
+      "title": "Próximos passos",
+      "sheetId": 2026111501,
+      "row": 19,
+      "col": 7,
+      "old": {
+        "userEnteredValue": {
+          "stringValue": "Responsável e rito real definidos antes de vender; assinatura, pagamento e NFS-e separados."
+        },
+        "userEnteredFormat": {
+          "verticalAlignment": "TOP",
+          "wrapStrategy": "WRAP",
+          "textFormat": {
+            "foregroundColor": {
+              "red": 0.047058824,
+              "green": 0.09803922,
+              "blue": 0.14901961
+            },
+            "fontFamily": "Arial",
+            "fontSize": 10,
+            "foregroundColorStyle": {
+              "rgbColor": {
+                "red": 0.047058824,
+                "green": 0.09803922,
+                "blue": 0.14901961
+              }
+            }
+          }
+        }
+      },
+      "value": "Nova oferta, contrato, calendário e cancelamento coerentes; contratos já aceitos e direitos pagos preservados; procedimento fiscal confirmado.",
+      "note": "\n\n25/11/2026 — Central, planejamento autorizado por Victor a partir de 26/11. Fonte: docs/decisoes.md, entrada Agência como centro do produto; docs/handoffs/agencias-vagas-transicao-dezembro-25-11.md. LP e CENTRAL GERAL receberam e responderam ao handoff. Novas funcionalidades são plano, não implementação; histórico preservado.\nAnterior: Responsável e rito real definidos antes de vender; assinatura, pagamento e NFS-e separados.\nAtual: Nova oferta, contrato, calendário e cancelamento coerentes; contratos já aceitos e direitos pagos preservados; procedimento fiscal confirmado."
+    },
+    {
+      "title": "Próximos passos",
+      "sheetId": 2026111501,
+      "row": 19,
+      "col": 8,
+      "old": {
+        "userEnteredValue": {
+          "stringValue": "25/11: v3 consolidada; aprovação de Elizabeth relatada por Victor. Não contatar novamente. Fiscal segue com Gabriel/contabilidade V2G."
+        },
+        "userEnteredFormat": {
+          "verticalAlignment": "TOP",
+          "wrapStrategy": "WRAP",
+          "textFormat": {
+            "foregroundColor": {
+              "red": 0.047058824,
+              "green": 0.09803922,
+              "blue": 0.14901961
+            },
+            "fontFamily": "Arial",
+            "fontSize": 10,
+            "foregroundColorStyle": {
+              "rgbColor": {
+                "red": 0.047058824,
+                "green": 0.09803922,
+                "blue": 0.14901961
+              }
+            }
+          }
+        },
+        "note": "\n\n23/11/2026 — Reconciliação após confirmação do comprador QA e aceite da prévia por Victor.\nAnterior: Minutas atuais são de teste. Não prometer contrato ou NFS-e automática. Pode atrasar a liberação.\nAtual: 23/11: minuta teve revisão favorável relatada; prévia QA aceita. Qualificações/acordo e fiscal V2G ainda pendentes; sem assinatura ou emissão.\nFontes: n26-cadastro-confirmado-contrato-validado-qa-23-11.md; n26-documento-calendario-comprador-novo-revisao-qa-23-11.md; aceite nesta conversa. Não autoriza ativação comercial.\n\n25/11/2026 — Central. Panorama reconciliado e App Review com responsável indicado por Victor. Anterior: 23/11: minuta teve revisão favorável relatada; prévia QA aceita. Qualificações/acordo e fiscal V2G ainda pendentes; sem assinatura ou emissão.\nAtual: 25/11: v3 consolidada; aprovação de Elizabeth relatada por Victor. Não contatar novamente. Fiscal segue com Gabriel/contabilidade V2G.\nFontes: n26-revisao-metas-novembro-25-11.md; cadastro Nota 25/11; minuta v3 e aprovação relatada por Victor; painel Meta consultado neste bloco. Sem submissão, anúncio ou ativação financeira."
+      },
+      "value": "Aprovação anterior relatada por Victor não valida a mudança contratual de vagas/sem mínimo. Preparar revisão própria; não voltar a contatar Elizabeth por este plano.",
+      "note": "\n\n23/11/2026 — Reconciliação após confirmação do comprador QA e aceite da prévia por Victor.\nAnterior: Minutas atuais são de teste. Não prometer contrato ou NFS-e automática. Pode atrasar a liberação.\nAtual: 23/11: minuta teve revisão favorável relatada; prévia QA aceita. Qualificações/acordo e fiscal V2G ainda pendentes; sem assinatura ou emissão.\nFontes: n26-cadastro-confirmado-contrato-validado-qa-23-11.md; n26-documento-calendario-comprador-novo-revisao-qa-23-11.md; aceite nesta conversa. Não autoriza ativação comercial.\n\n25/11/2026 — Central. Panorama reconciliado e App Review com responsável indicado por Victor. Anterior: 23/11: minuta teve revisão favorável relatada; prévia QA aceita. Qualificações/acordo e fiscal V2G ainda pendentes; sem assinatura ou emissão.\nAtual: 25/11: v3 consolidada; aprovação de Elizabeth relatada por Victor. Não contatar novamente. Fiscal segue com Gabriel/contabilidade V2G.\nFontes: n26-revisao-metas-novembro-25-11.md; cadastro Nota 25/11; minuta v3 e aprovação relatada por Victor; painel Meta consultado neste bloco. Sem submissão, anúncio ou ativação financeira.\n\n25/11/2026 — Central, planejamento autorizado por Victor a partir de 26/11. Fonte: docs/decisoes.md, entrada Agência como centro do produto; docs/handoffs/agencias-vagas-transicao-dezembro-25-11.md. LP e CENTRAL GERAL receberam e responderam ao handoff. Novas funcionalidades são plano, não implementação; histórico preservado.\nAnterior: 25/11: v3 consolidada; aprovação de Elizabeth relatada por Victor. Não contatar novamente. Fiscal segue com Gabriel/contabilidade V2G.\nAtual: Aprovação anterior relatada por Victor não valida a mudança contratual de vagas/sem mínimo. Preparar revisão própria; não voltar a contatar Elizabeth por este plano."
+    },
+    {
+      "title": "Dezembro | Agências",
+      "sheetId": 2026120101,
+      "row": 9,
+      "col": 7,
+      "old": {
+        "userEnteredValue": {
+          "stringValue": "Handoff enviado 25/11. Rever copy/CTAs por etapa; só anunciar vagas/Pix/referências após prova do produto."
+        },
+        "userEnteredFormat": {
+          "backgroundColor": {
+            "red": 1,
+            "green": 1,
+            "blue": 1
+          },
+          "verticalAlignment": "TOP",
+          "wrapStrategy": "WRAP",
+          "textFormat": {
+            "foregroundColor": {
+              "red": 0.078431375,
+              "green": 0.11764706,
+              "blue": 0.14901961
+            },
+            "fontFamily": "Arial",
+            "fontSize": 10,
+            "foregroundColorStyle": {
+              "rgbColor": {
+                "red": 0.078431375,
+                "green": 0.11764706,
+                "blue": 0.14901961
+              }
+            }
+          },
+          "backgroundColorStyle": {
+            "rgbColor": {
+              "red": 1,
+              "green": 1,
+              "blue": 1
+            }
+          }
+        },
+        "note": "\n\nFonte: Victor, CENTRAL NOVEMBRO, 25/11/2026; docs/decisoes.md (decisão 25/11); docs/handoffs/agencias-vagas-transicao-dezembro-25-11.md. Calendário elaborado pela Central. Janelas/esforços são estimativas iniciais sujeitas a mapeamento, revisão, acessos e decisões; não promessa de entrega ou ativação. Pendências de novembro preservadas por ID. Sem implementação/publicação por este plano.\nConteúdo anterior desta posição, antes da ampliação da proposta: Pacote local já tem 30 testes. Faltam integração real, persistência e agendamento; envios seguem OFF."
+      },
+      "value": "LP recebeu o handoff e apontou oferta antiga de seis meses e entrada direta. Rever copy/CTAs sem prometer vagas/Pix/referências antes da prova. Instagram institucional informado por Victor.",
+      "note": "\n\nFonte: Victor, CENTRAL NOVEMBRO, 25/11/2026; docs/decisoes.md (decisão 25/11); docs/handoffs/agencias-vagas-transicao-dezembro-25-11.md. Calendário elaborado pela Central. Janelas/esforços são estimativas iniciais sujeitas a mapeamento, revisão, acessos e decisões; não promessa de entrega ou ativação. Pendências de novembro preservadas por ID. Sem implementação/publicação por este plano.\nConteúdo anterior desta posição, antes da ampliação da proposta: Pacote local já tem 30 testes. Faltam integração real, persistência e agendamento; envios seguem OFF.\n\n25/11/2026 — Central, planejamento autorizado por Victor a partir de 26/11. Fonte: docs/decisoes.md, entrada Agência como centro do produto; docs/handoffs/agencias-vagas-transicao-dezembro-25-11.md. LP e CENTRAL GERAL receberam e responderam ao handoff. Novas funcionalidades são plano, não implementação; histórico preservado.\nAnterior: Handoff enviado 25/11. Rever copy/CTAs por etapa; só anunciar vagas/Pix/referências após prova do produto.\nAtual: LP recebeu o handoff e apontou oferta antiga de seis meses e entrada direta. Rever copy/CTAs sem prometer vagas/Pix/referências antes da prova. Instagram institucional informado por Victor."
+    },
+    {
+      "title": "Dezembro | Agências",
+      "sheetId": 2026120101,
+      "row": 26,
+      "col": 7,
+      "old": {
+        "userEnteredValue": {
+          "stringValue": "Testes por mudança, sem repetição vazia. Backup/aplicação/publicação/ativação exigem autorização própria; nada automático."
+        },
+        "userEnteredFormat": {
+          "backgroundColor": {
+            "red": 1,
+            "green": 1,
+            "blue": 1
+          },
+          "verticalAlignment": "TOP",
+          "wrapStrategy": "WRAP",
+          "textFormat": {
+            "foregroundColor": {
+              "red": 0.078431375,
+              "green": 0.11764706,
+              "blue": 0.14901961
+            },
+            "fontFamily": "Arial",
+            "fontSize": 10,
+            "foregroundColorStyle": {
+              "rgbColor": {
+                "red": 0.078431375,
+                "green": 0.11764706,
+                "blue": 0.14901961
+              }
+            }
+          },
+          "backgroundColorStyle": {
+            "rgbColor": {
+              "red": 1,
+              "green": 1,
+              "blue": 1
+            }
+          }
+        },
+        "note": "\n\nFonte: Victor, CENTRAL NOVEMBRO, 25/11/2026; docs/decisoes.md (decisão 25/11); docs/handoffs/agencias-vagas-transicao-dezembro-25-11.md. Calendário elaborado pela Central. Janelas/esforços são estimativas iniciais sujeitas a mapeamento, revisão, acessos e decisões; não promessa de entrega ou ativação. Pendências de novembro preservadas por ID. Sem implementação/publicação por este plano."
+      },
+      "value": "Inclui N26-05/08: aceite operacional legítimo; N26-19: regressão de isolamento. Preparar pacote integrado antes da ativação; aplicação/publicação/produção dependem de autorização própria.",
+      "note": "\n\nFonte: Victor, CENTRAL NOVEMBRO, 25/11/2026; docs/decisoes.md (decisão 25/11); docs/handoffs/agencias-vagas-transicao-dezembro-25-11.md. Calendário elaborado pela Central. Janelas/esforços são estimativas iniciais sujeitas a mapeamento, revisão, acessos e decisões; não promessa de entrega ou ativação. Pendências de novembro preservadas por ID. Sem implementação/publicação por este plano.\n\n25/11/2026 — Central, planejamento autorizado por Victor a partir de 26/11. Fonte: docs/decisoes.md, entrada Agência como centro do produto; docs/handoffs/agencias-vagas-transicao-dezembro-25-11.md. LP e CENTRAL GERAL receberam e responderam ao handoff. Novas funcionalidades são plano, não implementação; histórico preservado.\nAnterior: Testes por mudança, sem repetição vazia. Backup/aplicação/publicação/ativação exigem autorização própria; nada automático.\nAtual: Inclui N26-05/08: aceite operacional legítimo; N26-19: regressão de isolamento. Preparar pacote integrado antes da ativação; aplicação/publicação/produção dependem de autorização própria."
+    },
+    {
+      "title": "Dezembro | Agências",
+      "sheetId": 2026120101,
+      "row": 34,
+      "col": 1,
+      "old": {},
+      "value": "Pendências de novembro e destino no calendário",
+      "note": "\n\n25/11/2026 — Central, planejamento autorizado por Victor a partir de 26/11. Fonte: docs/decisoes.md, entrada Agência como centro do produto; docs/handoffs/agencias-vagas-transicao-dezembro-25-11.md. LP e CENTRAL GERAL receberam e responderam ao handoff. Novas funcionalidades são plano, não implementação; histórico preservado.\nAnterior: \nAtual: Pendências de novembro e destino no calendário"
+    },
+    {
+      "title": "Dezembro | Agências",
+      "sheetId": 2026120101,
+      "row": 35,
+      "col": 1,
+      "old": {},
+      "value": "N26-10 e N26-16 seguem em AG-09 e AG-02/07. N26-14, capacidade e gargalos do gestor, segue em DEC-20. Preservar provas existentes.",
+      "note": "\n\n25/11/2026 — Central, planejamento autorizado por Victor a partir de 26/11. Fonte: docs/decisoes.md, entrada Agência como centro do produto; docs/handoffs/agencias-vagas-transicao-dezembro-25-11.md. LP e CENTRAL GERAL receberam e responderam ao handoff. Novas funcionalidades são plano, não implementação; histórico preservado.\nAnterior: \nAtual: N26-10 e N26-16 seguem em AG-09 e AG-02/07. N26-14, capacidade e gargalos do gestor, segue em DEC-20. Preservar provas existentes."
+    },
+    {
+      "title": "Dezembro | Agências",
+      "sheetId": 2026120101,
+      "row": 36,
+      "col": 1,
+      "old": {},
+      "value": "N26-05/08, aceite operacional do piloto, e N26-19, regressão entre negócios, seguem em REG-01. Leitura QA relatada por Cauã não encerra esses aceites.",
+      "note": "\n\n25/11/2026 — Central, planejamento autorizado por Victor a partir de 26/11. Fonte: docs/decisoes.md, entrada Agência como centro do produto; docs/handoffs/agencias-vagas-transicao-dezembro-25-11.md. LP e CENTRAL GERAL receberam e responderam ao handoff. Novas funcionalidades são plano, não implementação; histórico preservado.\nAnterior: \nAtual: N26-05/08, aceite operacional do piloto, e N26-19, regressão entre negócios, seguem em REG-01. Leitura QA relatada por Cauã não encerra esses aceites."
+    },
+    {
+      "title": "Dezembro | Agências",
+      "sheetId": 2026120101,
+      "row": 37,
+      "col": 1,
+      "old": {},
+      "value": "N26-13, agenda e avisos, será recortado em AG-08: identificar eventos e responsável; implementar somente se necessário ao fluxo aprovado. Envios automáticos ficam fora.",
+      "note": "\n\n25/11/2026 — Central, planejamento autorizado por Victor a partir de 26/11. Fonte: docs/decisoes.md, entrada Agência como centro do produto; docs/handoffs/agencias-vagas-transicao-dezembro-25-11.md. LP e CENTRAL GERAL receberam e responderam ao handoff. Novas funcionalidades são plano, não implementação; histórico preservado.\nAnterior: \nAtual: N26-13, agenda e avisos, será recortado em AG-08: identificar eventos e responsável; implementar somente se necessário ao fluxo aprovado. Envios automáticos ficam fora."
+    },
+    {
+      "title": "Dezembro | Agências",
+      "sheetId": 2026120101,
+      "row": 38,
+      "col": 1,
+      "old": {},
+      "value": "N26-18, CRM, e evolução paga de N26-11 ficam adiados. Preservar envio/revisão N26-03, cadastro N26-06 e conexão N26-07; sem repetir provas encerradas.",
+      "note": "\n\n25/11/2026 — Central, planejamento autorizado por Victor a partir de 26/11. Fonte: docs/decisoes.md, entrada Agência como centro do produto; docs/handoffs/agencias-vagas-transicao-dezembro-25-11.md. LP e CENTRAL GERAL receberam e responderam ao handoff. Novas funcionalidades são plano, não implementação; histórico preservado.\nAnterior: \nAtual: N26-18, CRM, e evolução paga de N26-11 ficam adiados. Preservar envio/revisão N26-03, cadastro N26-06 e conexão N26-07; sem repetir provas encerradas."
+    },
+    {
+      "title": "Dezembro | Agências",
+      "sheetId": 2026120101,
+      "row": 39,
+      "col": 1,
+      "old": {},
+      "value": "Em 26/11: AG-01 fecha regras restantes; AG-02/03 preparam prévia e alinhamento da LP. Fiscal, App Review e Google seguem com seus donos, sem bloquear o restante.",
+      "note": "\n\n25/11/2026 — Central, planejamento autorizado por Victor a partir de 26/11. Fonte: docs/decisoes.md, entrada Agência como centro do produto; docs/handoffs/agencias-vagas-transicao-dezembro-25-11.md. LP e CENTRAL GERAL receberam e responderam ao handoff. Novas funcionalidades são plano, não implementação; histórico preservado.\nAnterior: \nAtual: Em 26/11: AG-01 fecha regras restantes; AG-02/03 preparam prévia e alinhamento da LP. Fiscal, App Review e Google seguem com seus donos, sem bloquear o restante."
+    },
+    {
+      "title": "Dezembro | Agências",
+      "sheetId": 2026120101,
+      "row": 40,
+      "col": 1,
+      "old": {},
+      "value": "Retornos recebidos da LP e da Central Geral: atenção a contrato antigo, Pix mensal e promessa de recursos. Perfil institucional indicado: instagram.com/v2g.midia.",
+      "note": "\n\n25/11/2026 — Central, planejamento autorizado por Victor a partir de 26/11. Fonte: docs/decisoes.md, entrada Agência como centro do produto; docs/handoffs/agencias-vagas-transicao-dezembro-25-11.md. LP e CENTRAL GERAL receberam e responderam ao handoff. Novas funcionalidades são plano, não implementação; histórico preservado.\nAnterior: \nAtual: Retornos recebidos da LP e da Central Geral: atenção a contrato antigo, Pix mensal e promessa de recursos. Perfil institucional indicado: instagram.com/v2g.midia."
+    }
+  ],
+  "checked": 21,
+  "failures": [],
+  "badStates": [],
+  "rows": [
+    [
+      "AG-01 · P0",
+      "Fechar regras de vagas e transição",
+      "Planejado",
+      "Central + Victor",
+      "26/11 · 0,5–1 dia",
+      "Uma vaga = uma conta; troca no período pago sem simultaneidade, perda de histórico ou acesso cruzado.",
+      "Aprovadas por Victor as duas regras. Definir redução, ciclo comum, antecipados e congelamento antes do código."
+    ],
+    [
+      "AG-02 · P0",
+      "Revisar prévia da agência",
+      "Planejado",
+      "UI/UX + Central + Victor",
+      "26–27/11 · 1–2 dias",
+      "Carteira, vagas, período, números e pendências claros; detalhe do anunciante e retorno funcionais na prévia.",
+      "Reaproveitar identidade e telas existentes. Aprovar prévia antes da implementação; agência sem briefing próprio."
+    ],
+    [
+      "AG-03 · P0",
+      "Alinhar LP, formulário e contratação",
+      "Planejado",
+      "Chat Analisar LP + Central",
+      "26–27/11 · 1–2 dias",
+      "Oferta para agência, origem preservada, formulário antes do WhatsApp e acesso no domínio oficial.",
+      "LP recebeu o handoff e apontou oferta antiga de seis meses e entrada direta. Rever copy/CTAs sem prometer vagas/Pix/referências antes da prova. Instagram institucional informado por Victor."
+    ],
+    [
+      "AG-04 · P0",
+      "Preparar modelo de vagas e ocupações",
+      "Planejado",
+      "Central · WebApp/backend",
+      "27–30/11 · 2 dias",
+      "Capacidade separada de cadastro e ocupação; troca auditável; idempotência e isolamento testados localmente.",
+      "Reaproveitar unidades pagas e vínculos exatos. Preservar contratos/dados; esquema somente revisável, sem aplicar."
+    ],
+    [
+      "AG-05 · P0",
+      "Mensal com Pix e cartão",
+      "Planejado",
+      "Central · comercial + LP",
+      "30/11–02/12 · 2 dias",
+      "Ambos aparecem no mensal; renovação, falha, cancelamento e confirmação testados sem cobrança real.",
+      "Confirmar versão vista por Matheus. Pix mensal não é Pix Automático; regras de vagas/ciclo do AG-01."
+    ],
+    [
+      "AG-06 · P0",
+      "Contrato sem mínimo e calendário",
+      "Planejado",
+      "Central + chat de contratos + Victor",
+      "01–03/12 · 2 dias + revisão",
+      "Oferta, contrato, pagamento e cancelamento coerentes; versões aceitas e direitos pagos preservados.",
+      "Substituir mínimo antigo só na nova oferta. Devolução de antecipados e rito fiscal precisam de validação."
+    ],
+    [
+      "AG-07 · P0",
+      "Implementar carteira e capacidade da agência",
+      "Planejado",
+      "Central + UI/UX",
+      "01–04/12 · 3–4 dias",
+      "Carteira exibe vagas ocupadas/disponíveis e pendências; agência só abre contas autorizadas; período governa números.",
+      "Após AG-02/04. Testar local e QA por bloco autorizado; nenhuma ampliação automática de permissões."
+    ],
+    [
+      "N26-20 · P0",
+      "Fechar novembro por evidência",
+      "Planejado",
+      "Central + Victor",
+      "30/11 · 0,5–1 dia",
+      "Entregas encerradas com prova e ambiente; restantes ligadas a este calendário com dono e dependência.",
+      "Preservar IDs/notas de novembro. Não encerrar comercial, Google ou App Review só por pacote local."
+    ],
+    [
+      "N26-17 · P0",
+      "Concluir procedimento fiscal V2G",
+      "Bloqueado",
+      "Victor + Gabriel/contabilidade V2G",
+      "26/11–03/12 · espera externa",
+      "Emissor, dados fiscais e rito de emissão/restituição confirmados pela contabilidade correta.",
+      "Acesso/fonte da V2G pendentes; não usar orientação da Piligrin como confirmação da V2G. Sem mudança de CNPJ."
+    ],
+    [
+      "N26-12 · P0",
+      "App Review e homologação de agência",
+      "Em andamento",
+      "Cauã + chat Supergestor Cauã",
+      "26/11 em diante · prazo externo",
+      "Credencial efetiva explicada, agência/anunciante de homologação e vídeos revisados; submissão só após aprovação.",
+      "100% no chat dedicado. QA do Dúú relatada por Cauã; não usar dados reais do cliente para acesso do revisor."
+    ],
+    [
+      "GOO-01 · P0",
+      "Conferir Google real e ligação à Mesa",
+      "Bloqueado",
+      "Chat automações Meta e Google",
+      "26/11–04/12 · após acesso",
+      "Customer autorizado por ID, período/moeda/fuso/conversões conferidos com Google; isolamento e fonte documentados.",
+      "Fleetlink primeira candidata se houver acesso. Reaproveitar coletor; a Central não implementa outra frente."
+    ],
+    [
+      "N26-04 · P1",
+      "Concluir prova do resumo manual QA",
+      "Bloqueado",
+      "Central + Victor",
+      "26–30/11 · após sessão/atribuição",
+      "Resumo do mesmo anunciante/conta/período revisado por sessão legítima; copiar não equivale a entregar.",
+      "Operador da Central sem Dúú atribuído. Relato de leitura do Cauã não prova resumo mensal; não reatribuir sem decisão."
+    ],
+    [
+      "REL-01 · P1",
+      "Integrar relatórios Meta e Google",
+      "Planejado",
+      "Chat automações Meta e Google",
+      "07–11/12 · reestimar após prova",
+      "Semana/mês com comparação, fonte/coleta, ausentes e persistência sem duplicação; revisão manual pela agência.",
+      "30 testes locais existentes; faltam coleta real e integração. Sem envio automático; depende de GOO-01 e prova Meta."
+    ],
+    [
+      "AG-08 · P1",
+      "Cadastrar carteira em lote e conectar",
+      "Planejado",
+      "Central + UI/UX + backend",
+      "07–09/12 · 2–3 dias",
+      "Cadastro mínimo em lote; seleção explícita dos ativos, briefing progressivo e erros recuperáveis por cliente.",
+      "Após vagas e prévia. Cadastro/importação não cria cobrança nem inicia anúncios; não inferir identidade por nome."
+    ],
+    [
+      "AG-09 · P1",
+      "Referências Jev na visão da agência",
+      "Planejado",
+      "Central · referências + UI/UX",
+      "07–11/12 · 3 dias",
+      "Anúncios/páginas por nicho com fonte/data, pertinência e contexto do cliente; revisão e materiais preservados.",
+      "Reusar pesquisa QA e deduplicação. 80% é pertinência, não resultado comercial; não copiar mídia de terceiros."
+    ],
+    [
+      "AG-10 · P2",
+      "Preparar direção e prompt copiável",
+      "Planejado",
+      "Central · referências + UI/UX",
+      "10–11/12 · 1 dia",
+      "Agência copia proposta baseada em contexto/material próprio e fontes; texto não inventa resultados ou provas.",
+      "Após AG-09; mostrar antes de liberar. Geração paga adiada e envio de materiais a IA exige escopo próprio."
+    ],
+    [
+      "N26-01 · P0",
+      "Primeira contratação válida da nova oferta",
+      "Bloqueado",
+      "Victor + Matheus + Central",
+      "14–18/12 · condicionado ao comprador",
+      "Cadastro → contrato → pagamento válido → e-mails recebidos → agência na vaga/conta correta, sem duplicação.",
+      "Prova pendente de novembro. Matheus cria conta; Brotherhood candidata, Versan preservada. Fiscal/termos e ativação separada."
+    ],
+    [
+      "N26-09/15 · P1",
+      "Trazer clientes atuais por lotes",
+      "Planejado",
+      "Central + Victor + agências",
+      "14–18/12 · após aceite",
+      "Cada anunciante tem vínculo, cobertura/período, ativo e responsável; histórico e números isolados.",
+      "Nota após prova; conciliar Versan e pagamentos existentes. Outros lotes só autorizados; FamFire segue adiada."
+    ],
+    [
+      "ALR-01 · P2",
+      "Alertas internos com fonte comprovada",
+      "Planejado",
+      "Chat automações Meta e Google",
+      "21–23/12 · após leituras estáveis",
+      "Falha/incompletude/interrupção com origem e sem causa presumida; prevenção de duplicatas.",
+      "Saldo só com fonte real; definir 100% de recargas. Destinatário/canal/envio dependem de Victor."
+    ],
+    [
+      "REG-01 · P0",
+      "Revisão integrada e pacote de liberação",
+      "Planejado",
+      "Central + donos das frentes + Victor",
+      "21–23/12 · 2 dias + dependências",
+      "LP → agência → vagas → conta → relatório; troca, cancelamento e isolamento testados; evidências por ambiente.",
+      "Inclui N26-05/08: aceite operacional legítimo; N26-19: regressão de isolamento. Preparar pacote integrado antes da ativação; aplicação/publicação/produção dependem de autorização própria."
+    ],
+    [
+      "DEC-20 · P1",
+      "Fechar dezembro e capacidade de janeiro",
+      "Planejado",
+      "Central + Victor",
+      "28–30/12 · 1 dia",
+      "Comparar plano com provas; registrar gargalos, capacidade real, entradas/receita verificadas e próximo mês.",
+      "Metas quantitativas dependem de Victor; não inventar clientes, receita ou prazo de aprovação Meta."
+    ]
+  ],
+  "table": {
+    "tableId": "280482828",
+    "name": "PlanoDezembro2026",
+    "range": {
+      "sheetId": 2026120101,
+      "startRowIndex": 5,
+      "endRowIndex": 27,
+      "startColumnIndex": 0,
+      "endColumnIndex": 7
+    },
+    "rowsProperties": {
+      "headerColorStyle": {
+        "rgbColor": {
+          "red": 0.019607844,
+          "green": 0.07058824,
+          "blue": 0.14509805
+        }
+      },
+      "firstBandColorStyle": {
+        "rgbColor": {
+          "red": 1,
+          "green": 1,
+          "blue": 1
+        }
+      },
+      "secondBandColorStyle": {
+        "rgbColor": {
+          "red": 0.95686275,
+          "green": 0.96862745,
+          "blue": 0.9764706
+        }
+      }
+    },
+    "columnProperties": [
+      {
+        "columnName": "ID / prioridade",
+        "columnType": "TEXT"
+      },
+      {
+        "columnIndex": 1,
+        "columnName": "Entrega",
+        "columnType": "TEXT"
+      },
+      {
+        "columnIndex": 2,
+        "columnName": "Estado",
+        "columnType": "DROPDOWN",
+        "dataValidationRule": {
+          "condition": {
+            "type": "ONE_OF_LIST",
+            "values": [
+              {
+                "userEnteredValue": "Planejado"
+              },
+              {
+                "userEnteredValue": "Em andamento"
+              },
+              {
+                "userEnteredValue": "Bloqueado"
+              },
+              {
+                "userEnteredValue": "Local"
+              },
+              {
+                "userEnteredValue": "QA"
+              },
+              {
+                "userEnteredValue": "Produção"
+              }
+            ]
+          }
+        }
+      },
+      {
+        "columnIndex": 3,
+        "columnName": "Responsável",
+        "columnType": "TEXT"
+      },
+      {
+        "columnIndex": 4,
+        "columnName": "Janela-alvo / esforço",
+        "columnType": "TEXT"
+      },
+      {
+        "columnIndex": 5,
+        "columnName": "Prova para concluir",
+        "columnType": "TEXT"
+      },
+      {
+        "columnIndex": 6,
+        "columnName": "Dependência / próxima ação",
+        "columnType": "TEXT"
+      }
+    ]
+  }
+}

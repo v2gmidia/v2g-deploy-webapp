@@ -1,0 +1,110 @@
+{
+  "date": "2026-11-25",
+  "environment": "local candidate for QA review only",
+  "baselineDeployment": "dpl_5uueD43HupvVzvjkCgT8hTXorC64",
+  "baselineFiles": 695,
+  "project": "prj_1IAiggJ2vbiT2h4kmbTW3UZIAStn",
+  "published": false,
+  "migrations": [],
+  "chargesEnabled": false,
+  "sendsEnabled": false,
+  "productionModified": false,
+  "testsPassed": 16,
+  "typecheck": "passed",
+  "build": "passed: next build --webpack; standard turbopack rejected external node_modules junction",
+  "browserProof": {
+    "fixtureOnly": true,
+    "desktop": true,
+    "mobileWidth": 390,
+    "horizontalOverflow": false,
+    "copySucceeded": true,
+    "editInvalidatesConfirmation": true
+  },
+  "runtimeProof": {
+    "preview404InProductionBuild": true,
+    "unauthenticatedManagerRedirect": true
+  },
+  "realOperatorQaProof": false,
+  "realAgencyDeliveryProof": false,
+  "persistence": "temporary browser state only; no saved report",
+  "files": [
+    {
+      "path": "app/(protected)/gestor/page.tsx",
+      "baseSha1": "f770e938eac50103f009b038633b0982800324f3",
+      "sha256": "cd23273fa5851d2d9e4efaca77799ad4e5a727f7898feac261a8d7fd34c0d697",
+      "bytes": 25143
+    },
+    {
+      "path": "components/gestor/leitura/LeituraDaConta.tsx",
+      "baseSha1": "e198e8b681d6194de971944c0a261ee468437fe6",
+      "sha256": "51705bba4ef16a4cab178081b1eb52b596c4f76aee5c1652aec8cd1f455e07c0",
+      "bytes": 2052
+    },
+    {
+      "path": "components/gestor/leitura/RotinaDoGestor.tsx",
+      "baseSha1": null,
+      "sha256": "afe15a73c1ef3f590a9151ca3690ff7f43a03d6c8ad81c711a62e88f4dec693c",
+      "bytes": 1422
+    },
+    {
+      "path": "components/gestor/leitura/ResumoMensal.tsx",
+      "baseSha1": null,
+      "sha256": "206d8624c5e42ba127cd5eae00f6d511101786932372d0d8483a424e2973e866",
+      "bytes": 3593
+    },
+    {
+      "path": "components/gestor/leitura/RotinaResumo.module.css",
+      "baseSha1": null,
+      "sha256": "78915fa24d62e4697ecc5e0afd69d8d67578a8c48bbbd9abfb1d61b7d1f394ed",
+      "bytes": 2358
+    },
+    {
+      "path": "lib/gestor/rotina-resumo-qa.ts",
+      "baseSha1": null,
+      "sha256": "2984f6e38c708bb04c2f6744b32ed61b1d495ba28d5fc898f71d5bcda173db87",
+      "bytes": 628
+    },
+    {
+      "path": "lib/gestor/resumo-mensal.ts",
+      "baseSha1": null,
+      "sha256": "db7c45ea58524418738a8a5cf9aeab507cfdc86091da0055dd4b570129ea0ce7",
+      "bytes": 4924
+    },
+    {
+      "path": "app/exemplo-rotina-resumo/page.tsx",
+      "baseSha1": null,
+      "sha256": "9dbc60b225c446953db3d412df2df818c1170567fbae973354fb16e17a6d8075",
+      "bytes": 383
+    },
+    {
+      "path": "app/_rotina-resumo/Previa.tsx",
+      "baseSha1": null,
+      "sha256": "32ee828470d250bd5c82205665c0ee334fca613a4dec83a1878ff81e07593ab9",
+      "bytes": 1501
+    },
+    {
+      "path": "scripts/conferir-rotina-resumo.mjs",
+      "baseSha1": null,
+      "sha256": "c16a87db70ca39c965cfcba3d08abe9c715f6b44e38d0dd651304bedad318c34",
+      "bytes": 7709
+    },
+    {
+      "path": "scripts/conferir-previa-rotina-fechada.mjs",
+      "baseSha1": null,
+      "sha256": "8f444c68adac41064e94a8fe3537eb72183d73c059b6dab7a6531a7e4c5c5422",
+      "bytes": 1329
+    },
+    {
+      "path": "scripts/abrir-previa-rotina-local.mjs",
+      "baseSha1": null,
+      "sha256": "b88a3648019a9a414fa6a4b25b6f6ce0ba3153df7d459d5461ac049daf216f03",
+      "bytes": 650
+    },
+    {
+      "path": "scripts/test-utils/ts-isolado.mjs",
+      "baseSha1": null,
+      "sha256": "6531785f0c358a7b2e3a27b4a2a25aec57e33e13d6fa1a11f0cf1bbf259f5971",
+      "bytes": 1852
+    }
+  ]
+}

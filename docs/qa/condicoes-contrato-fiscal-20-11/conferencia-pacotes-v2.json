@@ -1,0 +1,182 @@
+{
+  "REVISAO-v2.pdf": {
+    "sha256": "eaf1a5d9ba3cb3590748cbdcd344b122f81ee12997fa2627e1df3662dbb59b5a",
+    "pages": [
+      {
+        "page": 1,
+        "characters": 2870,
+        "first": "V2G | Condições, contrato e procedimento ",
+        "last": "contratual."
+      },
+      {
+        "page": 2,
+        "characters": 3129,
+        "first": "Três decisões aprovadas por Victor ",
+        "last": "próprios."
+      },
+      {
+        "page": 3,
+        "characters": 3101,
+        "first": "Contrato de gestão de anúncios para agência parceira ",
+        "last": "otimizações no escopo contratado."
+      },
+      {
+        "page": 4,
+        "characters": 3425,
+        "first": "A agência fornecerá marcas, peças, fotos e direitos de uso ou obterá esses materiais de seu cliente. ",
+        "last": "presunção."
+      },
+      {
+        "page": 5,
+        "characters": 3106,
+        "first": "A data de início e o primeiro vencimento serão iguais e acordados no quadro-resumo e na cobrança; ",
+        "last": "por prazo indeterminado, sem novo mínimo automático; o encerramento ocorrerá ao final do ciclo"
+      },
+      {
+        "page": 6,
+        "characters": 3597,
+        "first": "pago, sem cobrança de ciclos futuros, observados aviso e direitos aplicáveis definidos na versão final. ",
+        "last": "exclusividade nem garantia de originalidade de material assistido por IA sem ajuste específico."
+      },
+      {
+        "page": 7,
+        "characters": 2914,
+        "first": "Dados, sigilo e responsabilidade ",
+        "last": "coletar assinatura desta versão com colchetes."
+      },
+      {
+        "page": 8,
+        "characters": 3070,
+        "first": "Procedimento fiscal assistido ",
+        "last": "recebida ou prestação."
+      },
+      {
+        "page": 9,
+        "characters": 3470,
+        "first": "3.​ Montar a ficha fiscal mensal. Registro privado com tomador, pedido/unidades, competência e ",
+        "last": "prazo histórico."
+      },
+      {
+        "page": 10,
+        "characters": 2359,
+        "first": "●​ Troca de anunciante. Conferir anexo/aditivo e prestação; não mudar tomador ou reemitir por ",
+        "last": "●​ Asaas, emissão de NFS-e e eventos fiscais, consultados em 20/11/2026."
+      },
+      {
+        "page": 11,
+        "characters": 3247,
+        "first": "Evidências e compatibilidade da revisão ",
+        "last": "controles false, consulta real de operador vazia; produção e banco preservados."
+      },
+      {
+        "page": 12,
+        "characters": 3003,
+        "first": "Divergências tratadas no rascunho ",
+        "last": "cobrança, assinatura ou nota. Testes anteriores não repetidos: código inalterado."
+      }
+    ],
+    "pageBounds": "OK",
+    "renderedPages": [
+      1,
+      3,
+      6,
+      8,
+      12
+    ]
+  },
+  "PACOTE-JURIDICO-v2.pdf": {
+    "sha256": "794899dec523ba386eeaf376f5e91d6720807dab09f89fb9d0f4ba37a211bc35",
+    "pages": [
+      {
+        "page": 1,
+        "characters": 2959,
+        "first": "Revisão jurídica da contratação de agências ",
+        "last": "automático. Separar revisão interna, aprovação da agência e confirmação da publicação."
+      },
+      {
+        "page": 2,
+        "characters": 2036,
+        "first": "●​ J5. Encargos e continuidade. Concluir encargos por atraso, prazo de regularização, suspensão ",
+        "last": "fechamento."
+      },
+      {
+        "page": 3,
+        "characters": 3101,
+        "first": "Contrato de gestão de anúncios para agência parceira ",
+        "last": "otimizações no escopo contratado."
+      },
+      {
+        "page": 4,
+        "characters": 3323,
+        "first": "A agência fornecerá marcas, peças, fotos e direitos de uso ou obterá esses materiais de seu cliente. ",
+        "last": "próximos vencimentos. O cadastro de assinatura no Asaas não comprova o pagamento de uma"
+      },
+      {
+        "page": 5,
+        "characters": 2980,
+        "first": "mensalidade. Uma nova unidade não reinicia o prazo ou a cobrança de unidade anterior por ",
+        "last": "suspensão automática sem regra aceita.]"
+      },
+      {
+        "page": 6,
+        "characters": 3432,
+        "first": "Permanência, continuidade e saída ",
+        "last": "contratação direta aos anunciantes identificados, sem autorização prévia da agência. Contato"
+      },
+      {
+        "page": 7,
+        "characters": 3307,
+        "first": "operacional, exceções preexistentes, duração após o término e consequências de descumprimento ",
+        "last": "coletar assinatura desta versão com colchetes."
+      }
+    ],
+    "pageBounds": "OK",
+    "renderedPages": [
+      1,
+      3,
+      6,
+      7
+    ]
+  },
+  "PACOTE-CONTABILIZEI-v2.pdf": {
+    "sha256": "a3b0fdd526ac5f10b17421d2a1b7c8e3f9e8e72d0ff49ae06bd17dd01687ffe7",
+    "pages": [
+      {
+        "page": 1,
+        "characters": 2785,
+        "first": "Revisão fiscal da operação de gestão de ",
+        "last": "anterior à prestação. Informar vencimentos/prazos da obrigação e regra de arredondamento."
+      },
+      {
+        "page": 2,
+        "characters": 3286,
+        "first": "Confirmar se pode agregar unidades da mesma agência e como identificá-las sem duplicar ",
+        "last": "apenas na aprovação comercial de Victor."
+      },
+      {
+        "page": 3,
+        "characters": 2959,
+        "first": "Procedimento fiscal assistido ",
+        "last": "confirmado; registrar o período efetivamente prestado. Não usar somente a data de pagamento"
+      },
+      {
+        "page": 4,
+        "characters": 3383,
+        "first": "como competência. Uma assinatura recorrente criada sem pagamento não comprova receita ",
+        "last": "caso concreto."
+      },
+      {
+        "page": 5,
+        "characters": 2544,
+        "first": "●​ Cancelamento fiscal pendente/negado. Guardar solicitação e decisão do emissor. Encerrar ",
+        "last": "●​ Asaas, emissão de NFS-e e eventos fiscais, consultados em 20/11/2026."
+      }
+    ],
+    "pageBounds": "OK",
+    "renderedPages": [
+      1,
+      3,
+      5
+    ]
+  }
+}

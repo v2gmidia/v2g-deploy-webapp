@@ -5,7 +5,7 @@ import { lerDocumentoContratante } from "@/lib/contratacao/documento-contratante
 import { revalidatePath } from "next/cache";
 import { sugerirHorarios } from "@/lib/agenda/horarios";
 import { avaliarHorario, podeRemarcar, type IntervaloOcupado } from "@/lib/agenda/regras";
-import { calendarioDaReservaAindaConfigurado, horarioConfirmadoGoogle, selecionarReservaExterna,
+import { calendarioDaReservaAindaConfigurado, confirmarEventoDaReserva, horarioConfirmadoGoogle, selecionarReservaExterna,
   type VinculoEsperado } from "@/lib/agenda/conciliacao";
 import { descricaoDaReuniao } from "@/lib/agenda/descricao-reuniao";
 import { CriacaoGoogleRecusada } from "@/lib/agenda/falhas-criacao";
@@ -19,10 +19,12 @@ import { createClient } from "@/lib/supabase/server";
 import { createAdminClient } from "@/lib/supabase/admin";
 
 type Reserva = {
-  id: string; business_id: string; calendar_id: string; google_event_id: string | null;
+  id: string; business_id: string; order_id: string; calendar_id: string; google_event_id: string | null;
   google_etag: string | null; google_event_url: string | null;
   starts_at: string; ends_at: string; status: "pending" | "confirmed";
 };
+type ReservaConciliada = Reserva & { origem?: "propria" | "externa" };
+const COLUNAS_RESERVA = "id, business_id, order_id, calendar_id, google_event_id, google_etag, google_event_url, starts_at, ends_at, status";
 
 export type EstadoAgenda =
   | { status: "legado" }
@@ -58,12 +60,11 @@ async function contexto(businessIdEsperado: string): Promise<{
     .order("created_at", { ascending: false }).order("id", { ascending: false })
     .range(inicio, fim));
   if (!mesmoDocumento) return null;
-  const porNegocio = new Map<string, VinculoEsperado>();
+  const vinculosExternos: VinculoEsperado[] = [];
   for (const item of mesmoDocumento) {
-    if (!item.business_id || porNegocio.has(item.business_id)
-      || item.buyer_email?.trim().toLowerCase() !== email
+    if (!item.business_id || item.buyer_email?.trim().toLowerCase() !== email
       || (item.buyer_profile_id && item.buyer_profile_id !== user.id)) continue;
-    porNegocio.set(item.business_id, { businessId: item.business_id, orderId: item.id,
+    vinculosExternos.push({ businessId: item.business_id, orderId: item.id,
       paymentStatus: item.status, emailVerificado: email, cnpj: item.cnpj });
   }
   const { data: negocio, error: erroNegocio } = await supabase.from("businesses")
@@ -74,20 +75,20 @@ async function contexto(businessIdEsperado: string): Promise<{
     email, nome: pedido.buyer_name?.trim() || ativo.negocio.name,
     descricao: descricaoDaReuniao(negocio.onboarding, pedido.cnpj),
     onboardingConcluido: estadoDaConclusao(negocio).concluido,
-    vinculosExternos: [...porNegocio.values()] };
+    vinculosExternos };
 }
 
 async function reservaAtiva(businessId: string): Promise<Reserva | null> {
   const admin = createAdminClient();
   const { data, error } = await admin.from("onboarding_meetings")
-    .select("id, business_id, calendar_id, google_event_id, google_etag, google_event_url, starts_at, ends_at, status")
+    .select(COLUNAS_RESERVA)
     .eq("business_id", businessId).in("status", ["pending", "confirmed"])
     .order("created_at", { ascending: false }).limit(1).maybeSingle();
   if (error) throw new Error("falha_leitura_reserva");
   return data as Reserva | null;
 }
 
-async function conciliarReservaAtiva(reserva: Reserva): Promise<Reserva | null> {
+async function conciliarReservaAtiva(reserva: Reserva, candidatos: VinculoEsperado[]): Promise<ReservaConciliada | null> {
   // Um evento criado em outro calendário não pode ser considerado ausente
   // apenas porque a configuração atual aponta para uma agenda diferente.
   // Falhar fechado preserva a reserva única até a equipe revisar a troca.
@@ -97,21 +98,21 @@ async function conciliarReservaAtiva(reserva: Reserva): Promise<Reserva | null> 
   const evento = await lerEventoGoogle(reserva.google_event_id);
   const admin = createAdminClient();
   if (evento?.status === "confirmed") {
-    const horario = horarioConfirmadoGoogle(evento.inicio, evento.fim);
-    if (evento.businessId !== reserva.business_id || !evento.etag || !horario)
-      throw new Error("evento_google_exige_revisao");
-    if (reserva.status === "confirmed" && reserva.google_etag === evento.etag
+    const horario = confirmarEventoDaReserva(evento, { calendarId: reserva.calendar_id, eventId: reserva.google_event_id,
+      businessId: reserva.business_id, orderId: reserva.order_id, status: reserva.status }, candidatos);
+    if (!horario) throw new Error("evento_google_exige_revisao");
+    if (reserva.status === "confirmed" && reserva.google_etag === horario.etag
       && Date.parse(reserva.starts_at) === Date.parse(horario.inicio)
-      && Date.parse(reserva.ends_at) === Date.parse(horario.fim)) return reserva;
-    const { data, error } = await admin.from("onboarding_meetings")
-      .update({ status: "confirmed", google_etag: evento.etag, google_event_url: evento.htmlLink,
+      && Date.parse(reserva.ends_at) === Date.parse(horario.fim)) return { ...reserva, origem: horario.origem };
+    const atualizacao = admin.from("onboarding_meetings")
+      .update({ status: "confirmed", google_etag: horario.etag, google_event_url: evento.htmlLink,
         starts_at: horario.inicio, ends_at: horario.fim })
-      .eq("id", reserva.id).eq("business_id", reserva.business_id)
-      .in("status", ["pending", "confirmed"])
-      .select("id, business_id, calendar_id, google_event_id, google_etag, google_event_url, starts_at, ends_at, status")
-      .single();
+      .eq("id", reserva.id).eq("business_id", reserva.business_id).eq("status", reserva.status)
+      .eq("calendar_id", reserva.calendar_id).eq("google_event_id", reserva.google_event_id);
+    const daVersaoLida = reserva.google_etag === null ? atualizacao.is("google_etag", null) : atualizacao.eq("google_etag", reserva.google_etag);
+    const { data, error } = await daVersaoLida.select(COLUNAS_RESERVA).single();
     if (error || !data) throw new Error("falha_confirmacao_reserva");
-    return data as Reserva;
+    return { ...data as Reserva, origem: horario.origem };
   }
   if ((evento === null || evento.status === "cancelled") && reserva.status === "pending") {
     // A escrita no Google pode ter acontecido mesmo sem resposta HTTP. Não libera
@@ -121,7 +122,8 @@ async function conciliarReservaAtiva(reserva: Reserva): Promise<Reserva | null> 
   if (evento === null || evento.status === "cancelled") {
     const { error } = await admin.from("onboarding_meetings")
       .update({ status: "cancelled" })
-      .eq("id", reserva.id).eq("business_id", reserva.business_id);
+      .eq("id", reserva.id).eq("business_id", reserva.business_id).eq("status", "confirmed")
+      .eq("calendar_id", reserva.calendar_id).eq("google_event_id", reserva.google_event_id);
     if (error) throw new Error("falha_cancelamento_reserva");
     return null;
   }
@@ -142,23 +144,30 @@ async function ocupacoesDaAgenda(agora: Date, calendarId: string): Promise<Inter
   return [...google, ...locais.data.map((item) => ({ inicio: new Date(item.starts_at), fim: new Date(item.ends_at) }))];
 }
 
-function estadoDaReserva(reserva: Reserva): EstadoAgenda {
+function estadoDaReserva(reserva: ReservaConciliada): EstadoAgenda {
   if (reserva.status === "pending") return { status: "pendente", inicio: reserva.starts_at };
   const url = reserva.google_event_url;
   const segura = url && /^https:\/\/(?:www\.google\.com|calendar\.google\.com)\/calendar\//.test(url) ? url : null;
   return { status: "confirmada", inicio: reserva.starts_at, fim: reserva.ends_at, url: segura,
-    podeRemarcar: podeRemarcar(new Date(reserva.starts_at), new Date()), gerenciadaNoApp: agendaGoogleConfigurada() };
+    podeRemarcar: podeRemarcar(new Date(reserva.starts_at), new Date()),
+    gerenciadaNoApp: reserva.origem === "propria" && agendaGoogleConfigurada() };
 }
 
-async function importarReservaExterna(ctx: NonNullable<Awaited<ReturnType<typeof contexto>>>, calendarId: string): Promise<Reserva | null> {
+async function importarReservaExterna(ctx: NonNullable<Awaited<ReturnType<typeof contexto>>>, calendarId: string): Promise<ReservaConciliada | null> {
   const agora = new Date();
   const eventos = await listarEventosExternosGoogle(
     new Date(agora.getTime() - 24 * 60 * 60_000),
     new Date(agora.getTime() + 60 * 24 * 60 * 60_000),
   );
-  const selecionada = selecionarReservaExterna(eventos, calendarId, ctx.vinculosExternos);
+  const porNegocio = new Map<string, VinculoEsperado>();
+  for (const vinculo of ctx.vinculosExternos) {
+    if (!porNegocio.has(vinculo.businessId)) porNegocio.set(vinculo.businessId, vinculo);
+  }
+  const selecionada = selecionarReservaExterna(eventos, calendarId, [...porNegocio.values()]);
   if (selecionada.status === "ausente") return null;
   if (selecionada.status === "revisao") throw new Error(`reserva_externa_${selecionada.motivo}`);
+  if (selecionada.businessId !== ctx.businessId || selecionada.orderId !== ctx.orderId)
+    throw new Error("reserva_externa_vinculo_divergente");
   const evento = selecionada.evento;
   const horario = horarioConfirmadoGoogle(evento.inicio, evento.fim);
   if (!evento.etag || !horario) throw new Error("reserva_externa_incompleta");
@@ -168,11 +177,11 @@ async function importarReservaExterna(ctx: NonNullable<Awaited<ReturnType<typeof
       calendar_id: calendarId, google_event_id: evento.id, google_etag: evento.etag,
       google_event_url: evento.htmlLink, starts_at: horario.inicio, ends_at: horario.fim,
       status: "confirmed" })
-    .select("id, business_id, calendar_id, google_event_id, google_etag, google_event_url, starts_at, ends_at, status")
+    .select(COLUNAS_RESERVA)
     .single();
-  if (!error && data) return data as Reserva;
+  if (!error && data) return { ...data as Reserva, origem: "externa" };
   const concorrente = await reservaAtiva(ctx.businessId);
-  if (concorrente) return conciliarReservaAtiva(concorrente);
+  if (concorrente) return conciliarReservaAtiva(concorrente, ctx.vinculosExternos);
   throw new Error("falha_importacao_reserva_externa");
 }
 
@@ -184,7 +193,7 @@ export async function carregarAgendaAction(businessIdEsperado: string): Promise<
   try {
     const existente = await reservaAtiva(ctx.businessId);
     if (existente) {
-      const conciliada = await conciliarReservaAtiva(existente);
+      const conciliada = await conciliarReservaAtiva(existente, ctx.vinculosExternos);
       if (conciliada) return estadoDaReserva(conciliada);
     }
     const externa = await importarReservaExterna(ctx, calendarId);
@@ -214,9 +223,11 @@ export async function reservarHorarioAction(inicio: string, businessIdEsperado: 
   try {
     const anterior = await reservaAtiva(ctx.businessId);
     if (anterior) {
-      const conciliada = await conciliarReservaAtiva(anterior);
+      const conciliada = await conciliarReservaAtiva(anterior, ctx.vinculosExternos);
       if (conciliada) return estadoDaReserva(conciliada);
     }
+    const externa = await importarReservaExterna(ctx, calendarId);
+    if (externa) return estadoDaReserva(externa);
     const ocupacoes = await ocupacoesDaAgenda(agora, calendarId);
     if (!sugerirHorarios(agora, ocupacoes).includes(inicioDate.toISOString())
       || !avaliarHorario({ inicio: inicioDate, agora, duracaoMinutos: 25, ocupacoes }).ok)
@@ -225,11 +236,11 @@ export async function reservarHorarioAction(inicio: string, businessIdEsperado: 
     const { data: pendente, error: erroPendente } = await admin.from("onboarding_meetings")
       .insert({ business_id: ctx.businessId, order_id: ctx.orderId, cnpj: ctx.cnpj, calendar_id: calendarId,
         google_event_id: eventId, starts_at: inicioDate.toISOString(), ends_at: fimDate.toISOString(), status: "pending" })
-      .select("id, business_id, calendar_id, google_event_id, google_etag, google_event_url, starts_at, ends_at, status")
+      .select(COLUNAS_RESERVA)
       .single();
     if (erroPendente || !pendente) {
       const ativa = await reservaAtiva(ctx.businessId);
-      const conciliada = ativa ? await conciliarReservaAtiva(ativa) : null;
+      const conciliada = ativa ? await conciliarReservaAtiva(ativa, ctx.vinculosExternos) : null;
       return conciliada ? estadoDaReserva(conciliada) : { status: "erro", mensagem: "Este horário ou negócio já tem uma reserva ativa. Atualize as opções ou fale com a equipe." };
     }
     try {
@@ -254,7 +265,7 @@ export async function reservarHorarioAction(inicio: string, businessIdEsperado: 
       // Uma resposta incerta pode vir depois de o Google criar o evento.
       // Nesses casos, a reserva permanece pendente até a conciliação.
     }
-    const conciliada = await conciliarReservaAtiva(pendente as Reserva);
+    const conciliada = await conciliarReservaAtiva(pendente as Reserva, ctx.vinculosExternos);
     revalidatePath("/onboarding/concluido");
     return conciliada ? estadoDaReserva(conciliada) :
       { status: "pendente", inicio: pendente.starts_at };
@@ -269,9 +280,10 @@ export async function cancelarReservaAction(businessIdEsperado: string): Promise
   if (!ctx) return { status: "erro", mensagem: "Entre no negócio comprado para cancelar." };
   try {
     const atual = await reservaAtiva(ctx.businessId);
-    const reserva = atual ? await conciliarReservaAtiva(atual) : null;
+    const reserva = atual ? await conciliarReservaAtiva(atual, ctx.vinculosExternos) : null;
     if (!reserva || reserva.status !== "confirmed" || !reserva.google_event_id)
       return carregarAgendaAction(businessIdEsperado);
+    if (reserva.origem !== "propria") return estadoDaReserva(reserva);
     // Cancelar aqui libera uma nova reserva; portanto é remarcação e respeita
     // o prazo de 25 minutos. Aviso de ausência continua pelo atendimento.
     if (!podeRemarcar(new Date(reserva.starts_at), new Date()))

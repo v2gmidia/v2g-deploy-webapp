@@ -5,6 +5,7 @@ import { createAdminClient } from "@/lib/supabase/admin";
 import { cnpjsDoComprador, type PedidoParaIdentificarNegocio } from "@/lib/multiconta/identificacao";
 import { lerTodasPaginas } from "@/lib/multiconta/paginacao";
 import { carregarAgendaAction } from "./agenda-actions";
+import { agendaDasAgenciasConfigurada, agendamentoDoAnunciante } from "@/lib/agencia/agenda-da-mesa-servidor";
 import "../onboarding-editorial.css";
 
 export default async function OnboardingConcluidoPage() {
@@ -15,6 +16,14 @@ export default async function OnboardingConcluidoPage() {
       const supabase = await createClient();
       const { data: { user } } = await supabase.auth.getUser();
       if (user?.email_confirmed_at && user.email) {
+        if (estado.concluido && agendaDasAgenciasConfigurada()) {
+          const { carregarAgenciaDaSessao } = await import("@/lib/agencia/da-sessao");
+          const agencia = await carregarAgenciaDaSessao();
+          if (agencia.status === "agencia" && agencia.origem === "vinculo" && agencia.contexto?.businessId === estado.businessId) {
+            const agendaDaAgencia = await agendamentoDoAnunciante(agencia.agencyBusinessId, estado.businessId, user.email);
+            return <Conclusao estado={estado} agendaDaAgencia={agendaDaAgencia} />;
+          }
+        }
         const admin = createAdminClient();
         const pedidos = await lerTodasPaginas((inicio, fim) => admin.from("commercial_orders")
           .select("business_id, cnpj, buyer_email, buyer_profile_id")

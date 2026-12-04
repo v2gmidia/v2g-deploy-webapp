@@ -3,6 +3,7 @@ import { signOutAction } from "@/app/(protected)/actions";
 import { createClient } from "@/lib/supabase/server";
 import { temAcessoWebApp } from "@/lib/contratacao/acesso";
 import { MesaShell } from "./MesaShell";
+import { temAgendaDaMesa } from "@/lib/agencia/agenda-da-mesa-servidor";
 
 /** Área interna independente da seleção de negócio do aplicativo do cliente. */
 export default async function SupergestorLayout({ children }: { children: React.ReactNode }) {
@@ -17,5 +18,5 @@ export default async function SupergestorLayout({ children }: { children: React.
     .select("full_name").eq("id", user.id).maybeSingle();
   const nome = profile?.full_name?.trim() || "Gestor";
 
-  return <MesaShell nome={nome} acaoSair={signOutAction}>{children}</MesaShell>;
+  return <MesaShell nome={nome} acaoSair={signOutAction} temAgenda={temAgendaDaMesa(user.id)}>{children}</MesaShell>;
 }

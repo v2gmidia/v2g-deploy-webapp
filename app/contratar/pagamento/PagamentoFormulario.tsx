@@ -40,7 +40,7 @@ export function PagamentoFormulario({ referencia, metodo, turnstileSiteKey, usa3
       <input type="hidden" name="ref" value={referencia} />
       {metodo === "asaas_card" && <div className="contratar-cartao-campos">
         <label>Nome no cartão<input name="holderName" {...campo("holderName")} autoComplete="cc-name" maxLength={120} required /></label>
-        <label>CPF ou CNPJ do titular<input name="holderDocument" {...campo("holderDocument")} inputMode="numeric" autoComplete="off" required /></label>
+        <label>CPF ou CNPJ do titular<input name="holderDocument" {...campo("holderDocument")} autoCapitalize="characters" autoComplete="off" required /></label>
         <label className="contratar-campo-largo">Número do cartão<input name="cardNumber" inputMode="numeric" autoComplete="cc-number" required /></label>
         <label>Mês de validade<input name="expiryMonth" {...campo("expiryMonth")} inputMode="numeric" autoComplete="cc-exp-month" placeholder="MM" maxLength={2} required /></label>
         <label>Ano de validade<input name="expiryYear" {...campo("expiryYear")} inputMode="numeric" autoComplete="cc-exp-year" placeholder="AAAA" maxLength={4} required /></label>

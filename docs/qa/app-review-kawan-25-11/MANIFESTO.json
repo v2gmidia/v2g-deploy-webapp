@@ -1,0 +1,19 @@
+{
+  "version": "app-review-v2g-2026-11-25-v1",
+  "files": [
+    {
+      "name": "PACOTE-APP-REVIEW.md",
+      "sha256": "31458ccec0eb669f9a229ea341ba9b0fb0c50739896a4f49dfcf9abdd3d348e2"
+    },
+    {
+      "name": "MENSAGEM-CAUA.md",
+      "sha256": "1d85d6ddf56874fa16aa787ba33396def536eb3b28fb3077d63212e8822256df"
+    },
+    {
+      "name": "CONTROLE.json",
+      "sha256": "e5124139893ef32c0538bb880ee468beba1b60682f6454643bc18da79315047e"
+    }
+  ],
+  "submitted": false,
+  "readyForSubmission": false
+}

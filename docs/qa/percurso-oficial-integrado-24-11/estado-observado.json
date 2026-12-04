@@ -1,0 +1,88 @@
+{
+  "date": "2026-11-24",
+  "mode": "read_only_review",
+  "production": {
+    "deployment": "dpl_DUtYW5zqknhSHGh6M6ttmo1Wzy5t",
+    "state": "READY",
+    "project": "prj_XkBzxAXLf9piL4yqIqT6ZA4pmOCl",
+    "alias": "app.v2gmidia.com.br",
+    "source": "git",
+    "declaredCommit": "186a68bad5335af2d02e836e6c3bd3a3f0e1bcc0",
+    "directDeploymentTreeAvailable": false
+  },
+  "productionControls": [
+    {
+      "key": "V2G_COMMERCIAL_CHECKOUT_V1_ENABLED",
+      "present": true,
+      "state": "off"
+    },
+    {
+      "key": "V2G_PRODUCTION_CHECKOUT_ENABLED",
+      "present": true,
+      "state": "off"
+    },
+    {
+      "key": "V2G_PRODUCTION_PAYMENT_PROCESSING_ENABLED",
+      "present": true,
+      "state": "off"
+    },
+    {
+      "key": "V2G_COMMERCIAL_EMAIL_DISPATCH_V1_ENABLED",
+      "present": true,
+      "state": "off"
+    },
+    {
+      "key": "V2G_PRODUCTION_PAYMENT_EMAIL_ENABLED",
+      "present": true,
+      "state": "off"
+    },
+    {
+      "key": "V2G_NOMINAL_COVERAGE_V1_ENABLED",
+      "present": true,
+      "state": "off"
+    },
+    {
+      "key": "V2G_COMMERCIAL_RECURRING_V1_ENABLED",
+      "present": true,
+      "state": "off"
+    },
+    {
+      "key": "V2G_COMMERCIAL_PRODUCTION_ENTRY_V1_ENABLED",
+      "present": true,
+      "state": "off"
+    },
+    {
+      "key": "V2G_COMMERCIAL_FINANCIAL_V1_ENABLED",
+      "present": true,
+      "state": "off"
+    }
+  ],
+  "schema": {
+    "project": "ushccxpoxjikzqnwhgfd",
+    "existingCommercialReady": 1,
+    "qaContractTablesPresent": 0,
+    "proposedTablesPresent": {
+      "commercial_precontract_registrations_v1": false,
+      "commercial_contract_enrollments_v1": false,
+      "commercial_contract_versions_v1": false,
+      "commercial_contract_reservations_v1": false
+    },
+    "officialAuthBodyMd5": "f26441e373529ce216217dbefad1c52c",
+    "claimBodyMd5": "1ac275064985819bdb761f76dbdbdfa3",
+    "qaSqlExpectedAuthBodyMd5": "9cd44dfd3fc2d20b02f9a75649dde656",
+    "catalogOnly": true
+  },
+  "mutations": {
+    "production": false,
+    "qa": false,
+    "configuration": false,
+    "billing": false,
+    "sends": false,
+    "gitWrites": false
+  },
+  "evidenceLimits": [
+    "Source comparison uses Vercel Git metadata and matching local Git object; Vercel source tree unavailable.",
+    "Catalog metadata only; no row data, Auth user listing, secrets, or new recovery backup captured.",
+    "No official integrated functional test or build claimed."
+  ]
+}

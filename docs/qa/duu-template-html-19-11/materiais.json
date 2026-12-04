@@ -1,0 +1,30 @@
+[
+  {
+    "arquivo": "produto-referencia.jpg",
+    "origem": "C:\\Users\\victo\\v2g-deploy\\webapp-criativos-qa\\docs\\qa\\duu-imagem-openai-jev-19-11\\materiais\\produto-referencia.jpg",
+    "sha256": "0c0d48fdc3e3515f730226b6988d8b363ac854423bbb4c6bbb1c53a3ef24901c",
+    "tratamento": "copia intacta; recorte somente CSS"
+  },
+  {
+    "arquivo": "logo.png",
+    "origem": "C:\\Users\\victo\\v2g-deploy\\webapp-criativos-qa\\docs\\qa\\duu-imagem-openai-jev-19-11\\materiais\\logo.png",
+    "sha256": "7df54a27d262554ed72038048c9bb33b097e3ee803dbdfa5be4345684d3b994b",
+    "tratamento": "copia intacta; recorte somente CSS"
+  },
+  {
+    "arquivo": "archivo.woff2",
+    "origem": "C:\\Users\\victo\\v2g-deploy\\lp\\assets\\fontes\\archivo-var-latin.woff2",
+    "sha256": "e3a28eade21a900c7155a247757f4b2834c07bb7ef07ad7efa55cebaac1e8f5e",
+    "tratamento": "copia intacta; recorte somente CSS"
+  },
+  {
+    "arquivo": "oswald.ttf",
+    "origem": "https://raw.githubusercontent.com/google/fonts/main/ofl/oswald/Oswald%5Bwght%5D.ttf",
+    "sha256": "5b38c246e255a12f5712d640d56bcced0472466fc68983d2d0410ec0457c2817"
+  },
+  {
+    "arquivo": "OFL-Oswald.txt",
+    "origem": "https://raw.githubusercontent.com/google/fonts/main/ofl/oswald/OFL.txt",
+    "sha256": "0fd731a904b729a4e02eaf5e8ebd06783edd9abe400e8882760160230675b652"
+  }
+]

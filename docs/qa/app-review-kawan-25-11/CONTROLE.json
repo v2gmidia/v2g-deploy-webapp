@@ -1,0 +1,282 @@
+{
+  "version": "app-review-v2g-2026-11-25-v1",
+  "date": "2026-11-25",
+  "ownerNamedByVictor": "Cauã Carlos",
+  "recipientIdentityConfirmed": true,
+  "recipientQuestionPending": false,
+  "metaAppId": "1580613430339464",
+  "metaBusinessId": "1014960154276237",
+  "metaAppPublishedObserved": true,
+  "currentSubmission": "empty_not_submitted",
+  "previousSubmissionId": "1602738544793619",
+  "previousRejectionObserved": true,
+  "previousListDate": "2026-10-08 19:52 BRT",
+  "previousDetailsDate": "2026-09-26 23:03 BRT",
+  "existingDeveloperObserved": "CauÃ£ Carlos",
+  "newRoleGranted": false,
+  "credentialsReadOrShared": false,
+  "sharedDriveDocument": "https://docs.google.com/document/d/1Am_sBlhOcOfA4L_B3P0_VBTJghh6VZz72la6xmp6ZMk/edit",
+  "sharedDriveFolder": "1asOnYPZiDUXsPgQ3lzGUGUmy-HsUjQh8",
+  "documentTextReadbackMatched": true,
+  "spreadsheetId": "1aGJo0yv278rpr4Nb1409uFFP9ECO2DWFFB3GykBKR7o",
+  "updatedCells": 34,
+  "spreadsheetCellChecks": [
+    {
+      "cell": "VisÃ£o geral!1,0",
+      "value": true,
+      "format": true,
+      "validation": true,
+      "history": true
+    },
+    {
+      "cell": "VisÃ£o geral!2,0",
+      "value": true,
+      "format": true,
+      "validation": true,
+      "history": true
+    },
+    {
+      "cell": "VisÃ£o geral!5,2",
+      "value": true,
+      "format": true,
+      "validation": true,
+      "history": true
+    },
+    {
+      "cell": "VisÃ£o geral!5,3",
+      "value": true,
+      "format": true,
+      "validation": true,
+      "history": true
+    },
+    {
+      "cell": "VisÃ£o geral!5,5",
+      "value": true,
+      "format": true,
+      "validation": true,
+      "history": true
+    },
+    {
+      "cell": "PrÃ³ximos passos!2,0",
+      "value": true,
+      "format": true,
+      "validation": true,
+      "history": true
+    },
+    {
+      "cell": "PrÃ³ximos passos!3,0",
+      "value": true,
+      "format": true,
+      "validation": true,
+      "history": true
+    },
+    {
+      "cell": "PrÃ³ximos passos!4,0",
+      "value": true,
+      "format": true,
+      "validation": true,
+      "history": true
+    },
+    {
+      "cell": "PrÃ³ximos passos!8,7",
+      "value": true,
+      "format": true,
+      "validation": true,
+      "history": true
+    },
+    {
+      "cell": "PrÃ³ximos passos!10,7",
+      "value": true,
+      "format": true,
+      "validation": true,
+      "history": true
+    },
+    {
+      "cell": "PrÃ³ximos passos!11,7",
+      "value": true,
+      "format": true,
+      "validation": true,
+      "history": true
+    },
+    {
+      "cell": "PrÃ³ximos passos!18,2",
+      "value": true,
+      "format": true,
+      "validation": true,
+      "history": true
+    },
+    {
+      "cell": "PrÃ³ximos passos!18,5",
+      "value": true,
+      "format": true,
+      "validation": true,
+      "history": true
+    },
+    {
+      "cell": "PrÃ³ximos passos!18,7",
+      "value": true,
+      "format": true,
+      "validation": true,
+      "history": true
+    },
+    {
+      "cell": "PrÃ³ximos passos!19,1",
+      "value": true,
+      "format": true,
+      "validation": true,
+      "history": true
+    },
+    {
+      "cell": "PrÃ³ximos passos!19,2",
+      "value": true,
+      "format": true,
+      "validation": true,
+      "history": true
+    },
+    {
+      "cell": "PrÃ³ximos passos!19,3",
+      "value": true,
+      "format": true,
+      "validation": true,
+      "history": true
+    },
+    {
+      "cell": "PrÃ³ximos passos!19,4",
+      "value": true,
+      "format": true,
+      "validation": true,
+      "history": true
+    },
+    {
+      "cell": "PrÃ³ximos passos!19,5",
+      "value": true,
+      "format": true,
+      "validation": true,
+      "history": true
+    },
+    {
+      "cell": "PrÃ³ximos passos!19,6",
+      "value": true,
+      "format": true,
+      "validation": true,
+      "history": true
+    },
+    {
+      "cell": "PrÃ³ximos passos!19,7",
+      "value": true,
+      "format": true,
+      "validation": true,
+      "history": true
+    },
+    {
+      "cell": "Novembro â€” execuÃ§Ã£o!12,5",
+      "value": true,
+      "format": true,
+      "validation": true,
+      "history": true
+    },
+    {
+      "cell": "Novembro â€” execuÃ§Ã£o!12,7",
+      "value": true,
+      "format": true,
+      "validation": true,
+      "history": true
+    },
+    {
+      "cell": "Novembro â€” execuÃ§Ã£o!12,8",
+      "value": true,
+      "format": true,
+      "validation": true,
+      "history": true
+    },
+    {
+      "cell": "Novembro â€” execuÃ§Ã£o!12,9",
+      "value": true,
+      "format": true,
+      "validation": true,
+      "history": true
+    },
+    {
+      "cell": "Novembro â€” execuÃ§Ã£o!12,10",
+      "value": true,
+      "format": true,
+      "validation": true,
+      "history": true,
+      "autoLinkAdded": true
+    },
+    {
+      "cell": "Novembro â€” execuÃ§Ã£o!12,11",
+      "value": true,
+      "format": true,
+      "validation": true,
+      "history": true
+    },
+    {
+      "cell": "Novembro â€” execuÃ§Ã£o!17,7",
+      "value": true,
+      "format": true,
+      "validation": true,
+      "history": true
+    },
+    {
+      "cell": "Novembro â€” execuÃ§Ã£o!17,8",
+      "value": true,
+      "format": true,
+      "validation": true,
+      "history": true
+    },
+    {
+      "cell": "Novembro â€” execuÃ§Ã£o!17,10",
+      "value": true,
+      "format": true,
+      "validation": true,
+      "history": true
+    },
+    {
+      "cell": "Novembro â€” execuÃ§Ã£o!17,11",
+      "value": true,
+      "format": true,
+      "validation": true,
+      "history": true
+    },
+    {
+      "cell": "Novembro â€” execuÃ§Ã£o!1,8",
+      "value": true,
+      "format": true,
+      "validation": true,
+      "history": true
+    },
+    {
+      "cell": "Novembro â€” execuÃ§Ã£o!1,10",
+      "value": true,
+      "format": true,
+      "validation": true,
+      "history": true
+    },
+    {
+      "cell": "Novembro â€” execuÃ§Ã£o!1,11",
+      "value": true,
+      "format": true,
+      "validation": true,
+      "history": true
+    }
+  ],
+  "visualScope": "Visao geral e Proximos passos, incluindo linhas19/20; execucao com F13/H13 visiveis. Conteudo completo por conector, nao inspecao visual integral de todas colunas.",
+  "messageSent": true,
+  "submissionMade": false,
+  "adsPublished": false,
+  "financialControlsChanged": false,
+  "automaticMessagesEnabled": false,
+  "newVideosRecorded": false,
+  "newMetaCallsProven": false,
+  "reviewerAccountProvisioned": false,
+  "readyForSubmission": false,
+  "recipientEmail": "caua.carlos@v2gmidia.com.br",
+  "documentSharedAs": "Editor",
+  "documentGeneralAccess": "Restrito",
+  "shareEmailNotificationEnabled": false,
+  "messageDestination": "03 | Operação — Gestores",
+  "messageDateLocal": "2026-11-25 12:08 America/Sao_Paulo",
+  "messageDeliveryState": "Entregue",
+  "documentAccessGranted": true
+}

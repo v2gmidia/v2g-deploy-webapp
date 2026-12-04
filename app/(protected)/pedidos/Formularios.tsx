@@ -33,7 +33,7 @@ export function NovoPedidoPix({ referencia, vinculoLeadAtivo = false, asaasAtivo
       <p className="note">O servidor só cria o pedido se este ID existir e CPF ou CNPJ do contratante, e-mail e WhatsApp coincidirem exatamente com o pré-cadastro.</p>
     </>}
     <label>Nome ou razão social do contratante<input name="legalName" required maxLength={200} /></label>
-    <label>CPF ou CNPJ do contratante<input name="cnpj" required inputMode="numeric" maxLength={18} /></label>
+    <label>CPF ou CNPJ do contratante<input name="cnpj" required autoCapitalize="characters" maxLength={18} /></label>
     <label>E-mail da compra<input name="email" type="email" required maxLength={254} /></label>
     {asaasAtivo && <label>Nome completo do comprador<input name="buyerName" required maxLength={120} /></label>}
     {(asaasAtivo || (vinculoLeadAtivo && origem === "v2g_site")) && <label>{origem === "v2g_site" ? "WhatsApp do pré-cadastro" : "WhatsApp do comprador"}

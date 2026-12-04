@@ -1,0 +1,33 @@
+{
+  "package_version": "b2b2b-feedback-elizabeth-2026-11-25-v1",
+  "created_on": "2026-11-25",
+  "status": "proposal_for_victor_and_elizabeth_review",
+  "source": {
+    "path": "docs/qa/condicoes-contrato-fiscal-20-11/MINUTA-B2B2B.md",
+    "version": "b2b2b-revisao-2026-11-20-v2",
+    "sha256": "C1DE04B895BA217700225AA66A0908AD918FC97951963414C0C2D753D8170A53"
+  },
+  "preserves_source": true,
+  "changes_signed_contracts": false,
+  "approved_for_signature": false,
+  "approved_for_billing": false,
+  "approved_for_refund": false,
+  "approved_for_tax_action": false,
+  "approved_for_external_send": false,
+  "accounting_source_allowed": "contabilidade_da_v2g_only",
+  "accounting_source_forbidden": "conta_contabilizei_da_piligrin",
+  "files": [
+    {
+      "path": "CONTROLE.md",
+      "sha256": "882050B979DF5CB0F054BF14C1AA320C8160626B188C65688AC754BFC4C72C06"
+    },
+    {
+      "path": "PROPOSTA-CLAUSULAS.md",
+      "sha256": "EFCB75DFD2CA39276BE3B1E245F82AC86F2697BD7FD0AD083623B803919A2F0C"
+    },
+    {
+      "path": "MEMORIAS-CALCULO.md",
+      "sha256": "2FFAEB584D65F3D1095752802B99511FECB922574D4971CA2C9376ACBFFB1170"
+    }
+  ]
+}

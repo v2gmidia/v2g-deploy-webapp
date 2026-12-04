@@ -2,9 +2,17 @@
 
 ## 1. O que é
 
-A V2G é um SaaS que cuida dos anúncios de PMEs brasileiras com IA. A oferta vigente de outubro de 2026 é R$ 500
-mensais por conta de anúncios, conforme `docs/decisoes.md`. **Este repositório é o produto
-real**: as telas do cliente e as telas do operador.
+A V2G opera mídia paga com pessoas e tecnologia. Desde a decisão comercial de
+25/11/2026, a compradora prioritária é a agência focada em conteúdo que já atende
+cliente compatível; venda direta ao empresário continua possível. No modelo B2B2B,
+a agência contrata e paga a V2G; a nova oferta em desenho usa vagas de
+R$ 500/mês, uma conta de anúncios ocupante por vaga de cada vez, com troca
+controlada de ocupante e sem permanência mínima. Verba de mídia é separada;
+condições de ciclo, devolução e congelamento ainda estão abertas. A agência
+escolhe parceria visível ou white-label. O cliente final contrata a
+agência e não acessa a plataforma V2G. **Este repositório é o produto real**:
+confira no código e em `docs/decisoes.md` o que está implementado, sem tratar a
+nova direção comercial como funcionalidade já entregue.
 
 **Comunicação:** não usar nomes de outras empresas como comparação, slogan,
 referência estética ou argumento de venda em telas e materiais da V2G.
@@ -22,9 +30,12 @@ Duas coisas que decidem quase tudo aqui:
 1. **Nunca commitar, empurrar, mesclar ou fazer deploy.** O Victor
    commita à mão pelo GitHub Desktop. Push por terminal nesta máquina
    devolve 403 — a credencial é de outra conta.
-2. **Trabalhe em blocos:** mapear (só leitura) → apresentar → esperar
-   aprovação → implementar → **parar e relatar**. Não emende o bloco
-   seguinte sem confirmação.
+2. **Trabalhe de modo consultivo e autônomo dentro do pedido:** confira o estado
+   atual, apresente os achados e implemente/teste quando Victor já tiver autorizado
+   essa entrega. Se ele pedir só diagnóstico ou proposta, pare na análise. Faça
+   perguntas estratégicas em uma rodada curta quando uma decisão real faltar;
+   avance no restante sem pedir aprovação redundante. Preserve as travas de
+   produção e ações externas da seção 6.
 3. **Nunca invente dado.** Se não mediu, diga que não mediu. Separe FATO
    (com `arquivo:linha`) de INTERPRETAÇÃO. Um verde pelo motivo errado é
    pior que um vermelho.
@@ -35,8 +46,10 @@ Duas coisas que decidem quase tudo aqui:
    `/ativar-campanha/[execucao]` mostra o texto cru do Meta, porque é
    tela de operador e porque a frase da Meta é a única informação sobre o
    que impediu. Ampliar isso é decisão nova.
-6. **Se um briefing contradiz o repositório, o repositório vence.** Diga
-   a contradição em voz alta antes de escrever código.
+6. **Se um briefing contradiz o repositório, reconcilie antes de escrever.**
+   O código comprova o estado implementado; decisões recentes de Victor orientam
+   a mudança desejada. Aponte a diferença e não declare concluída uma jornada
+   que existe só como proposta.
 
 ## 3. Pegadinhas que já custaram caro
 

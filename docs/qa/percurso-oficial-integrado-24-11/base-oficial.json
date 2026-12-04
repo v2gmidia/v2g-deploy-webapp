@@ -1,0 +1,3794 @@
+{
+  "date": "2026-11-24",
+  "status": "review_mapping_not_installable",
+  "baseDeployment": "dpl_DUtYW5zqknhSHGh6M6ttmo1Wzy5t",
+  "baseCommit": "186a68bad5335af2d02e836e6c3bd3a3f0e1bcc0",
+  "source": "Git object identified by Vercel metadata of the currently published Git deployment; no direct file-tree attestation available",
+  "candidate": "C:\\Users\\victo\\v2g-deploy\\webapp-percurso-oficial-local-24-11",
+  "files": [
+    {
+      "file": "app/(fluxo)/aprovar/page.tsx",
+      "sha256": "9157dd756bc4292100ae98474486b2367a63a0fba94a0b801acafc31805a2993",
+      "size": 14247
+    },
+    {
+      "file": "app/(fluxo)/conectar/escolher/Formulario.tsx",
+      "sha256": "8226f2c25bc32a4c059c8f477261731fac2ff168273ab048814e7d427c03c6b8",
+      "size": 6837
+    },
+    {
+      "file": "app/(fluxo)/conectar/escolher/actions.ts",
+      "sha256": "a6e2934d4949a8499e53610501c9c9bb8fe1faa80917b2d1c63eac01d1e9fb88",
+      "size": 6579
+    },
+    {
+      "file": "app/(fluxo)/conectar/escolher/page.tsx",
+      "sha256": "02f6ed9a7ec2c610556e109ba9489bc6f0f7766f80f5a38002fb3a1e663bc858",
+      "size": 8111
+    },
+    {
+      "file": "app/(fluxo)/conectar/page.tsx",
+      "sha256": "cf3eb996d02d4c46ae320fb0a8bacc70972dec0f2bdc024e0b6d99744216b58d",
+      "size": 7746
+    },
+    {
+      "file": "app/(fluxo)/expectativas/Combinados.tsx",
+      "sha256": "2df069acc921c8083103aadfaa3f095833b0d410077b5798d5f3b417601820db",
+      "size": 3434
+    },
+    {
+      "file": "app/(fluxo)/expectativas/page.tsx",
+      "sha256": "aa109032d913b2e8a0c119047510a976738ad67d8d725d5659d1c539c3c9e8b8",
+      "size": 928
+    },
+    {
+      "file": "app/(fluxo)/expectativas/passos.tsx",
+      "sha256": "61d907383d2c4df84b060e1885452215683474831dbdc892638820726720caa1",
+      "size": 4102
+    },
+    {
+      "file": "app/(fluxo)/layout.tsx",
+      "sha256": "64fbfbaabe4e86a32b17894f0675e19a8bcd97593fae4798fb7b9896184d79c2",
+      "size": 3336
+    },
+    {
+      "file": "app/(fluxo)/loading.tsx",
+      "sha256": "d31f6cea049ed972beb5ba21d2e8193905f0e5eb3f364ab0e580105972b97385",
+      "size": 596
+    },
+    {
+      "file": "app/(fluxo)/onboarding/AnexosDaConversa.tsx",
+      "sha256": "0bda22b8e9a070b8e524b48bd64f94585aaf34cb7bec3256c386d77ef1b9b86d",
+      "size": 3042
+    },
+    {
+      "file": "app/(fluxo)/onboarding/Chat.tsx",
+      "sha256": "a380a01892841e182711ffe34f161fb4dc3ba771f60b941b904489fcbfd28b7a",
+      "size": 18837
+    },
+    {
+      "file": "app/(fluxo)/onboarding/ChatConversa.module.css",
+      "sha256": "50e85ed8d85d6d4ede281c1d86f583b3e89d1821d5bf7ac6bee3c0cd4ca9fbab",
+      "size": 10910
+    },
+    {
+      "file": "app/(fluxo)/onboarding/OnboardingNovo.module.css",
+      "sha256": "d946376209f7505e44e9f7071dd394305b0908c4e737554ba2d4b37d1fcadce5",
+      "size": 4597
+    },
+    {
+      "file": "app/(fluxo)/onboarding/RespostaPorVoz.tsx",
+      "sha256": "b4fd15f16225c1fdca9db9bba55ff5364f5774656e2c3533a68701bb3bcae3f1",
+      "size": 9716
+    },
+    {
+      "file": "app/(fluxo)/onboarding/Trilha.tsx",
+      "sha256": "ea5ddf293696f22c626b25b7de99dd1d46a67d1fe551e54e82672799819cea30",
+      "size": 6485
+    },
+    {
+      "file": "app/(fluxo)/onboarding/actions.ts",
+      "sha256": "5de89402fb8b965ae20d97d54c2c0c3169e62b5205b42db2ed203969da8781bc",
+      "size": 16410
+    },
+    {
+      "file": "app/(fluxo)/onboarding/concluido/AgendaExterna.tsx",
+      "sha256": "b5caea8009cd18da6403859ce876023d23ed597c06f4eef344a6aad1f7ee43e1",
+      "size": 2871
+    },
+    {
+      "file": "app/(fluxo)/onboarding/concluido/AgendaPropria.module.css",
+      "sha256": "265473300705b077c19ef9005d864c38e9941359752ac1f0a7d1bc9e3b2319b5",
+      "size": 1712
+    },
+    {
+      "file": "app/(fluxo)/onboarding/concluido/AgendaPropria.tsx",
+      "sha256": "339fb5b35ccc1e34bcc2f37eece9eb8f45f922d63925362ac1917f38b72ca525",
+      "size": 6234
+    },
+    {
+      "file": "app/(fluxo)/onboarding/concluido/Conclusao.module.css",
+      "sha256": "0978f5962118a024b58e7d331e25b76bccfc8e4478acd2e82703062a29c1eaf5",
+      "size": 3447
+    },
+    {
+      "file": "app/(fluxo)/onboarding/concluido/Conclusao.tsx",
+      "sha256": "ca492871b5f324d5c609b32b0faf1a98e69de879ce8103928995c197cefd9007",
+      "size": 2879
+    },
+    {
+      "file": "app/(fluxo)/onboarding/concluido/agenda-actions.ts",
+      "sha256": "763f0ff071496e005baa8c5d37cc67894d99054ab345b961fee9324c298dfaa6",
+      "size": 16677
+    },
+    {
+      "file": "app/(fluxo)/onboarding/concluido/page.tsx",
+      "sha256": "d282bd29563cfc505e077a332bb71b1542847ed695e9698e781f5090a7c200db",
+      "size": 1680
+    },
+    {
+      "file": "app/(fluxo)/onboarding/contas/Contas.tsx",
+      "sha256": "7aba138aaacbf7de10525c727678288a9b17c0970bc52dd1a381f249658ceade",
+      "size": 23091
+    },
+    {
+      "file": "app/(fluxo)/onboarding/contas/actions.ts",
+      "sha256": "759e8f703bb5aa0d90dd5f7f524234bae5614ad0c59df04f6a0314eeaacdf095",
+      "size": 21071
+    },
+    {
+      "file": "app/(fluxo)/onboarding/contas/page.tsx",
+      "sha256": "d09e685eef908c240d386753ceeec8fed46e92311f2a47ea771fb5e31e6e5675",
+      "size": 1480
+    },
+    {
+      "file": "app/(fluxo)/onboarding/contas/regras.ts",
+      "sha256": "fb33047e94aaccf831fa8ec84cf5f85ab628ae289508c4d7c98d4889f61e85df",
+      "size": 4322
+    },
+    {
+      "file": "app/(fluxo)/onboarding/layout.tsx",
+      "sha256": "bbcf344845747654af58fae4b5a00be9b16937ac874058e000ac8138d0b5165c",
+      "size": 750
+    },
+    {
+      "file": "app/(fluxo)/onboarding/loading.tsx",
+      "sha256": "7342227bd4ad8cef5413824505b5a271494abe5e81924f1d64846c6b18c7c4fa",
+      "size": 956
+    },
+    {
+      "file": "app/(fluxo)/onboarding/marca/GuiaDaMarca.tsx",
+      "sha256": "ae4021d01002e0798df6a1dee26f11f3c9d6dd583d75853e3b8773e242ade9d0",
+      "size": 2732
+    },
+    {
+      "file": "app/(fluxo)/onboarding/marca/LogoDaMarca.tsx",
+      "sha256": "9ec2a21e220f71641a799793e4c9041540dd899ef8d3cfb4b84fe686a650eae2",
+      "size": 3790
+    },
+    {
+      "file": "app/(fluxo)/onboarding/marca/Marca.module.css",
+      "sha256": "d2bef6e27fd0d7b5eb335e373a8e1807c35c382ac4d8b9e3e4cba8a66609d6c1",
+      "size": 5122
+    },
+    {
+      "file": "app/(fluxo)/onboarding/marca/Marca.tsx",
+      "sha256": "5f76024343512b81dbf0cd42ca5ef09ba5f25f1e43f494748a4c16d4276d8a2f",
+      "size": 14151
+    },
+    {
+      "file": "app/(fluxo)/onboarding/marca/VariacoesDaMarca.tsx",
+      "sha256": "e774b41f8181ad94b10e25d1689af663e790ed9a84281475a3e131b0c90f9a39",
+      "size": 5793
+    },
+    {
+      "file": "app/(fluxo)/onboarding/marca/actions.ts",
+      "sha256": "a45fd642496849b5537febdda8fa408fbac4116f27ffd522ef23f16687d5c568",
+      "size": 7545
+    },
+    {
+      "file": "app/(fluxo)/onboarding/marca/guia-actions.ts",
+      "sha256": "f40491d73467347eed3d50ccc97edbd02df63c062264eaece8ae19316a154527",
+      "size": 5635
+    },
+    {
+      "file": "app/(fluxo)/onboarding/marca/page.tsx",
+      "sha256": "a3cf082bfbce6b8ca56bc98b2ac1f6b1c4a36ab83f91b97590ae871b1d307f86",
+      "size": 1793
+    },
+    {
+      "file": "app/(fluxo)/onboarding/marca/variacoes-actions.ts",
+      "sha256": "bec8e125f09cce1edcbeb6850d722688a185562c08489802b1b466ef5af1cff0",
+      "size": 8150
+    },
+    {
+      "file": "app/(fluxo)/onboarding/onboarding-editorial.css",
+      "sha256": "f33f49406364f6febd461cd9b1667285709439596fcee88303a3a49872450dc0",
+      "size": 6807
+    },
+    {
+      "file": "app/(fluxo)/onboarding/page.tsx",
+      "sha256": "24b991d0ce8efaf2907f358219143d42070ae60b08e0a884d791583480838031",
+      "size": 4453
+    },
+    {
+      "file": "app/(fluxo)/onboarding/perguntas.ts",
+      "sha256": "8ff7bf1e8189fe69d74d3c8aab61965a560b4e2263d7d120ef2afc6f81284aa6",
+      "size": 11814
+    },
+    {
+      "file": "app/(fluxo)/onboarding/tempo-da-operacao.ts",
+      "sha256": "f6d0391a111a1d669013c2165b2b3b4a65a64ea10c8f24bd7c4254cba5d09dee",
+      "size": 1216
+    },
+    {
+      "file": "app/(fluxo)/reprovado/page.tsx",
+      "sha256": "e5d4e871e048fdcd3003f6c5841d86bc9ad79ef9df55afc1322d8383570df2c3",
+      "size": 6522
+    },
+    {
+      "file": "app/(fluxo)/sem-instagram/page.tsx",
+      "sha256": "2408428b41259aa4877786935365ed95c6033a9f9a05412e08c14903a883f14a",
+      "size": 4881
+    },
+    {
+      "file": "app/(fluxo)/verba/FormVerba.tsx",
+      "sha256": "ad158f82156202d8b4e9e65d41cdbc9f0a5febfbe9c2036fab2b9141320eb761",
+      "size": 3176
+    },
+    {
+      "file": "app/(fluxo)/verba/actions.ts",
+      "sha256": "b7a2833acf391b87f5e5bed773c8db086cafd68e89e9ba3f562536b21f3c8d11",
+      "size": 7387
+    },
+    {
+      "file": "app/(fluxo)/verba/page.tsx",
+      "sha256": "c2fb71924afab60ddf9d43e0a30cdd63afcf77fb29fdc79b486d68cc01f37b83",
+      "size": 12268
+    },
+    {
+      "file": "app/(fluxo)/whatsapp-business/page.tsx",
+      "sha256": "266a6303e4be86e536f69959e3eeac619529afaf1e127aba5216d639daf0ee85",
+      "size": 5682
+    },
+    {
+      "file": "app/(internal)/revops/Formularios.tsx",
+      "sha256": "b5358be7bb2ac0bc337f9348c636c15a7e068db2de0f6bf9d1287509a3ec42a9",
+      "size": 6722
+    },
+    {
+      "file": "app/(internal)/revops/TelaRevOps.tsx",
+      "sha256": "9a28f1fae0e4feef6f9f38ff8fffa9c6659da300ea9adbbc886ac1d9ab2119b4",
+      "size": 7177
+    },
+    {
+      "file": "app/(internal)/revops/actions.ts",
+      "sha256": "42edb6d0b1ea7fa5e787db87ddda90a9bc51beae3d5f367079dcfdeadda8ef6f",
+      "size": 6039
+    },
+    {
+      "file": "app/(internal)/revops/layout.tsx",
+      "sha256": "5fa4dbed20a3fc4be697a25b84d4181c8cf3a225f2f05b073fbcb9ea4c7440f5",
+      "size": 955
+    },
+    {
+      "file": "app/(internal)/revops/page.tsx",
+      "sha256": "bb38abf847d8c215d7aeb9fd51539fba35d50483b159a588f525500cb44147ba",
+      "size": 919
+    },
+    {
+      "file": "app/(protected)/actions.ts",
+      "sha256": "ac0e9e9dfa3078e11d828dc304f274a8d36c61e1d252f17080af8288c7d08318",
+      "size": 568
+    },
+    {
+      "file": "app/(protected)/agencia/actions.ts",
+      "sha256": "485862a9b6c6d4885abfbcc12c65a675533babd6dc8b8da65e70f7d2533291cb",
+      "size": 2970
+    },
+    {
+      "file": "app/(protected)/alertas/AbasDeAvisos.tsx",
+      "sha256": "f0e51ba85a15086ea5f80be2a9ea1e669fc4a2bd0434c02bcd986f8777dd25a8",
+      "size": 1278
+    },
+    {
+      "file": "app/(protected)/alertas/page.tsx",
+      "sha256": "d58b7ff2a755f27581eecbde829414918cf4d855f08af5b84ef09e6acc79b2f8",
+      "size": 189
+    },
+    {
+      "file": "app/(protected)/anuncios/AnunciosMeta.tsx",
+      "sha256": "2ef22ad94a76dc289a78d921483e0a9631687a11cf97c51ff68d55e07de673c5",
+      "size": 7409
+    },
+    {
+      "file": "app/(protected)/anuncios/AtualizacaoDaConsulta.tsx",
+      "sha256": "07c1fb8be320597a3c118e5cac283cbc91b3cdad9e7f780fea5423b3cd208b85",
+      "size": 2913
+    },
+    {
+      "file": "app/(protected)/anuncios/HistoricoSemRodadas.tsx",
+      "sha256": "836c804817ab09c20beba0e20bda7bd4676c9b38d2196efcc7bea327aa22902a",
+      "size": 477
+    },
+    {
+      "file": "app/(protected)/anuncios/InventarioCliente.tsx",
+      "sha256": "40500f2f5e30b64f893122a127c4a019c72f1804866c7d08ff5cca234b7f31d6",
+      "size": 3621
+    },
+    {
+      "file": "app/(protected)/anuncios/ListaDeAnuncios.tsx",
+      "sha256": "f28dac862114dafcd38c8ba0e6d46a4bd3b981fe8d570b146252701535a99fd0",
+      "size": 4220
+    },
+    {
+      "file": "app/(protected)/anuncios/PainelDeAnuncios.tsx",
+      "sha256": "8f34b9b7d958ca2c3a18899c87ce757391f40feacc0324c756b3dfd8ca091746",
+      "size": 4475
+    },
+    {
+      "file": "app/(protected)/anuncios/anuncios-meta.module.css",
+      "sha256": "c690092ecacc934a8bd84ef7c1e8a3e796648ef846b81182c5e7d1329fc6ae35",
+      "size": 1965
+    },
+    {
+      "file": "app/(protected)/anuncios/lista-cliente.module.css",
+      "sha256": "5fde7b620bbc15a555f28f28d94670b52cbeec905516bae6ddafc4c2f112552a",
+      "size": 6005
+    },
+    {
+      "file": "app/(protected)/anuncios/loading.tsx",
+      "sha256": "f00abb1ae90cfe6e1a297a61968a4ea6e5f21101bdd5c3041d6238f839b79235",
+      "size": 2806
+    },
+    {
+      "file": "app/(protected)/anuncios/page.tsx",
+      "sha256": "038f9ce7971f89c1ba23ec58df76690671b07434be60463db10c26726677dc7b",
+      "size": 37433
+    },
+    {
+      "file": "app/(protected)/ativar-campanha/AcoesDaCampanha.tsx",
+      "sha256": "93f70f5b31f2c67849d2b2a8e9e72fc4c5304ab5a293ca1c07bb4e87c52d2565",
+      "size": 7654
+    },
+    {
+      "file": "app/(protected)/ativar-campanha/[execucao]/page.tsx",
+      "sha256": "f645040b3f4bbcfc378bd44cd5d248f63a3cc6b6e4e225a5d43babd046a14530",
+      "size": 8232
+    },
+    {
+      "file": "app/(protected)/ativar-campanha/actions.ts",
+      "sha256": "c1a661c6f61a1ec25d8493dc91f31050b8fd93dd8739a97ecc4d88347121fdca",
+      "size": 17377
+    },
+    {
+      "file": "app/(protected)/ativar-campanha/page.tsx",
+      "sha256": "6e538f8764b27fa66ad789fb30fe3c55af5e93402fa5de3406683c427955eab3",
+      "size": 8501
+    },
+    {
+      "file": "app/(protected)/campanhas/page.tsx",
+      "sha256": "a37553b347deb7ed7bf3865f82cd948e0256807d41019f868dbe3794bd400e8a",
+      "size": 672
+    },
+    {
+      "file": "app/(protected)/conta/Formularios.tsx",
+      "sha256": "c5df9790892e969af5d944821e463fda595994b5ceb3e4975abb660afbf2c4a2",
+      "size": 1517
+    },
+    {
+      "file": "app/(protected)/conta/Identidade.tsx",
+      "sha256": "ce0d7ee3fb497bc8aa54e4796009d86013ed1a61b8a00e25bce637208f202a2a",
+      "size": 7631
+    },
+    {
+      "file": "app/(protected)/conta/SeletorDeTema.tsx",
+      "sha256": "fd9b0f9f6134403df12b2eb9b7d53390a814cd00eae33f04b620dd30218551d5",
+      "size": 3006
+    },
+    {
+      "file": "app/(protected)/conta/TelaDeConta.tsx",
+      "sha256": "53188c93853f52e13dcf03c5fe5458d07844624a92be3eebc228fbfcdb0992e7",
+      "size": 1709
+    },
+    {
+      "file": "app/(protected)/conta/TrocarPagina.tsx",
+      "sha256": "7baf6e1974db705ccd5d444804a11f803d81ccf97ea5547bcb4e64f53344cb35",
+      "size": 3922
+    },
+    {
+      "file": "app/(protected)/conta/actions.ts",
+      "sha256": "5407f2cbef66009db5f77aaf4ea37940e9f7efa41c5e0ed615d650dfeac90e7f",
+      "size": 6593
+    },
+    {
+      "file": "app/(protected)/conta/conta-clean.module.css",
+      "sha256": "bf2b05abeb99269e86c6dcf991bb83e1dac7512befe10debb29c256d186f0e47",
+      "size": 5041
+    },
+    {
+      "file": "app/(protected)/conta/declaracao.ts",
+      "sha256": "7dfd3afbd27ad7739f19f05c9f1be459a258a1be3bd65b26910be892e65eac79",
+      "size": 1251
+    },
+    {
+      "file": "app/(protected)/conta/identidade-actions.ts",
+      "sha256": "27b40b9bf77fa125589b7161bc18a2bccf4ac6e03b61c4ea947d4e115b7cefa7",
+      "size": 3082
+    },
+    {
+      "file": "app/(protected)/conta/page.tsx",
+      "sha256": "5af38eb60b0cab0231e2759314b13ee1d672a71c4cfd83081bbef4c5398953de",
+      "size": 16075
+    },
+    {
+      "file": "app/(protected)/conta/tema-actions.ts",
+      "sha256": "ab131298582b2f88747e9d05782bf316b130679f1b4374cba17a15cbd8b5418d",
+      "size": 1501
+    },
+    {
+      "file": "app/(protected)/criativos/Amostra.tsx",
+      "sha256": "f04c2f87273165dd04a289c165c0da02abb88a6c978075055756bfafe2bf33d1",
+      "size": 4449
+    },
+    {
+      "file": "app/(protected)/criativos/Analisar.tsx",
+      "sha256": "80dc2481d21a2c5f08ff6e3f78f788d27b4d644eed156e9993e14de40c4b87bc",
+      "size": 15645
+    },
+    {
+      "file": "app/(protected)/criativos/AndamentoDaImagem.tsx",
+      "sha256": "1de6f5a64ac40d296cc8902ca03da8b77a4033dff6c994885addd46960699307",
+      "size": 7892
+    },
+    {
+      "file": "app/(protected)/criativos/ContextoDoNegocio.tsx",
+      "sha256": "a299c77195517f37269aebbb38fa7d520a22c11d747cb183b52536c38c3fbdae",
+      "size": 1653
+    },
+    {
+      "file": "app/(protected)/criativos/CriarPeca.tsx",
+      "sha256": "159ccfb8d695693e0d096bc9b430291de511472280acabf77fc4925873d13f55",
+      "size": 5205
+    },
+    {
+      "file": "app/(protected)/criativos/GaleriaCriativos.tsx",
+      "sha256": "b7b92a0ce0eab8f0bc77ff6799c429e9e81175a0dafd579ef595b790d1a4a8bb",
+      "size": 10017
+    },
+    {
+      "file": "app/(protected)/criativos/MinhasPecas.tsx",
+      "sha256": "bcdda8106231f8ec2b9edfaebc8686f7aca05adc4faada4f433a2b20affb93e0",
+      "size": 2682
+    },
+    {
+      "file": "app/(protected)/criativos/OrientacaoExterna.tsx",
+      "sha256": "7ca02ef2416210d67db95e846061aba206e75728e866adecbe11526929715416",
+      "size": 6024
+    },
+    {
+      "file": "app/(protected)/criativos/PedidoDeImagem.tsx",
+      "sha256": "fc71d360885acbba761e3270f399302386a76288227ff661860a70608f9dcc77",
+      "size": 9308
+    },
+    {
+      "file": "app/(protected)/criativos/PedirRevisao.module.css",
+      "sha256": "6f10052e67473d6ade4c83e28c95e2a423d43bd6621791d69677582cd387fb16",
+      "size": 8880
+    },
+    {
+      "file": "app/(protected)/criativos/PedirRevisao.tsx",
+      "sha256": "8a8c87255fc96f3994f3052beaf265286bc37b5440a88a2dc9d69b94584c57ba",
+      "size": 16314
+    },
+    {
+      "file": "app/(protected)/criativos/ReferenciasDoNicho.tsx",
+      "sha256": "b39f1833db2c5cb81891174503f6990a6928ba1067e799ce2f4d067e82d4cebc",
+      "size": 2442
+    },
+    {
+      "file": "app/(protected)/criativos/TelaDeCriativos.tsx",
+      "sha256": "b198b655db8268718da44ddff2692357c4bc0e09d3465aa14a4639d715be69ea",
+      "size": 2478
+    },
+    {
+      "file": "app/(protected)/criativos/actions.ts",
+      "sha256": "40c93183cf22e595e85bb528304111c2f0265b437ca92b8df51bd60b6a3df90a",
+      "size": 3882
+    },
+    {
+      "file": "app/(protected)/criativos/biblioteca.module.css",
+      "sha256": "4d2954889e52d0a759c8015967c55e1417a818575089aa6dd0268b3c882251b8",
+      "size": 5327
+    },
+    {
+      "file": "app/(protected)/criativos/galeria-carregamento.module.css",
+      "sha256": "cb2c0dbcaa2d0b367b7465657423097901fc9e8f18c37b061fc3a3cc2de0e8b4",
+      "size": 282
+    },
+    {
+      "file": "app/(protected)/criativos/geracao-actions.ts",
+      "sha256": "be7e3bf85f4afd00d06a02a2056090e760a238cf04854f1d5f613acbaceb3c90",
+      "size": 4487
+    },
+    {
+      "file": "app/(protected)/criativos/imagem-gerada/[requestId]/route.ts",
+      "sha256": "b51ff6ad4e4410aa044f4c2c73dd99a61eac1c7c49c6f4d16b954fdcba70bfc7",
+      "size": 652
+    },
+    {
+      "file": "app/(protected)/criativos/loading.module.css",
+      "sha256": "165d6ca22fcefa1d0a31352ebe049ce5b1389589aee325c44e7be5525b8ebbca",
+      "size": 1094
+    },
+    {
+      "file": "app/(protected)/criativos/loading.tsx",
+      "sha256": "dd27b1e538bb476ac61dae7704d8d23af17654fc047510606a31560a97c14d6f",
+      "size": 960
+    },
+    {
+      "file": "app/(protected)/criativos/page.tsx",
+      "sha256": "6eb41fbeb31f28bd034950896ce2755e8fc53723be653fd7884697cb0988e012",
+      "size": 7673
+    },
+    {
+      "file": "app/(protected)/criativos/pedido-de-imagem.module.css",
+      "sha256": "5cf7de6c61afbf76682380fc57228643af630600a73b00da3d635d3584e58f13",
+      "size": 3613
+    },
+    {
+      "file": "app/(protected)/criativos/referencias-do-nicho.module.css",
+      "sha256": "9a9c47e8a4f0228a00bcfd9dd1393241d8563780bf485a8e1f5551387aa94098",
+      "size": 2441
+    },
+    {
+      "file": "app/(protected)/criativos/revisao-actions.ts",
+      "sha256": "f91a148d76abb5f1c900db655b8de7bbfea7715c8271970aa00475df320b573e",
+      "size": 7814
+    },
+    {
+      "file": "app/(protected)/criativos/useEsperaLocal.ts",
+      "sha256": "ae6dbf5b614fa9862f7a4521fde99d11076ad736e8d03525e35591e3ec840061",
+      "size": 849
+    },
+    {
+      "file": "app/(protected)/gestor/Gestor.module.css",
+      "sha256": "b931a77030762d363771ce9f79b98623e630811ffe674355f7463b7bfcb5ec1b",
+      "size": 3566
+    },
+    {
+      "file": "app/(protected)/gestor/compras/Compras.module.css",
+      "sha256": "569cc21663f7e8168d7b8774da60224e02828fa8db2cf8f94b601dccce1996d8",
+      "size": 472
+    },
+    {
+      "file": "app/(protected)/gestor/compras/page.tsx",
+      "sha256": "34a84294f7e244465116312783ef2eb7eddd32c6607008dfe553fb625d8c2f4d",
+      "size": 14396
+    },
+    {
+      "file": "app/(protected)/gestor/criativos/ConfirmarPublicacao.tsx",
+      "sha256": "2d2c8ec6ffbe2a1e66da1026d1a7ada8fd70725d9197324f2a26058a1001e472",
+      "size": 3013
+    },
+    {
+      "file": "app/(protected)/gestor/criativos/DecidirPeca.tsx",
+      "sha256": "c47873672a4a33205e6643abe54386049ff8f2de757b3b77739d3901c831a85c",
+      "size": 1139
+    },
+    {
+      "file": "app/(protected)/gestor/criativos/PreviaDaPeca.tsx",
+      "sha256": "09f796333a98ccc294facc0ab3b7c719a034f6145e4982977534c10175f4db67",
+      "size": 1137
+    },
+    {
+      "file": "app/(protected)/gestor/criativos/SincronizarTarefa.tsx",
+      "sha256": "cdd7ebce9d22f511992274c6bc5488e144246a00c8e76a3f594263ac58abfc1d",
+      "size": 640
+    },
+    {
+      "file": "app/(protected)/gestor/criativos/actions.ts",
+      "sha256": "acf360de6d11117edfe2c6a6602995b7065cdb18d5d85b716fa18fc52a5be3fe",
+      "size": 7463
+    },
+    {
+      "file": "app/(protected)/gestor/criativos/page.tsx",
+      "sha256": "bff7eba3bb208a932e77baff1dc17d9e96dedf259d950cd5cdec1e4910c4605b",
+      "size": 12524
+    },
+    {
+      "file": "app/(protected)/gestor/criativos/publicacao-actions.ts",
+      "sha256": "9a7762fa02eca5fbea0ba2654976200ed042816607507c0e7eb14c2327dde3ce",
+      "size": 3230
+    },
+    {
+      "file": "app/(protected)/gestor/criativos/revisao.module.css",
+      "sha256": "1675b6bb6c1599a86189f9ab8dd184ad759751ea3fa29ea3dc2f9bb4d1535261",
+      "size": 1800
+    },
+    {
+      "file": "app/(protected)/gestor/negocio/[id]/marca/MarcaDoNegocio.module.css",
+      "sha256": "d4dac428182463b07c582fc2bce5f261b1a01420f75fa707c6be30a7c8a95357",
+      "size": 895
+    },
+    {
+      "file": "app/(protected)/gestor/negocio/[id]/marca/page.tsx",
+      "sha256": "4c205c768ef8e18c5727b05546c0b12672d7e1cd19bc5948aca0591f8cc37fae",
+      "size": 5532
+    },
+    {
+      "file": "app/(protected)/gestor/page.tsx",
+      "sha256": "1da3cb6fd564c0c374140b46f617f9f83f4d09bc4c8517b90da4dc735bb4296d",
+      "size": 24240
+    },
+    {
+      "file": "app/(protected)/gestor/tarefas/Formularios.tsx",
+      "sha256": "c77f299f7f9f6206f5074c10cef14d9f410cb3468e6d24469b861a3d87abc1ad",
+      "size": 5541
+    },
+    {
+      "file": "app/(protected)/gestor/tarefas/actions.ts",
+      "sha256": "7da217818e9944b56dd5bc9d7fc1ddb9c9e32dbee53f84b2ca54950ef0fb1c6f",
+      "size": 14130
+    },
+    {
+      "file": "app/(protected)/gestor/tarefas/page.tsx",
+      "sha256": "e2b1421b9e0fd9c7731f255bae6d9ef6710d6596d0f1627fc0ea1cecd7694559",
+      "size": 13881
+    },
+    {
+      "file": "app/(protected)/inicio/AtualizarInicio.tsx",
+      "sha256": "90769e933e9aaab44a3c7d8d57d619e04efa5c43ae076f48f6c735b250194dcb",
+      "size": 689
+    },
+    {
+      "file": "app/(protected)/inicio/CarregandoInicio.module.css",
+      "sha256": "9fe0d878865512f6f662bf1659351c7ae4a4d537befd31c5ef30a20f644bc836",
+      "size": 1220
+    },
+    {
+      "file": "app/(protected)/inicio/CarregandoInicio.tsx",
+      "sha256": "e043047319708a22efc71789cb65ce9da98a49687c68ff493bab8701ca2a00b1",
+      "size": 1083
+    },
+    {
+      "file": "app/(protected)/inicio/ConclusaoDaJornada.tsx",
+      "sha256": "410a4b30fc0a7d36c32afaaf9ef8f442ea4b19b57f45c1540d33d78450311e61",
+      "size": 1035
+    },
+    {
+      "file": "app/(protected)/inicio/GraficoDiario.tsx",
+      "sha256": "0c35e7ed47c26d4899d262ad41ff497969d27ab5ed57b572eb93f8f1aee7e5af",
+      "size": 6984
+    },
+    {
+      "file": "app/(protected)/inicio/InicioAposReserva.module.css",
+      "sha256": "02e524119f91a2811feb0a0dafbdf6fa8420f980942e5a6d68565998b5c57825",
+      "size": 1357
+    },
+    {
+      "file": "app/(protected)/inicio/InicioAposReserva.tsx",
+      "sha256": "fe8224fc935a8eeff92347c71a5be9e0e0b1af5c1eaf17c19b665c02322d4a1b",
+      "size": 3561
+    },
+    {
+      "file": "app/(protected)/inicio/PerguntaDoDia.tsx",
+      "sha256": "5877bdfb674b42c41f7fa2c9a918c1bf8fd154d66e5f5e7cf56b9371685c26d0",
+      "size": 19120
+    },
+    {
+      "file": "app/(protected)/inicio/RecepcaoDoCadastro.module.css",
+      "sha256": "cfcb2ea9c4d2d9062911384a65b46ca8dccac7b2557e05b9a7869ff61bacf17e",
+      "size": 2804
+    },
+    {
+      "file": "app/(protected)/inicio/RecepcaoDoCadastro.tsx",
+      "sha256": "6c3d9b5c7217a9027e6761b64631d6a39ee13a308bfbdcfac02489ae993ad3f5",
+      "size": 4142
+    },
+    {
+      "file": "app/(protected)/inicio/ResumoMetaDoInicio.module.css",
+      "sha256": "aea84d0f870b93d6db4bc649b5249e7f5e01b1eed90bd723a3d0fa8e538ed95c",
+      "size": 5173
+    },
+    {
+      "file": "app/(protected)/inicio/ResumoMetaDoInicio.tsx",
+      "sha256": "bc666de061a9eff71d61e2463636de4743bee8671070dd3b7624a8fffba22c6e",
+      "size": 6985
+    },
+    {
+      "file": "app/(protected)/inicio/SeletorDePeriodo.module.css",
+      "sha256": "6eeefc19e13a55a5fb9c7e3ce03b42c57c5ec00e9f0194b94ee03ebfc3b14270",
+      "size": 112
+    },
+    {
+      "file": "app/(protected)/inicio/SeletorDePeriodo.tsx",
+      "sha256": "5298dcbcc1d5c09cefaaa984a21015f55121a6430a797fd33c3c045088183655",
+      "size": 4019
+    },
+    {
+      "file": "app/(protected)/inicio/TelaDoInicio.tsx",
+      "sha256": "75aad84162486d68d5e39440536f6560f3ec0dc1bd01af797a88bf28b2482533",
+      "size": 40406
+    },
+    {
+      "file": "app/(protected)/inicio/actions.ts",
+      "sha256": "d93a1e30fa4ea1167605c63e43f6a4481cf312640d69092bb3c1f73bac28539d",
+      "size": 9821
+    },
+    {
+      "file": "app/(protected)/inicio/error.tsx",
+      "sha256": "5834442ec1d276477062cff36ffc499530c9d90bfb113e06a7efd84ff75c0aea",
+      "size": 730
+    },
+    {
+      "file": "app/(protected)/inicio/loading.tsx",
+      "sha256": "6bed9ad8065c3b5c75316c3b9915391f7150267f28918c8a709a7f2ae470e0ce",
+      "size": 89
+    },
+    {
+      "file": "app/(protected)/inicio/page.tsx",
+      "sha256": "4d9f6dff9a97bef665ac9b99a0cfe175d4a6d33b3cfa19eafc06038811e9b46a",
+      "size": 13833
+    },
+    {
+      "file": "app/(protected)/layout.tsx",
+      "sha256": "188723ba3004828ff2d534ebdbab4b9c6ede5110c6186fc2506c17a869243857",
+      "size": 5034
+    },
+    {
+      "file": "app/(protected)/loading.tsx",
+      "sha256": "ef4c8b5b64f8cbb92119d890d1f5f3a88e6b375fca1f206eb5c1812e4aa8309b",
+      "size": 527
+    },
+    {
+      "file": "app/(protected)/meu-negocio/Campo.tsx",
+      "sha256": "b150681a03d564e167095e59cc1ae64005c53e69694b57179095c33468d9623c",
+      "size": 11326
+    },
+    {
+      "file": "app/(protected)/meu-negocio/actions.ts",
+      "sha256": "4ec6e49a5a5cc25e243eb47b4ef3b249b56afbe252d39a381d5691b0941bee7a",
+      "size": 12042
+    },
+    {
+      "file": "app/(protected)/meu-negocio/page.tsx",
+      "sha256": "21829f4a91f4df8143e0469ef687f67f215c0d3123dc06cfcf4d3f89267a025c",
+      "size": 5919
+    },
+    {
+      "file": "app/(protected)/pedidos/ConferenciasManuais.tsx",
+      "sha256": "560b4334bcd11d8a0e1471216ca4791833b30b2a188faf115a82e6350896f3ab",
+      "size": 5101
+    },
+    {
+      "file": "app/(protected)/pedidos/EvidenciaForm.tsx",
+      "sha256": "16d20bbd1500f2a46f9a69bb8eaba65f4054429603f450d8f90d994ddbb5211d",
+      "size": 4787
+    },
+    {
+      "file": "app/(protected)/pedidos/Formularios.tsx",
+      "sha256": "e2c3eb41efbc46f4e0d1d3353b9e515ba2e0c4bdf410a7e1ca0ffa8acf81d217",
+      "size": 5381
+    },
+    {
+      "file": "app/(protected)/pedidos/acesso-contratado/Formulario.tsx",
+      "sha256": "f6637b24ab25713d4ed1a33a43a5b3b50a5a2df6d8ef50d8d6a67f474088971c",
+      "size": 1540
+    },
+    {
+      "file": "app/(protected)/pedidos/acesso-contratado/acesso.module.css",
+      "sha256": "2d7fb167cb5956832fba13b2f65b12f380ce9523efa8757ae433fd59e71c5ec7",
+      "size": 314
+    },
+    {
+      "file": "app/(protected)/pedidos/acesso-contratado/actions.ts",
+      "sha256": "1d23d7b75d36fb1c3550df058fa8583416fe6a74232ae57480e862d28673ec12",
+      "size": 2287
+    },
+    {
+      "file": "app/(protected)/pedidos/acesso-contratado/page.tsx",
+      "sha256": "76b907e0ab7e1fa6ae8440411b84531ee26fc2d2bc2833de93364116f1832a15",
+      "size": 1065
+    },
+    {
+      "file": "app/(protected)/pedidos/actions.ts",
+      "sha256": "1d74080f51aed09b442467462641138f672681353739b16fc4dae95f9435f063",
+      "size": 5941
+    },
+    {
+      "file": "app/(protected)/pedidos/evidencia.module.css",
+      "sha256": "1980b1616140b4e9f9e057d902a01aa55bed8407b4c769528084b346688c62f5",
+      "size": 550
+    },
+    {
+      "file": "app/(protected)/pedidos/evidencias-actions.ts",
+      "sha256": "8b7d0a157020f1d2c93bbcaec5d818680eb6c3b0791ed790461ef48557f2dcce",
+      "size": 4421
+    },
+    {
+      "file": "app/(protected)/pedidos/page.tsx",
+      "sha256": "ba49f5d69b67d7088fbb6a0659737a17df78a897c73220c9a59b17db64afd360",
+      "size": 9985
+    },
+    {
+      "file": "app/(protected)/revisar-perfil/Fichas.module.css",
+      "sha256": "96a914dfaa330b3989481c56bb8573be03ade08f3544d9c65b50715c0d62f2bc",
+      "size": 660
+    },
+    {
+      "file": "app/(protected)/revisar-perfil/Fichas.tsx",
+      "sha256": "bd7d9b007057d7438856cf030e9c64d00c2bcf12dfbb04f9fdc470bd1245bbf5",
+      "size": 3794
+    },
+    {
+      "file": "app/(protected)/revisar-perfil/[proposta]/actions.ts",
+      "sha256": "a623d8235db939d2cebdecbe17203403d5069a759c815b30349f046bbaf9eb32",
+      "size": 5022
+    },
+    {
+      "file": "app/(protected)/revisar-perfil/[proposta]/page.tsx",
+      "sha256": "5e39e6746258e8a6dc2ca81daf125f06c23ecd1088f19a07c25338b1bd345edb",
+      "size": 16680
+    },
+    {
+      "file": "app/(protected)/revisar-perfil/page.tsx",
+      "sha256": "e156085b6fb40c496ff14459f885ef46012b18b5578f33fb443125f3701aa903",
+      "size": 8817
+    },
+    {
+      "file": "app/(protected)/saude-meta/page.tsx",
+      "sha256": "3b40cab7ebbc4526dc46f04b11b79ef72ad321f3146cd6a5fedd7db429a79f1b",
+      "size": 20065
+    },
+    {
+      "file": "app/(protected)/vendas/page.tsx",
+      "sha256": "7254d402a2152f3e81f98b3be8ac4642c39e58ee382fde118f67249fca9e4a5d",
+      "size": 14006
+    },
+    {
+      "file": "app/(public)/acesso-contratado/[id]/Formulario.tsx",
+      "sha256": "039262f02342ae0d97d0a8913ba09b53f2f99b41e08536f1e3e8ec80914a7a73",
+      "size": 540
+    },
+    {
+      "file": "app/(public)/acesso-contratado/[id]/actions.ts",
+      "sha256": "67e0663fdf93fcb80a6aef220c12c5569a709d28243933e083aedb4c987666f8",
+      "size": 1115
+    },
+    {
+      "file": "app/(public)/acesso-contratado/[id]/page.tsx",
+      "sha256": "afc59ed1efdc88ca40b0b0b21cd8cc61c1b55a494ff84fa04351c81ba6d40eb2",
+      "size": 2394
+    },
+    {
+      "file": "app/(public)/acesso-pendente/page.tsx",
+      "sha256": "61e781578f2e9e315e570656996666bada5a6346b42a4c0eb045738bb1fdca5e",
+      "size": 1651
+    },
+    {
+      "file": "app/(public)/adicionar-negocio/page.tsx",
+      "sha256": "a7f315387fb4a3dcc196def5f0fed26ded66d37cd28a5029230951ea09d51b50",
+      "size": 229
+    },
+    {
+      "file": "app/(public)/entrar/CarregandoAcesso.tsx",
+      "sha256": "e244affa13bee7ed1d4ce87f71eae0658e05f70872fb0333b9a6b692c580045b",
+      "size": 579
+    },
+    {
+      "file": "app/(public)/entrar/EsperaFormulario.tsx",
+      "sha256": "d389b00f57ed0dd1088eee72b39f836e7331639c883ff747e8875ed02da2c837",
+      "size": 1434
+    },
+    {
+      "file": "app/(public)/entrar/TelaEntrada.tsx",
+      "sha256": "7e4155ab1d80cb05feb0f197e5f57bb8ca1d5423b7b79ba5e81c76607dfcf3f5",
+      "size": 15088
+    },
+    {
+      "file": "app/(public)/entrar/acao-local.ts",
+      "sha256": "3e123369193dadab0bcfb747885960397f27e8d145de934007fd66c470fb02b2",
+      "size": 567
+    },
+    {
+      "file": "app/(public)/entrar/actions.ts",
+      "sha256": "ce281b9b5d3ac9b624de7236c9d5096f548e7b7088f009e6f26cc3bfa987e00c",
+      "size": 5994
+    },
+    {
+      "file": "app/(public)/entrar/espera-local.css",
+      "sha256": "2881638f0b9a2e99ba4c1b53cef4eba43fba6b0615e1e08bfce4aeef16a40135",
+      "size": 630
+    },
+    {
+      "file": "app/(public)/entrar/layout.tsx",
+      "sha256": "21d76d04913e492a149f20947bbaa1f9735a1f65f21a81491a03694eb6319df7",
+      "size": 343
+    },
+    {
+      "file": "app/(public)/entrar/loading.tsx",
+      "sha256": "a0cbc1329d0b05d27d1a6206019497f4c06568efabfc77adce9adba9c03e1181",
+      "size": 122
+    },
+    {
+      "file": "app/(public)/entrar/page.tsx",
+      "sha256": "0bc6168a264dd6cf67b815ee4f9a55cef7c2575813beee1bbaca8010e1030fc7",
+      "size": 735
+    },
+    {
+      "file": "app/(public)/escolher-negocio/Formulario.tsx",
+      "sha256": "09e7cc3c9d9cf6c61a9d74084417c8113acdd991c8a38f703564327750f95f43",
+      "size": 1344
+    },
+    {
+      "file": "app/(public)/escolher-negocio/actions.ts",
+      "sha256": "e52f6850a93e900dc69fb837b426833be30f7e2162869f580cee547405092c40",
+      "size": 2291
+    },
+    {
+      "file": "app/(public)/escolher-negocio/page.tsx",
+      "sha256": "dd6e68331f6d55d85cff81496704a57a885da9daeccd36cddb67617040c247c6",
+      "size": 4343
+    },
+    {
+      "file": "app/(public)/exclusao-de-dados/[codigo]/page.tsx",
+      "sha256": "67b71f111e29abf0071c0c7a8317bb6b72002b4001d830abdb83991fbe9db81d",
+      "size": 5629
+    },
+    {
+      "file": "app/(public)/layout.tsx",
+      "sha256": "f828c2dd791036257ec347f45572645c9eeaea01bc3f4c1aa6b50eedf9161140",
+      "size": 481
+    },
+    {
+      "file": "app/(public)/recuperar/actions.ts",
+      "sha256": "1fec3111786c9c716c3639e348fcb3046a3ac448588e231f05c167b6a9717827",
+      "size": 1574
+    },
+    {
+      "file": "app/(public)/recuperar/layout.tsx",
+      "sha256": "7cd9e33ddcb7d21e5d4779f4b14107d8723c2e5230c0bba8aff475f352aceb1b",
+      "size": 349
+    },
+    {
+      "file": "app/(public)/recuperar/page.tsx",
+      "sha256": "9a737d137ac29e34370efb08a78d0062913e7b44a36ae065aafc4aa24fc035c7",
+      "size": 2712
+    },
+    {
+      "file": "app/(public)/redefinir/Form.tsx",
+      "sha256": "f9c925e89127cc21ec1acb5219f012e42bf7b0ee4010180482a0a1443ea8de68",
+      "size": 3811
+    },
+    {
+      "file": "app/(public)/redefinir/actions.ts",
+      "sha256": "60f2543afce52b3327fb0468626d8b2e88f2bc86be7d73b28589b555dfd5d851",
+      "size": 1618
+    },
+    {
+      "file": "app/(public)/redefinir/concluido/page.tsx",
+      "sha256": "d3c9bb7eb68f7fa92ab2fc647a33dda3cc30c8f0a322e3ff96b9c63ac06bd165",
+      "size": 867
+    },
+    {
+      "file": "app/(public)/redefinir/loading.tsx",
+      "sha256": "adae92d735269fb75e3a267717b2e5243f9c8759414c29987fcdbe6fd9a27a63",
+      "size": 175
+    },
+    {
+      "file": "app/(public)/redefinir/page.tsx",
+      "sha256": "10f8261161a55f0b7e4ab6f50e2aadc4df8f9d051477926d941bd43089794ab4",
+      "size": 1693
+    },
+    {
+      "file": "app/(supergestor)/FeedbackDeNavegacao.tsx",
+      "sha256": "d69f16010084b69cc9f820779d5989ea2d247f2b67c1861cba28bed1094e2b03",
+      "size": 4859
+    },
+    {
+      "file": "app/(supergestor)/Mesa.module.css",
+      "sha256": "218fe9986f5a63601146e8e75acaf5a7392733afec580b4e05ace94d5e30204f",
+      "size": 5541
+    },
+    {
+      "file": "app/(supergestor)/MesaShell.tsx",
+      "sha256": "5282604f74cc3a66dff58c2985769e092afc7f0e8100bd145fdf63b30f7cb4f9",
+      "size": 1716
+    },
+    {
+      "file": "app/(supergestor)/layout.tsx",
+      "sha256": "9c9219138308f422e46822f86f301d2e623f29bf4c8a56bdd43c4b03649db82c",
+      "size": 1095
+    },
+    {
+      "file": "app/(supergestor)/supergestor/CarteiraLoading.tsx",
+      "sha256": "0603f25d4c3585aef3ee29b8b51fa66aada336cc64bbb0539d8e93d9245841dd",
+      "size": 2022
+    },
+    {
+      "file": "app/(supergestor)/supergestor/error.tsx",
+      "sha256": "56f04a12c46049a619549546e8134f0ff3885bcae96a66659406f67d39d341c8",
+      "size": 407
+    },
+    {
+      "file": "app/(supergestor)/supergestor/homologacao/page.tsx",
+      "sha256": "65f1312c71fe6527c1483cd7216a3a40b57983eca32bc00fb84fc4146eb4d5f6",
+      "size": 2377
+    },
+    {
+      "file": "app/(supergestor)/supergestor/page.tsx",
+      "sha256": "19c4f84f8a2c327ff3c9e84826c0cf85f3f10ae746f39390ab3e4fb3ec745317",
+      "size": 554
+    },
+    {
+      "file": "app/anuncios-editorial.css",
+      "sha256": "4c3f501399b1795912145c605e8b16833db207c1b21128ee00dae373dec97d98",
+      "size": 15457
+    },
+    {
+      "file": "app/api/contratar/status/route.ts",
+      "sha256": "e31ce772c756f1f983598ab7d322a96cc005c5626f11c13e93574f8b0904cde4",
+      "size": 1992
+    },
+    {
+      "file": "app/api/onboarding/transcrever/ao-vivo/route.ts",
+      "sha256": "341d7a8ec2e501884e9a6c83cc9a30241f69c08c401f7acb25a0ccbf99996a19",
+      "size": 2507
+    },
+    {
+      "file": "app/api/onboarding/transcrever/route.ts",
+      "sha256": "dbfd74b4f44fd95eb438b4807d835b25bca180a683a69aa874f12d4731bdc5df",
+      "size": 2921
+    },
+    {
+      "file": "app/api/webhooks/asaas-checkout/route.ts",
+      "sha256": "8be729257038073aa0d19084d56579178b631b6f44a6688a9fae2b16d9732d7e",
+      "size": 3671
+    },
+    {
+      "file": "app/api/webhooks/asaas-payment/route.ts",
+      "sha256": "1b6fb5ad78148dc0cab32844ba7c556e9bbc642dd41edb2cb9707f55ac062ff7",
+      "size": 351
+    },
+    {
+      "file": "app/api/webhooks/asaas-production-payment/route.ts",
+      "sha256": "e8c800de11ab530ad5b021f14a2a3c169ca222b9da913989bcd3a3cb8f4d697d",
+      "size": 377
+    },
+    {
+      "file": "app/auth/confirmar/route.ts",
+      "sha256": "71de9ae1b2cdbc0928719baaa2e126401bef0affaa15a270ff4c4e3f35aa47a3",
+      "size": 6129
+    },
+    {
+      "file": "app/auth/meta/callback/route.ts",
+      "sha256": "3be6ac793a632452722dddf0cc341121526d25af74586d538cb9db22eeff3c71",
+      "size": 4744
+    },
+    {
+      "file": "app/auth/meta/desautorizar/route.ts",
+      "sha256": "8427135a984a6363cfe6177495a75572950382a7b13d7c3c47cfc3f3e2e08a85",
+      "size": 3099
+    },
+    {
+      "file": "app/auth/meta/exclusao-de-dados/route.ts",
+      "sha256": "1444d8edf7e909a6c4ca5173f889a65c09fa8d6fceae68ee2fc2c9015a2dd52f",
+      "size": 5398
+    },
+    {
+      "file": "app/auth/meta/iniciar/route.ts",
+      "sha256": "230b7ce56fcd974b8ad74e3dc8700ddd1f832715d8cb59785852d19d43826385",
+      "size": 2853
+    },
+    {
+      "file": "app/contratar/FormularioContratar.tsx",
+      "sha256": "77c15b4d9e743a2b8a061d0bc4d164cb5ccce9c86a910b8e5dd512467daba015",
+      "size": 6433
+    },
+    {
+      "file": "app/contratar/actions.ts",
+      "sha256": "f6f786591c87bf95b46b08c3015450b73a57ab168c173716bbd4fe74af5867e1",
+      "size": 5227
+    },
+    {
+      "file": "app/contratar/checkout-hospedado.ts",
+      "sha256": "65011e01d94748a9a71b7b34a1978f824faddc833530677e76972e2887a6d287",
+      "size": 5673
+    },
+    {
+      "file": "app/contratar/contratar.css",
+      "sha256": "c9035f603d5598e8e4b798b53f0d7feec8d5bede5eedeaf88ad7239aa2d8b67f",
+      "size": 9249
+    },
+    {
+      "file": "app/contratar/loading.tsx",
+      "sha256": "74a41ad086ffb0ae023ce7127c32029cae5f57e688f87ee58735f1650875241c",
+      "size": 604
+    },
+    {
+      "file": "app/contratar/pagamento/CopiarPix.tsx",
+      "sha256": "1089d206f555b08de2db660979a379901c33df0a7d58619a539d422434a6500b",
+      "size": 420
+    },
+    {
+      "file": "app/contratar/pagamento/EstadoPagamento.tsx",
+      "sha256": "1f4ac56bc4af6fd8586d6af71e6a43674786a8502d06ec3c102bcc7aed14ba8f",
+      "size": 3579
+    },
+    {
+      "file": "app/contratar/pagamento/PagamentoFormulario.tsx",
+      "sha256": "7c658f0b44698cf7ab20d31df34e2c0f17f0dc1c4684c4a92522a5b33a56056f",
+      "size": 5421
+    },
+    {
+      "file": "app/contratar/pagamento/actions.ts",
+      "sha256": "a595cf136c6109a42da9ac693baeeff595307e1c515583ca44f25d0e3707ac3c",
+      "size": 444
+    },
+    {
+      "file": "app/contratar/pagamento/loading.tsx",
+      "sha256": "51cd24bf981a77cb7e8880d06428c047158b0768f1995ec16dbe21c9f055484f",
+      "size": 719
+    },
+    {
+      "file": "app/contratar/pagamento/page.tsx",
+      "sha256": "0196abbad7efc5e71734867fb964252c0ce814623d28286f70f180b94447cb75",
+      "size": 8129
+    },
+    {
+      "file": "app/contratar/page.tsx",
+      "sha256": "7043c461dda499710ff62a4e121748277a0b65bab65787c0eddb7d976fe6883e",
+      "size": 2887
+    },
+    {
+      "file": "app/contratar/retorno/page.tsx",
+      "sha256": "f2e6c743a31494b5b1222c91d5271ff4e9a68bbf7f8004292a8bcd9c63cbcc30",
+      "size": 785
+    },
+    {
+      "file": "app/criativos-editorial.css",
+      "sha256": "0ee1619c24296b52b2f89e52dff885d53343b67d23bb3a5e7bc987c2370a4074",
+      "size": 31662
+    },
+    {
+      "file": "app/editorial-conta-avisos.css",
+      "sha256": "65520fbebda7994cdd09028a0d21c6801d4d1b3f9ce4921652f47a8e91bbd4c6",
+      "size": 22611
+    },
+    {
+      "file": "app/entrada-editorial.css",
+      "sha256": "3512703601c017f50afd34b5187bc366cc49ed4fb2e5856e06fb89fc603b2b20",
+      "size": 18100
+    },
+    {
+      "file": "app/exemplo/[tela]/page.tsx",
+      "sha256": "9c9b231868fbbbd270592dead73754d9442813f1fb3903bcd75dbde873693ade",
+      "size": 22970
+    },
+    {
+      "file": "app/exemplo/_anuncios/PreviaClean.tsx",
+      "sha256": "da98e8e3b67538692ade80d23265de2b3f929adc850d9a9b6c3711c0dc02cdeb",
+      "size": 1933
+    },
+    {
+      "file": "app/exemplo/_anuncios/PreviaDeAnuncios.tsx",
+      "sha256": "f4264916c380be1bd654b817cb8a87718dd55bf38b6065e5a2ce26fc55a60f92",
+      "size": 2707
+    },
+    {
+      "file": "app/exemplo/_anuncios/previa-clean.module.css",
+      "sha256": "3129b2a8922e700e1d0f05a7feec5747b5fd3fee8fb9dc44672b1255da9a110d",
+      "size": 4947
+    },
+    {
+      "file": "app/exemplo/_avisos/PreviaDeAvisos.tsx",
+      "sha256": "482912bbb5d7726a2ddc18b7b7b75effd9a379c7ed65d11eaaf31b9aeb562566",
+      "size": 2751
+    },
+    {
+      "file": "app/exemplo/_bordas/Amostra.module.css",
+      "sha256": "9b301917bb2b56b53f46811f4c791870f948d34588cf00849d8a783024cbf4e4",
+      "size": 2952
+    },
+    {
+      "file": "app/exemplo/_bordas/Amostra.tsx",
+      "sha256": "6f8c9ead79fae11a7d7eb12723621f8a187648b24e6ec1be0b75949713880c1d",
+      "size": 10157
+    },
+    {
+      "file": "app/exemplo/_cadastro/Previa.tsx",
+      "sha256": "62eafca9dad561dc745174736b6f512861531e1af763f94f50ccf0c454fe2963",
+      "size": 1740
+    },
+    {
+      "file": "app/exemplo/_canonico/TelaCanonica.module.css",
+      "sha256": "af1141c7b3534ff8fc64fc2e15b6c912330a27854adc138b9ee6e30f5ef6495c",
+      "size": 7235
+    },
+    {
+      "file": "app/exemplo/_canonico/TelaCanonica.tsx",
+      "sha256": "1d9a461b556113312e68ec3dbeaa27ab95916dae093e952e770a86f7b8a89909",
+      "size": 13394
+    },
+    {
+      "file": "app/exemplo/_carregamento-inicio/Previa.tsx",
+      "sha256": "8c09882cb8aa594507892c3d19bf4f0f591fb04ab8870fb097c285d748ead31a",
+      "size": 3989
+    },
+    {
+      "file": "app/exemplo/_chegada/TelaDeChegada.module.css",
+      "sha256": "304f81a4b6508b426b510e5aec5fd922639b023ab85ec2d9bf21b1d01e2bed68",
+      "size": 5128
+    },
+    {
+      "file": "app/exemplo/_chegada/TelaDeChegada.tsx",
+      "sha256": "c168ae4eecbb30e7caeac142ef23bf201e543e9d06b091d1b08da28bb03f8b60",
+      "size": 8732
+    },
+    {
+      "file": "app/exemplo/_chegada/estado-de-chegada.ts",
+      "sha256": "d3d653318fdf1ef6f954b3e6df790e79b6e50a350130a10eabeee30be4d73c68",
+      "size": 3444
+    },
+    {
+      "file": "app/exemplo/_conta/ContaClean.tsx",
+      "sha256": "d0cdbce6619fee1790169b0814e954ce47b2964dc9772ad7426fbbd582e44f67",
+      "size": 4036
+    },
+    {
+      "file": "app/exemplo/_conta/PreviaDeConta.tsx",
+      "sha256": "d87cfacbb575b27bdb7954d6c8d43c713f889969b069f26f139cb35fbd826a54",
+      "size": 3913
+    },
+    {
+      "file": "app/exemplo/_conta/conta-clean.module.css",
+      "sha256": "d4c892a77e90dad00a3efaa14a67509bec6eb6754b4d4c124a2fd6080aacc0cc",
+      "size": 4733
+    },
+    {
+      "file": "app/exemplo/_contexto-criativo/Previa.tsx",
+      "sha256": "949e9d9624e010592cebc79279580abed734092cbc638375939cc30efc645453",
+      "size": 2060
+    },
+    {
+      "file": "app/exemplo/_criativos/PreviaDoPedido.tsx",
+      "sha256": "13f8e6729be8285e52207ed75e2044ae8380c039d42f9abaa75a0258c227b112",
+      "size": 3908
+    },
+    {
+      "file": "app/exemplo/_criativos/dados.ts",
+      "sha256": "b443d27eee7e426bd617f0b4609c4abd15367056c51a10f7bd367add6fa3e05a",
+      "size": 1304
+    },
+    {
+      "file": "app/exemplo/_criativos/previa-do-pedido.module.css",
+      "sha256": "46db46f1be1d8c9c3a0095d0cb6591243a8436865c68ddafe601bd39d3fd83ee",
+      "size": 2021
+    },
+    {
+      "file": "app/exemplo/_envio-onboarding/Previa.module.css",
+      "sha256": "dc2e8861e480e4f2c9f27808726930809780c81ef3f85bf6f49cf6cc41d8c3d3",
+      "size": 481
+    },
+    {
+      "file": "app/exemplo/_envio-onboarding/Previa.tsx",
+      "sha256": "d26536ec591b81561d55132ac6631c8560d71531272ee8000c32671042891966",
+      "size": 2999
+    },
+    {
+      "file": "app/exemplo/_geracao_fila/Previa.module.css",
+      "sha256": "6b1cc5161b9a2c482352c3621a58cd959482fa97322912c4d4d9be083b44c8ff",
+      "size": 4695
+    },
+    {
+      "file": "app/exemplo/_geracao_fila/Previa.tsx",
+      "sha256": "0e2a077d0dc48c398e04c402d65e29cd6f6ac3a8bf4ab148abf2b869fc4f0544",
+      "size": 9524
+    },
+    {
+      "file": "app/exemplo/_inicio_meta/Previa.tsx",
+      "sha256": "c1ab1b07e311ede1a150b234a3b88d463d0596be75e435884f57510cbb9cdc47",
+      "size": 2925
+    },
+    {
+      "file": "app/exemplo/_interacoes/Acesso.tsx",
+      "sha256": "bc35c0074872336f5846467a1624a21bc778548cf66c64aa10f7d3cced38d748",
+      "size": 592
+    },
+    {
+      "file": "app/exemplo/_interacoes/Previa.module.css",
+      "sha256": "56de7dc8cc17a6774ed7cd1cb65b96a892e89f2f8fcf6fd13abf4a9c5f5dc0c3",
+      "size": 1786
+    },
+    {
+      "file": "app/exemplo/_interacoes/Previa.tsx",
+      "sha256": "e2b6c138d2de703903f8428cd5b86f50bd508e97cbc8aaee304d377ca5cb44d7",
+      "size": 1925
+    },
+    {
+      "file": "app/exemplo/_material/CobrancaDoMaterial.module.css",
+      "sha256": "4ea215de5100d6e202cc4356fa798df920e7a7982289ba01551850164069f693",
+      "size": 5036
+    },
+    {
+      "file": "app/exemplo/_material/CobrancaDoMaterial.tsx",
+      "sha256": "dca2762e5caa1e1d2ae78d6a7598a86eb4f343e8e1f43f01bf6fdf798fb2e392",
+      "size": 9071
+    },
+    {
+      "file": "app/exemplo/_onboarding/Onboarding.module.css",
+      "sha256": "5f1ca64b562025c32d3a2ab53b7bf189a78460be91ba47999a95265aeeef35d3",
+      "size": 22997
+    },
+    {
+      "file": "app/exemplo/_onboarding/Onboarding.tsx",
+      "sha256": "8bab8304812f1d3fc53abb9f878086055cdc835bba3536014e8fe7ea2ba7b3cb",
+      "size": 87777
+    },
+    {
+      "file": "app/exemplo/_onboarding/classificar.ts",
+      "sha256": "eb5d49ca763dc5ea090ecb7397a370550bcfbd2e4a49cc8b34e18dc14585d2e5",
+      "size": 9787
+    },
+    {
+      "file": "app/exemplo/_onboarding/cores-da-logo.ts",
+      "sha256": "34a8317e49499a19f32e492d7e249b8447ee83e41337b95787ef16a8e77d76cc",
+      "size": 111
+    },
+    {
+      "file": "app/exemplo/_onboarding/custo-por-contato.ts",
+      "sha256": "0ab59a9eefcea8f482d73a346784c4c75ba5b5293777d944e752ca4f0fb892e6",
+      "size": 7955
+    },
+    {
+      "file": "app/exemplo/_onboarding/destino.ts",
+      "sha256": "1602780c36811fd2c7aa49f2ae1e7d92e28ad09738a9280c592bc2a2c84a3c6e",
+      "size": 8042
+    },
+    {
+      "file": "app/exemplo/_onboarding/perguntas.ts",
+      "sha256": "5987baf54ccebaaf8642f9f2e7fb5c2f21046ec39af84555f99c29a9c426ff73",
+      "size": 13944
+    },
+    {
+      "file": "app/exemplo/_onboarding/recados.ts",
+      "sha256": "bf37f43d8ceaec51aa0ef47a35a4c2fd7d73446e3ef6e93559391938c69fcb61",
+      "size": 3770
+    },
+    {
+      "file": "app/exemplo/_onboarding/validacoes.ts",
+      "sha256": "d6385c2c2980de41c81b862215db68e4faad7cb997c00772f846e8e98192e2c7",
+      "size": 6785
+    },
+    {
+      "file": "app/exemplo/_onboarding_conversa/Conversa.module.css",
+      "sha256": "6488c506247009ad4e77a793e914cdbd1ecb544116a37f45825280a986f3d45a",
+      "size": 4510
+    },
+    {
+      "file": "app/exemplo/_onboarding_conversa/Conversa.tsx",
+      "sha256": "9b665baf6592209e7b8bb8971688b54c8ed5ea2c1058a22f732e6ecd73c5895c",
+      "size": 5218
+    },
+    {
+      "file": "app/exemplo/_recepcao-inicio/Previa.tsx",
+      "sha256": "2b81cc5b00b270e3845f68b728279774283516d590b33c51ffcfc93b253e6fd9",
+      "size": 1544
+    },
+    {
+      "file": "app/exemplo/_redefinir/Previa.tsx",
+      "sha256": "51134628127a1a42d5d484241637301414c5eee12a2b9b0e6da90e2414b00f85",
+      "size": 552
+    },
+    {
+      "file": "app/exemplo/acesso/page.tsx",
+      "sha256": "80ab9e3bd73f838c49512d3fa9cf7116695c0fabf4a5194ffc62cdb7fb3ba0b6",
+      "size": 556
+    },
+    {
+      "file": "app/exemplo/api-classificar-nicho/route.ts",
+      "sha256": "7e14a3fb01a9c41dab5edade679fdda19159879e1974c04c8a87d6c0ebdf65fb",
+      "size": 7325
+    },
+    {
+      "file": "app/exemplo/api-transcrever/route.ts",
+      "sha256": "797464fee74b0f7532788a00bc827f84ca7edfe58a92d2e559522a024d17a6e5",
+      "size": 4949
+    },
+    {
+      "file": "app/exemplo/cadastro/page.tsx",
+      "sha256": "ac3709616970174517bc6c73ea8429554dc249c42601559807313a8dd05a987f",
+      "size": 473
+    },
+    {
+      "file": "app/exemplo/carregamento-inicio/page.tsx",
+      "sha256": "c3687736219f2ccca6f50c4c3c7f2d501d7208078171da3cae829a62e4844306",
+      "size": 602
+    },
+    {
+      "file": "app/exemplo/contexto-criativo/page.tsx",
+      "sha256": "457072b3c1ffb44e9aa3dad80381ea7aae84fe88fe0f5f9cbe123a6195a8f9d3",
+      "size": 265
+    },
+    {
+      "file": "app/exemplo/envio-onboarding/page.tsx",
+      "sha256": "d369c26ed0ebf08889a92d2fb2bb48ecb2194c824576a18ce3b893dc1cf9e4dc",
+      "size": 384
+    },
+    {
+      "file": "app/exemplo/geracao-fila/page.tsx",
+      "sha256": "373bb061821b9f56a2812023c93ae624693e9e3315cbd72d22271cb029f5205f",
+      "size": 259
+    },
+    {
+      "file": "app/exemplo/inicio-meta/page.tsx",
+      "sha256": "028b2adf3203f12c8331ff820ae8d8717d39d7f710854bf9a1c5951642a1c869",
+      "size": 422
+    },
+    {
+      "file": "app/exemplo/interacoes/page.tsx",
+      "sha256": "ee87b7358b59a116f0d0721f813359dab02550f2b525350e244e917b77e95392",
+      "size": 376
+    },
+    {
+      "file": "app/exemplo/mesa-gestor/PreviaLeitura.tsx",
+      "sha256": "ab4a53af7e38ea904b73b061c867930d0a4fcaab2e16822ec8c03e6e2f29d633",
+      "size": 3079
+    },
+    {
+      "file": "app/exemplo/mesa-gestor/dados-demonstracao.ts",
+      "sha256": "d2f1f69fc1d3fca942aca2bd1caa7217595fb91dd7b0f7d7db92de88a0d12a90",
+      "size": 4538
+    },
+    {
+      "file": "app/exemplo/mesa-gestor/page.tsx",
+      "sha256": "282b87d7e9d4f0d625a732fc4cd5bc7decf6bcb6b7483c891b5bb2e030595811",
+      "size": 1257
+    },
+    {
+      "file": "app/exemplo/mesa-gestor/previa-leitura.module.css",
+      "sha256": "131f0adfd843ea9b42b16c3a379ed01db57c095b417fe6ba2bae333e833e0e28",
+      "size": 1007
+    },
+    {
+      "file": "app/exemplo/recepcao-inicio/page.tsx",
+      "sha256": "ad2558fb8306e81a9fdbbe2fd5447029f553d817af5d9b0906269b18ce48f5f5",
+      "size": 588
+    },
+    {
+      "file": "app/globals.css",
+      "sha256": "53ef4eccc204073697591e89cbd43ceaec98bc03db0e905f2b45d9b3a1f31d6d",
+      "size": 189754
+    },
+    {
+      "file": "app/icon.png",
+      "sha256": "6f1cc8419a599b29c3dff03a48f6624efb053132eab3fb08e0f0832d02f266bd",
+      "size": 15725
+    },
+    {
+      "file": "app/inicio-editorial.css",
+      "sha256": "f927d39b99ffd2768f89bdee549a9531a452b769ddbb8a33e10f8e1e143fa0ba",
+      "size": 30487
+    },
+    {
+      "file": "app/layout.tsx",
+      "sha256": "fb128915774ddc4a4b8cd29bac3e82c785df603c91b2ff804099316b8b7396f9",
+      "size": 4305
+    },
+    {
+      "file": "app/page.tsx",
+      "sha256": "75857deedbd4871d14d8f9d6b84efb2ab8d38dd9beb915a0e5d718a9c7ef62ab",
+      "size": 1289
+    },
+    {
+      "file": "app/produto-editorial.css",
+      "sha256": "1ec53c7948e8a68fab8aeb610099cc1d0cc332a6000c6edfac0216de7e94055a",
+      "size": 14022
+    },
+    {
+      "file": "app/revops-editorial.css",
+      "sha256": "fc38bbe11eab30e8f8acc12da0a6e357cb9727411b35a4f16698dde1eca443b1",
+      "size": 8696
+    },
+    {
+      "file": "app/robots.ts",
+      "sha256": "1534d91a11f8717589704de77a40b2beb02c5b8156eb57b2de2737beed80a5ac",
+      "size": 959
+    },
+    {
+      "file": "components/agencia/AbrirCliente.tsx",
+      "sha256": "1aa87b4373fbac41952b3c4253e8c2cbeb9fd2dc31a2ca6bfd90fc6def0af2c1",
+      "size": 2176
+    },
+    {
+      "file": "components/agencia/CarteiraAgencia.tsx",
+      "sha256": "96afb4428034a858f07394f2dc7bc652c7d180f2adfed813c92eb3bfbde6db21",
+      "size": 5769
+    },
+    {
+      "file": "components/agencia/Comuns.tsx",
+      "sha256": "f21b19aaf6ff8511947abe08df73a16d7b345d19bb3b688e2e87c96616a44b2a",
+      "size": 2484
+    },
+    {
+      "file": "components/agencia/ContextoNoCasco.tsx",
+      "sha256": "50b5024f225630627597856bae102588946326e3c70ecdc962b8b3f92810187f",
+      "size": 1829
+    },
+    {
+      "file": "components/agencia/CriativosAgencia.tsx",
+      "sha256": "ce4d7dc424c150c219ab7fe4e239dc6a10670b6bc98dc007fb27eff3d4aab59f",
+      "size": 5174
+    },
+    {
+      "file": "components/agencia/CriativosDoCliente.tsx",
+      "sha256": "8a00f8532ae701696522b13e062549b1c9e82743d989217e915b09017b2bb786",
+      "size": 6116
+    },
+    {
+      "file": "components/agencia/GraficoInvestimento.tsx",
+      "sha256": "720154a429f09f8e77fec4a01d2e935cd60e2a133103ad7f6e8f7a7c91b84db9",
+      "size": 3558
+    },
+    {
+      "file": "components/agencia/InicioDoCliente.tsx",
+      "sha256": "3586f35ece32cd9d896f0af9f52788deeb04fb55ef415792d1318a0f6bca1e60",
+      "size": 8434
+    },
+    {
+      "file": "components/agencia/MiniaturaDaPeca.tsx",
+      "sha256": "80d396947fe2ca510f5ffd7c52b7a90936220c10ff46b13b34435c82f1caec7d",
+      "size": 1289
+    },
+    {
+      "file": "components/agencia/agencia.module.css",
+      "sha256": "3aefacc6cb99a317e25bcabdc1c37949acd62ea6fa160324c2336fdb8107ef55",
+      "size": 12885
+    },
+    {
+      "file": "components/agencia/inicio-cliente.module.css",
+      "sha256": "ae206c30a71ece687d286b98a57c494d1c93d9624ee88d4e364a7c4d1ce8464e",
+      "size": 4769
+    },
+    {
+      "file": "components/gestor/leitura/DadosDaConta.tsx",
+      "sha256": "930b5fd868875b9eb815a78544629e90e438662c92b63493d09348624b6fc1d7",
+      "size": 8083
+    },
+    {
+      "file": "components/gestor/leitura/LeituraDaConta.module.css",
+      "sha256": "d0142cf414eb7e3bf87fe8880b6d5d2e219d36181004f8a3ee90d718bae69731",
+      "size": 3562
+    },
+    {
+      "file": "components/gestor/leitura/LeituraDaConta.tsx",
+      "sha256": "cd2f8f221c8098397008d56e43046d12aac839d93ebd37f5c82ee6f82e032c5d",
+      "size": 1244
+    },
+    {
+      "file": "components/gestor/mesa/AnaliseConta.tsx",
+      "sha256": "303fc47f2547b1f3f4bfcf603e3326143048bc02277ff771e7d276cd56e7ded6",
+      "size": 18201
+    },
+    {
+      "file": "components/gestor/mesa/MesaDoGestor.module.css",
+      "sha256": "502436cc8abb7c017726adbc9453c47a22d783eafa0a9720ca523700001c5f24",
+      "size": 19257
+    },
+    {
+      "file": "components/gestor/mesa/MesaDoGestor.tsx",
+      "sha256": "f7738bf6a144ece62e101ac7d3769c13580716546b761ed3b6c4f0021b4cd677",
+      "size": 12936
+    },
+    {
+      "file": "components/gestor/mesa/elementos.tsx",
+      "sha256": "8a1568f6dec00cb68d9615022a77cf51e1c7a689ee735e72fed3ecdb81b6469a",
+      "size": 6924
+    },
+    {
+      "file": "components/seguranca/Turnstile.tsx",
+      "sha256": "589fd6fbf344ad02f77837d714601c006fbb03c771a0a68e63d6af5015ed81b7",
+      "size": 1481
+    },
+    {
+      "file": "components/ui/Bubble.tsx",
+      "sha256": "02e12cf6382828bf13a2990b50e9d48b3ceada268a652e4a55025e32dd8258a6",
+      "size": 515
+    },
+    {
+      "file": "components/ui/Button.tsx",
+      "sha256": "1612adeb5720af573c1d18a624d4851c9650e159d6c24bca4231512ae3ad1f09",
+      "size": 656
+    },
+    {
+      "file": "components/ui/CampoDeTema.tsx",
+      "sha256": "b20777f72e1eb53e89e6930ec88e83baf568b96712be3ac45eef5a22da1eea48",
+      "size": 1343
+    },
+    {
+      "file": "components/ui/CarregamentoDeTela.module.css",
+      "sha256": "c2029c85936b51c14909334cf03719f2d8b43dd2d9e449b7a962aa8985be5167",
+      "size": 1885
+    },
+    {
+      "file": "components/ui/Casco.tsx",
+      "sha256": "4d004e96e57ca1a9c4c9b05dd4cc30ebc20ea8323938f525b3b7998f63c1113f",
+      "size": 9913
+    },
+    {
+      "file": "components/ui/CriteriosSenha.tsx",
+      "sha256": "17df7bc2b1532961158f5102c0b3603bbc269866683e3fe1ae757099abbedd2f",
+      "size": 842
+    },
+    {
+      "file": "components/ui/EntradaEditorial.tsx",
+      "sha256": "06877338159708d1045a3e89fc069514100424072751664ada90f7daa973d261",
+      "size": 1890
+    },
+    {
+      "file": "components/ui/EsperaLocal.module.css",
+      "sha256": "379f22687143fe7b82c8a4cebc5dd739ceea04d0cad4e961a5251415dba6180e",
+      "size": 523
+    },
+    {
+      "file": "components/ui/EsperaLocal.tsx",
+      "sha256": "df53a57eb003a1f79b84dddaaec1c8ed38a9e352e2d6ad818b271ae017d82164",
+      "size": 1374
+    },
+    {
+      "file": "components/ui/FaixaReconectar.tsx",
+      "sha256": "67e9c501f54c807f644c862c79470a97e5331b8a2565e2a5672857723adf6055",
+      "size": 2347
+    },
+    {
+      "file": "components/ui/HeroDaEtapa.tsx",
+      "sha256": "5a0ba4b5fdfb8e36c89e00ecef10c536902f282fc58af8472df35bf1d1236e0a",
+      "size": 1383
+    },
+    {
+      "file": "components/ui/IconeVisibilidadeSenha.tsx",
+      "sha256": "b19e2793b70b7a741c3b0fec7a66cabfcfe56ad7193ef1b027d28a9013517a7c",
+      "size": 378
+    },
+    {
+      "file": "components/ui/ListaNegociosMenu.tsx",
+      "sha256": "ebc873d44d86fd9b60e6039d3e8e60137eadc21d79739c98c890ee109b1b7abe",
+      "size": 741
+    },
+    {
+      "file": "components/ui/Marca.tsx",
+      "sha256": "fb3106506187fa3b598ca751283bef1d605b4655dfc0cb005c776a97e54ae0b9",
+      "size": 3778
+    },
+    {
+      "file": "components/ui/NavItem.tsx",
+      "sha256": "080b2c4dd67eeb2407243ef173b97b24d8cf86e734556bd408f708e840b506c1",
+      "size": 1287
+    },
+    {
+      "file": "components/ui/NavegacaoCarregando.module.css",
+      "sha256": "87ded407c586ed5afcf6807fe63803251fd1b86f82e6f3d8d2a3988fb08723f8",
+      "size": 654
+    },
+    {
+      "file": "components/ui/NavegacaoCarregando.tsx",
+      "sha256": "32cc636c793fd4b4ee100094c32697b88c357eae58b55c74bc5dae879c65ed6b",
+      "size": 1846
+    },
+    {
+      "file": "components/ui/NumeroQueConta.tsx",
+      "sha256": "f9af30ddcbe1903b36252913cf3455dbc1b331df8b9ffd65c0583f6e7c761a54",
+      "size": 2613
+    },
+    {
+      "file": "components/ui/PendenciasDoNegocio.tsx",
+      "sha256": "e15f7c1742d2d738ea9e371a8c8e60d5f5cb52bfa3aefb98b044ad96d0e11de5",
+      "size": 3774
+    },
+    {
+      "file": "components/ui/Pill.tsx",
+      "sha256": "8872d00a560bae234ae6dfe2cade3b7a0d078a51027de651cea64846a2394a5d",
+      "size": 1750
+    },
+    {
+      "file": "components/ui/PixelMark.tsx",
+      "sha256": "0e8dd15a0d6944757f37405a7d3881fd0574b976cea14dd1f1869a13a5ac5703",
+      "size": 1249
+    },
+    {
+      "file": "components/ui/PreferenciaDeTema.tsx",
+      "sha256": "f0dea1dbaca71e1a333e2cba490eaf555a704068645b29cec7ed234c7c9321af",
+      "size": 381
+    },
+    {
+      "file": "components/ui/ProofCard.tsx",
+      "sha256": "ba9be4d03522b544ac0ddad2b28120b83961e6cf6198c91b5a0adbcd705b8c55",
+      "size": 422
+    },
+    {
+      "file": "components/ui/Saudacao.tsx",
+      "sha256": "ed943167a484c612d6bcea28767e51bf93192527757dfeafb6a5e16fd5c018b4",
+      "size": 1884
+    },
+    {
+      "file": "components/ui/SeletorDeAtividade.module.css",
+      "sha256": "54c4ef6960c02d07d13e40d19b107483cc89fc758b27acc40be5ce5add052a23",
+      "size": 1846
+    },
+    {
+      "file": "components/ui/SeletorDeAtividade.tsx",
+      "sha256": "f8aa0c65016e392851476053562d424de77c327aae23783cf5bb91c45583e962",
+      "size": 5442
+    },
+    {
+      "file": "components/ui/SeletorDeNicho.tsx",
+      "sha256": "2a56e3977e6fce083c419b1666a28b811e0a13d1da89d1c4d857ecfb77d46a3e",
+      "size": 9775
+    },
+    {
+      "file": "lib/agencia/caminho-da-peca.ts",
+      "sha256": "29bca44a863fd75773fff8934851f254106172fa2a9c102396832655e4ac1349",
+      "size": 506
+    },
+    {
+      "file": "lib/agencia/contexto.ts",
+      "sha256": "619e2505c9a6f8f570f1f786437014f208af57237ba611a7bb44c95ffaf5fac7",
+      "size": 6129
+    },
+    {
+      "file": "lib/agencia/da-sessao.ts",
+      "sha256": "847847455bdb741060871861a283ef7be830d669bd7c4e8c0b2c4d39e6d5b0aa",
+      "size": 6248
+    },
+    {
+      "file": "lib/agencia/entrada.ts",
+      "sha256": "bafe7ba3836f9c109f2652594e998fe34a42057f50b86d621c452b8ad0c8455e",
+      "size": 873
+    },
+    {
+      "file": "lib/agencia/habilitacao.ts",
+      "sha256": "62e1ea7da47364b71e071b972d45564688b1db50299d920d876ee0602e906626",
+      "size": 1017
+    },
+    {
+      "file": "lib/agencia/identidade-do-menu.ts",
+      "sha256": "9a4b5661ac8f1f218b29ee56e6da521eb3ad7914563ed6d86b8c9effd104de8b",
+      "size": 591
+    },
+    {
+      "file": "lib/agencia/resumo-da-sessao.ts",
+      "sha256": "970045c891a156c8fdef2024a39a838db75c91e488c8a44e09d8934655523e4e",
+      "size": 1297
+    },
+    {
+      "file": "lib/agencia/resumo.ts",
+      "sha256": "e05acbfd7ad3af9e2ebd4d905b3357c9f1b27d5af7127cb32eec959d3eebc10e",
+      "size": 3399
+    },
+    {
+      "file": "lib/agencia/vinculos-da-sessao.ts",
+      "sha256": "2aae10d0e14a531dfd13ee2814cef9ab9ad59c319fed526f6769842da28c2780",
+      "size": 1133
+    },
+    {
+      "file": "lib/agencia/vinculos.ts",
+      "sha256": "174411cff5d51632812cd8a5147bc857acaffe0e153f5fba541c27ce738573f2",
+      "size": 3167
+    },
+    {
+      "file": "lib/agenda/conciliacao.ts",
+      "sha256": "7b000c456d50880d8b4292e889c68b083b3c88f1c0e37522b44b01feac1d54ab",
+      "size": 6931
+    },
+    {
+      "file": "lib/agenda/descricao-reuniao.ts",
+      "sha256": "1e2d62b2f78e74dbdf70ff3289cf5173972e3e09ebe78ca12d57ae96e8dbfd14",
+      "size": 1854
+    },
+    {
+      "file": "lib/agenda/falhas-criacao.ts",
+      "sha256": "6bb5c70239d657855cf54a7f626bb3da5f29b214bfc04d9699b9f4af1a0a6a70",
+      "size": 543
+    },
+    {
+      "file": "lib/agenda/google.ts",
+      "sha256": "92a1d930625c2d568db38041018e5774ba7aa3b2c2c153ca92fa81d43ae9557c",
+      "size": 10314
+    },
+    {
+      "file": "lib/agenda/horarios.ts",
+      "sha256": "35ab9be02551071a1b53cefa0d64612e975db850484fa591ec400b789da6a004",
+      "size": 1113
+    },
+    {
+      "file": "lib/agenda/lembretes.ts",
+      "sha256": "57ac21f58af3ff4f47b46233fb689715d0f93ddb25b55c7e02188311aafc5c39",
+      "size": 1573
+    },
+    {
+      "file": "lib/agenda/regras.ts",
+      "sha256": "5d0cca13cc756fc72135b18bddee0cb5159c1d06c74165721540e18f551922c7",
+      "size": 4579
+    },
+    {
+      "file": "lib/agentes/campos.ts",
+      "sha256": "20c5fcb8f69227c52e01e7dc42c5150f626ba743bd5728eeb73752258fd2c5ec",
+      "size": 11297
+    },
+    {
+      "file": "lib/agentes/erros.ts",
+      "sha256": "8390280bf46af1016bc011ede5b4b3575dfa0bda54023725245239c389ada4d2",
+      "size": 3937
+    },
+    {
+      "file": "lib/agentes/esquema.ts",
+      "sha256": "cb3b346b882340da56843a06a7b7c0a932848578d98a194803be2e8fd6c5bd9a",
+      "size": 3646
+    },
+    {
+      "file": "lib/agentes/extrair-perfil.ts",
+      "sha256": "f29c9d5c66d5bd66ccf1706c3fd41e3cc2fb73f8153fc89864fcff82b06e218f",
+      "size": 7563
+    },
+    {
+      "file": "lib/agentes/numeros.ts",
+      "sha256": "eea304798580cb941cb7eaecc2ec7ab4a6d5872f2300a8819c6e104521db8ab4",
+      "size": 5399
+    },
+    {
+      "file": "lib/agentes/proposta.ts",
+      "sha256": "422e929c229b5be02a2642967737bb3cdfeaf2f7672d49c882b7769a4cacc646",
+      "size": 5926
+    },
+    {
+      "file": "lib/agentes/revisao.ts",
+      "sha256": "968d52a149ec38b85950fc7fd45326442623268af9d9af185f3b75e08997db55",
+      "size": 10758
+    },
+    {
+      "file": "lib/agentes/verificar.ts",
+      "sha256": "1ece59acd6fadb1c04ae11b9bb2f589907a36c91ee467497480243b0bf3b7277",
+      "size": 6292
+    },
+    {
+      "file": "lib/alertas/pendencias.ts",
+      "sha256": "518cf2ce6f8a031bceb529911ab16468b20ff4eb69892631abdf4ba51bb96909",
+      "size": 948
+    },
+    {
+      "file": "lib/anuncios/cobertura-diaria.ts",
+      "sha256": "637285d2abb4eaaa5367807f984389894e0f4715990355669d28d77016d40b01",
+      "size": 2911
+    },
+    {
+      "file": "lib/anuncios/contrato-meta.ts",
+      "sha256": "24bb92a99ea7be11fe14f58c28781c1302abdc2f36dbfa0170303e7cc97f3b67",
+      "size": 10833
+    },
+    {
+      "file": "lib/anuncios/conversas-meta.ts",
+      "sha256": "3e4ceb47ef807e2cb91b286b5997f8dbd15570d60766ce7735909dc1033926d9",
+      "size": 1215
+    },
+    {
+      "file": "lib/anuncios/intervalo-amplo.ts",
+      "sha256": "9b24fdffa6bda0ccb7c7561c93454801cbb4b6103d49915409c8c66f3d593366",
+      "size": 4662
+    },
+    {
+      "file": "lib/anuncios/lista-cliente.ts",
+      "sha256": "eccaf37e87432fba7faad785924984db97ac11d5459a2283b1fb65cd49ce4d07",
+      "size": 2452
+    },
+    {
+      "file": "lib/anuncios/retorno-login.ts",
+      "sha256": "24a269fb154e684b68fa39cdf227f7785460b61bfa55bd5e4721fc7df00cc97c",
+      "size": 1106
+    },
+    {
+      "file": "lib/auth-destino.ts",
+      "sha256": "2d83624c31313fab3fb62a3202976a38ebd7335e5ca57e5d401e0f70ed493ef2",
+      "size": 603
+    },
+    {
+      "file": "lib/auth-errors.ts",
+      "sha256": "08ced254cabdaf50b3579ac98ca732b3ded5ad564547e1b264bd028b0a6538e9",
+      "size": 8230
+    },
+    {
+      "file": "lib/auth-senha.ts",
+      "sha256": "10f25358cb3c2f72069b76d79cae54a5766bb19854626d133ca88321f06ac380",
+      "size": 1900
+    },
+    {
+      "file": "lib/backend/anuncios-do-negocio.ts",
+      "sha256": "49b029145dd1eb6f77c4309ab31f1ec72f94847507fc8b03f1796ccf26400a62",
+      "size": 7410
+    },
+    {
+      "file": "lib/backend/ativacao.ts",
+      "sha256": "ea95b784efcdf154f09117c55fea72c5b48e77d6256e0e97fe1df9394c89d9a6",
+      "size": 10027
+    },
+    {
+      "file": "lib/backend/cadastro.ts",
+      "sha256": "c5ae83f6cfd224ce32d01ad3c5319ad073e6e951d90522bc988039c199f792a4",
+      "size": 6958
+    },
+    {
+      "file": "lib/backend/cliente.ts",
+      "sha256": "5fa5a1fa295b0c5e19722dea5bad09797ff7d1d8c169084a21ad62cadb3d4222",
+      "size": 11195
+    },
+    {
+      "file": "lib/backend/criativos-do-cliente.ts",
+      "sha256": "baa2b51f514edc1824e18fd7e97ac2105b4947f010280d5bb93a062146909089",
+      "size": 10419
+    },
+    {
+      "file": "lib/backend/dia-seguinte.ts",
+      "sha256": "1c5462e960a9265f11aff39ef40c8e9ad7ef10331e279d291cce49d8788d897a",
+      "size": 14168
+    },
+    {
+      "file": "lib/backend/erros.ts",
+      "sha256": "cf39145a3b7d3d839c2ffcf0e390cf5a6075401806a955849c08c43e45b5f05b",
+      "size": 9350
+    },
+    {
+      "file": "lib/backend/execucoes.ts",
+      "sha256": "0b7630c636a491b653fb57596d7140300879a195a63483b11c5ec050d906c636",
+      "size": 11287
+    },
+    {
+      "file": "lib/backend/index.ts",
+      "sha256": "476262d09c9fb47bea503aa0c87b977efce3b79454ef62e64fb4b632d66dbc0b",
+      "size": 5005
+    },
+    {
+      "file": "lib/backend/metricas-da-carteira.ts",
+      "sha256": "bd9a0dcac583a6bf22b3a9da2a162bdfb53ecd5897410dfd33fdac25cc6f6b7f",
+      "size": 3573
+    },
+    {
+      "file": "lib/backend/nichos.ts",
+      "sha256": "8b7ba7af92f26d3d46ea2ccef4c147a7024f8195d813283f4bff22e1b4c3311d",
+      "size": 5287
+    },
+    {
+      "file": "lib/backend/pre-requisitos.ts",
+      "sha256": "9cbef31fc130cf0c5031f9cadfbc180274bf9d0e3c8b547f36f9286b8fa02894",
+      "size": 4674
+    },
+    {
+      "file": "lib/cadastro/consultar.ts",
+      "sha256": "f5ce413878692a90351620571c6e67acd2d1f49a6c87c6989c3fecd478475238",
+      "size": 1539
+    },
+    {
+      "file": "lib/cadastro/montar.ts",
+      "sha256": "c2399dec54b76ded28640d1b54dc9e65d57f9a2118a552ca2b237f25ba229250",
+      "size": 34502
+    },
+    {
+      "file": "lib/cadastro/pendencias.ts",
+      "sha256": "c540339d94939a723d3eea38219cbd832708e57f157b5b3ee5b665e2c9d270a8",
+      "size": 7380
+    },
+    {
+      "file": "lib/cadastro/procedencia.ts",
+      "sha256": "bb922f8c3713ccd93e999ba5d57c5cf855bc87054a6c0717e8d55ada01b112cc",
+      "size": 4340
+    },
+    {
+      "file": "lib/campanha/ativacao.ts",
+      "sha256": "dbde75f8bce578635cf7f75ba57741b5180704eb5f0c61f27cc3f777b15a82d1",
+      "size": 18121
+    },
+    {
+      "file": "lib/campanha/carimbos.ts",
+      "sha256": "e7d5aa28dc4d3a9b9338509501a0d51848bafff6557138a53a7f5e1fbde33256",
+      "size": 3744
+    },
+    {
+      "file": "lib/campanha/pre-voo.ts",
+      "sha256": "80f64bdac9f319cecff53dfd823646a9144f62ec9c178f18d10649712c9fb3c5",
+      "size": 11823
+    },
+    {
+      "file": "lib/comercial/oferta.ts",
+      "sha256": "7bdf332054092f35427def8f658537f1c27892ec62c56435096970390f04109e",
+      "size": 1496
+    },
+    {
+      "file": "lib/contratacao/acesso-contratado.ts",
+      "sha256": "636d695c289f0e98d71c89d941562b960be253acd64f95b22d4281ba0278cf8d",
+      "size": 1530
+    },
+    {
+      "file": "lib/contratacao/acesso.ts",
+      "sha256": "c9721ebac1d4e4fb2a237622c1722871900c7bfbb2a084f135d42a683ed20cb9",
+      "size": 2560
+    },
+    {
+      "file": "lib/contratacao/ambiente-checkout.ts",
+      "sha256": "e87950ade3ce79c743a87be383c3423654957293c3fefd03aac0961e51dc2437",
+      "size": 1812
+    },
+    {
+      "file": "lib/contratacao/ambiente-producao.ts",
+      "sha256": "82e23eee5f42d9d46da1a15ae659dc1d699222a1595c7ee82ba41bd53635e8ab",
+      "size": 3218
+    },
+    {
+      "file": "lib/contratacao/asaas-eventos.ts",
+      "sha256": "5ea35959cb18b8e01859ae8b6b13f0d81b3b347248f266bba2fe514a2cd00d5b",
+      "size": 2541
+    },
+    {
+      "file": "lib/contratacao/asaas-producao.ts",
+      "sha256": "d50b923e1204729c43b3ea1ad8b898698fdf3601c071dd42363a96c6c5d65a5c",
+      "size": 1934
+    },
+    {
+      "file": "lib/contratacao/asaas-sandbox.ts",
+      "sha256": "227993b4105bee4e59679c82681c07d574922dbeaf34396c15f8e41bcfd11e24",
+      "size": 2077
+    },
+    {
+      "file": "lib/contratacao/assinatura-apos-3ds.ts",
+      "sha256": "b8a2f40593c62115a971abcaa0fae78934fbda5401d3c9fc096b2586b57fde2c",
+      "size": 4740
+    },
+    {
+      "file": "lib/contratacao/cadastro-contratado.ts",
+      "sha256": "636a6b985e53422cd6cd89a29d23cc88e63e18ddccfe29db74230f98b9a87ffd",
+      "size": 2207
+    },
+    {
+      "file": "lib/contratacao/cadastro-por-compra.ts",
+      "sha256": "e897a787f22d0cb9850acfdccdbd652a2dc0bd6882e8dbdade42460ae166f679",
+      "size": 1422
+    },
+    {
+      "file": "lib/contratacao/cartao-3ds.ts",
+      "sha256": "2d1309fe62a9989e9d5d6edb645e5501e79661dc34ecb62be930020bfd3bda13",
+      "size": 2304
+    },
+    {
+      "file": "lib/contratacao/checkout-evento.ts",
+      "sha256": "e6a3d635c14b137379fdf34c203191f1c53984bed8564b178c1ab98460a4d382",
+      "size": 2330
+    },
+    {
+      "file": "lib/contratacao/competencias-fiscais.ts",
+      "sha256": "44bc6f9496c20ac6f43eb99aafd062e261ee36baa64ba3f84a5498cb42e9c853",
+      "size": 1933
+    },
+    {
+      "file": "lib/contratacao/confirmacao-canonica.ts",
+      "sha256": "ab93d8b14ff27e4ad153c41b9e9d645c1a57f6d15f897acbe04e0e35ad704c6d",
+      "size": 1590
+    },
+    {
+      "file": "lib/contratacao/consultar-estado-pagamento.ts",
+      "sha256": "02734b1810ee3a3577dc71121eacae38cdb05af16cd3c1320d642bd542601706",
+      "size": 1220
+    },
+    {
+      "file": "lib/contratacao/conta-acesso-contratado.ts",
+      "sha256": "232232301b1b1a5382a18d3e1d35d95c51de547b8ed040c0c3197b76f0e2ca7f",
+      "size": 1907
+    },
+    {
+      "file": "lib/contratacao/dados-cartao.ts",
+      "sha256": "3d0b4e026b18cc5e5fb4b8978625c5528f73dfca501f94721be4f45e27f5eeb2",
+      "size": 1915
+    },
+    {
+      "file": "lib/contratacao/direito-por-pedido.ts",
+      "sha256": "adf909f68919b897515c080ada87aed2c38a547c01dafb6cdfd28a7833307fe0",
+      "size": 1128
+    },
+    {
+      "file": "lib/contratacao/documento-contratante.ts",
+      "sha256": "e5ef7be18b170ea681f1c25999cef5ccd18faad847dca196047bfe14f8fbc40e",
+      "size": 2437
+    },
+    {
+      "file": "lib/contratacao/documentos.ts",
+      "sha256": "480c29dfa4ac84849506e81aacfdb7bc14179feefbad29ea779342d55c3caf7a",
+      "size": 568
+    },
+    {
+      "file": "lib/contratacao/email-pagamento.ts",
+      "sha256": "fd228ece29ff46db61f1876a658b3b693912160008a77fc942b1aa4bd421e6c8",
+      "size": 3528
+    },
+    {
+      "file": "lib/contratacao/ensaio-encerrado.ts",
+      "sha256": "a18393c9edb6ddd2b7247f938d918606938302ed72e0b9674af4bd075027a622",
+      "size": 6102
+    },
+    {
+      "file": "lib/contratacao/estado-pagamento-publico.ts",
+      "sha256": "127ded3e950dae72e801da4b4a2a8318eedc3ba797df0af81ec5fbfe5f8465fb",
+      "size": 3023
+    },
+    {
+      "file": "lib/contratacao/estado.ts",
+      "sha256": "c82c963845e1e4b6676a680afa14c257737655536099d749016e5fb6b753bb45",
+      "size": 2230
+    },
+    {
+      "file": "lib/contratacao/evento-financeiro.ts",
+      "sha256": "7bff3c8107dfceac6426437070a72dd61f563e7523c90add619133eb57b6b029",
+      "size": 2541
+    },
+    {
+      "file": "lib/contratacao/evidencia-manual-servidor.ts",
+      "sha256": "b5aa520c9edddedfe9613d75e35d0cb6430abdfe2aa060aa6a4c9f85bc244761",
+      "size": 1989
+    },
+    {
+      "file": "lib/contratacao/evidencia-manual.ts",
+      "sha256": "b0ec918b9526ade3050ae99e0bc614512d6bc2c241551f53a426581aacc5c922",
+      "size": 3582
+    },
+    {
+      "file": "lib/contratacao/fluxo-cartao-mensal.ts",
+      "sha256": "4def1ccbb488a9453f912d1c932d742fc9557cd4ce782a4c2ff1b1b86c215b67",
+      "size": 2724
+    },
+    {
+      "file": "lib/contratacao/iniciar-pagamento.ts",
+      "sha256": "fb9cd23ac8a7a7e4b7ea79c04daab49e3ec3ada83a012b7aa73b12fa2fc229f1",
+      "size": 14271
+    },
+    {
+      "file": "lib/contratacao/origem-asaas-servidor.ts",
+      "sha256": "ee9b4cf6bce92d3ada77d441b2964f8d9a62d677e1a191a2cb3a17b1779571df",
+      "size": 829
+    },
+    {
+      "file": "lib/contratacao/origem-asaas.ts",
+      "sha256": "e3b81ad3ccb2b3723cd24400deb00c0150af394af0496fa99e84aee435dfe78c",
+      "size": 588
+    },
+    {
+      "file": "lib/contratacao/pagamento-evento.ts",
+      "sha256": "82fc8e2923ab6ca60407eba04a75b5e3b7b3016a11d05d19b0f7a45283f85d4e",
+      "size": 2420
+    },
+    {
+      "file": "lib/contratacao/pedido-assistido.ts",
+      "sha256": "61a7da96ac84a2826be1598550a9d3a6144542004d5f0893c4592d6cd9a467f4",
+      "size": 4595
+    },
+    {
+      "file": "lib/contratacao/preco.ts",
+      "sha256": "a42f68e6da126fd6e89e1aa6f941d78e2cf8b477dc4daaa30d910877da01f205",
+      "size": 1155
+    },
+    {
+      "file": "lib/contratacao/preparo-assinatura.ts",
+      "sha256": "ba2550169807b97c4abb49e697ded055dc5363b752bd203c2ecc263816f796b8",
+      "size": 1893
+    },
+    {
+      "file": "lib/contratacao/processar-assinatura-3ds.ts",
+      "sha256": "2a097799beec81b0ee8bb12bae2dc48514a85902ecd7474b26de02136f167ce4",
+      "size": 4716
+    },
+    {
+      "file": "lib/contratacao/processar-email-pagamento.ts",
+      "sha256": "9440d52354241cb2f91f948c7a967b6699c397e55165e4891ee8b50c8a4b0287",
+      "size": 6250
+    },
+    {
+      "file": "lib/contratacao/provedor-compra.ts",
+      "sha256": "571903c65cde16a611475f3a785bd4cdf9b5a27dfa81311ae55d1bb5280feeaf",
+      "size": 1937
+    },
+    {
+      "file": "lib/contratacao/qualificacao.ts",
+      "sha256": "db7083fafe865b63e7cd5509889fc7ba56ed02e90d0bc128f12b3e16e27252f6",
+      "size": 2809
+    },
+    {
+      "file": "lib/contratacao/retentativa-cartao.ts",
+      "sha256": "f60a604a69abac7aea8a7630abd568d2d5496498430f96d1e2010440c7c34424",
+      "size": 724
+    },
+    {
+      "file": "lib/contratacao/trava-campanha.ts",
+      "sha256": "d506ae5f5a648a5e4e82370b83d46c2d552873cfffc4325fb8ef411c610d9ce8",
+      "size": 2336
+    },
+    {
+      "file": "lib/contratacao/url-checkout.ts",
+      "sha256": "46f375370d52e90c0b3ee3a68752c8b83f2229912e36f0addf804f2b60adfdda",
+      "size": 379
+    },
+    {
+      "file": "lib/contratacao/vincular-core.ts",
+      "sha256": "25badecc7482ea478c5e22f9cd06e7f736add205f98d3ec068be31f753b80dcb",
+      "size": 3722
+    },
+    {
+      "file": "lib/contratacao/vincular.ts",
+      "sha256": "233b4c8405717467a69c595d56d6298f975633f50a5d92a8088da5a4788b25c8",
+      "size": 776
+    },
+    {
+      "file": "lib/contratacao/webhook-pagamento.ts",
+      "sha256": "7f57b14d2e78a9e63ff86dc72a18518195c87304c91728a84ffcb4454179851e",
+      "size": 10650
+    },
+    {
+      "file": "lib/criativos/briefing-geracao.ts",
+      "sha256": "0d4a7bdc1f5bb9600a074fabf5768a469e10b0e5ec2f5c93aa3566b59f2412de",
+      "size": 7306
+    },
+    {
+      "file": "lib/criativos/carregar-marca-da-sessao.ts",
+      "sha256": "df883542c54aeb9263096596c99e5d15b6067fa949cd999e133ae182bb932453",
+      "size": 3675
+    },
+    {
+      "file": "lib/criativos/contexto-do-negocio-da-sessao.ts",
+      "sha256": "a9ba728504900d712903a32cb8cfab8497ca9886cf4854374603c486bbab53de",
+      "size": 1793
+    },
+    {
+      "file": "lib/criativos/contexto-do-negocio.ts",
+      "sha256": "5ee25d86ad166cdcbdfb42db6bb0b189d207db24e43378285f02945c0baa5f60",
+      "size": 3050
+    },
+    {
+      "file": "lib/criativos/documentos-geracao.ts",
+      "sha256": "bd8d3456737233f84f0abc237a0ae8cc804f063357e3d66f925d947a7f009c80",
+      "size": 1754
+    },
+    {
+      "file": "lib/criativos/envio.ts",
+      "sha256": "ca2d8047fd5bb488235999a09626136a82dbc8c0bbf9a97dc98717c1c50dabc2",
+      "size": 10855
+    },
+    {
+      "file": "lib/criativos/espera.ts",
+      "sha256": "2db49b44fdc920426c52827a87fbeef48edbcddccbed6de23b5de8f7862bfcfe",
+      "size": 496
+    },
+    {
+      "file": "lib/criativos/galeria-da-sessao.ts",
+      "sha256": "f2061195e9b10380273be3168e8f2463296d8bd1ce2aff801d09cccc2dd29479",
+      "size": 12686
+    },
+    {
+      "file": "lib/criativos/geracao/backend-da-sessao.ts",
+      "sha256": "76a086874e82b6efe3b9acb991cc5f10614d9e9f53e92317d1743e6afef75073",
+      "size": 7142
+    },
+    {
+      "file": "lib/criativos/geracao/configuracao-app.ts",
+      "sha256": "35e136d84cbcbdf8db779ffe96a07fef917929f2dfc8f3d79c1ee1dee638cc38",
+      "size": 644
+    },
+    {
+      "file": "lib/criativos/geracao/contexto-referencia-publica.ts",
+      "sha256": "60c7f338d1eb21d206f1460581842fb3ae0b78880581f914bb4ea66b87775f98",
+      "size": 19231
+    },
+    {
+      "file": "lib/criativos/geracao/contexto.ts",
+      "sha256": "50f59b6cdf111c12fa63bbab788c7e203cbf6102574bdac9de07587fd66bbab8",
+      "size": 4798
+    },
+    {
+      "file": "lib/criativos/geracao/contrato-fila.ts",
+      "sha256": "393622740d2c231a1d6243feed9a7f041d6cdaac19ef853e485c8c9d559e8780",
+      "size": 8137
+    },
+    {
+      "file": "lib/criativos/geracao/imagem-privada.ts",
+      "sha256": "a454df5acfb234017d983f8989e5992f83bd9f34557cfc85a9e5e38c752736db",
+      "size": 5157
+    },
+    {
+      "file": "lib/criativos/geracao/png-local.ts",
+      "sha256": "461ef5e527e3a4edfdad6fbf4e1681bc4ab9456178a42aafcdf70152527f29ba",
+      "size": 3322
+    },
+    {
+      "file": "lib/criativos/geracao/prova-v2-da-sessao.ts",
+      "sha256": "379e97aa016a064336acd10ad5c7be83a34d8324e3287992f4fe1537ea6cb711",
+      "size": 6630
+    },
+    {
+      "file": "lib/criativos/geracao/provedor.ts",
+      "sha256": "f5d720906b2366272cb96dc00e44a82c3ce16fd50ade9140636fc7c9460b50e0",
+      "size": 1000
+    },
+    {
+      "file": "lib/criativos/geracao/repositorio-local.ts",
+      "sha256": "e67a6e907aa9313bd28b944b9c6a22a84529cd8e91b1b4ed4e1a2074fcacd9a0",
+      "size": 7696
+    },
+    {
+      "file": "lib/criativos/geracao/servico-local.ts",
+      "sha256": "1c5115a90e5ef3cb43f84a401a78e61004281659e971b2a5ef194d28aae02a20",
+      "size": 9632
+    },
+    {
+      "file": "lib/criativos/geracao/triangulo-contexto.ts",
+      "sha256": "1c96580a44109de1771e823b43071f2aa49fcce82e51ee721a78f53a10902d27",
+      "size": 10513
+    },
+    {
+      "file": "lib/criativos/intencao-envio.ts",
+      "sha256": "0b3c141f83e6a4340ea8bdcec7f10564804e1f5c2ecfe05645e923d2fa17985a",
+      "size": 5197
+    },
+    {
+      "file": "lib/criativos/limites.d.mts",
+      "sha256": "7d38d19678768f06b6c88c191977fa7ce86f388d11e15250cea48b7b15a0d83a",
+      "size": 581
+    },
+    {
+      "file": "lib/criativos/limites.mjs",
+      "sha256": "791de9a88e2d5a1257e221663e9da4d38b07c402f3ac81ee8d8baea7aa5b3bd2",
+      "size": 6229
+    },
+    {
+      "file": "lib/criativos/orientacao-externa.ts",
+      "sha256": "bcfbb8af668a531c151c4532b273cbab943eaedcc9b725011832d9d82b0706ed",
+      "size": 4155
+    },
+    {
+      "file": "lib/criativos/paginacao.ts",
+      "sha256": "2dc31c3550165fb203e94d88b1d40078af1c21dcb4078829daa3e81d825c66b9",
+      "size": 1219
+    },
+    {
+      "file": "lib/criativos/peca.ts",
+      "sha256": "8edb5051b722f60419e6f30bc0b97362f7092bfec651f87bb199f842d14d9fed",
+      "size": 6235
+    },
+    {
+      "file": "lib/criativos/pedido-imagem.ts",
+      "sha256": "fc2d5aaafb417df4513714860c2fa561d995d3c9a98ab2d3a28bc0653f7ce478",
+      "size": 5882
+    },
+    {
+      "file": "lib/criativos/pedidos-da-sessao.ts",
+      "sha256": "ad1b56069934fa46393eaece15d5f0d18fae99b21e2215db20d62bf00bbdfe0e",
+      "size": 4146
+    },
+    {
+      "file": "lib/criativos/porta-geracao.ts",
+      "sha256": "f59809bea18b54229e71f0910d76189e6529484694829b3a5fdea407196149d9",
+      "size": 4040
+    },
+    {
+      "file": "lib/criativos/prevoo-geracao.ts",
+      "sha256": "575f8837919d4fc1edad64891549335b11f7aca25128ff0e332bea7b1732ccd9",
+      "size": 2172
+    },
+    {
+      "file": "lib/criativos/publicacao.ts",
+      "sha256": "a422b8bcbaf8c4431c77ac698cb6702a22ac13a2dd9d537fef836bbb43836da7",
+      "size": 3058
+    },
+    {
+      "file": "lib/criativos/revisao.ts",
+      "sha256": "6862417533dee0cd303f9ae4f86bb6f22b0cc4d003f008cd12c897142fd4c02c",
+      "size": 2131
+    },
+    {
+      "file": "lib/criativos/selecionar-marca.ts",
+      "sha256": "22aab67502f29b98be42faf0ca500fa35e45fb35f53a4f19169357637aa36a35",
+      "size": 3880
+    },
+    {
+      "file": "lib/criativos/veredito.ts",
+      "sha256": "667fe33ac2f22d999530d0d413074cc2671d17f5720d49a228ec1c366046ada4",
+      "size": 4476
+    },
+    {
+      "file": "lib/decisoes/visibilidade.ts",
+      "sha256": "a6be4e497fb0d20f500b6c5a9d86a60ea7ad40585b9e60bc029b3943794b2acd",
+      "size": 222
+    },
+    {
+      "file": "lib/dev/fixture-meta-periodo.ts",
+      "sha256": "2a274dc51fd80b2d45a5395a74cedb5b44d7880e60cb4cd6678693f4fbe20be7",
+      "size": 3757
+    },
+    {
+      "file": "lib/dev/fixtures-inicio.ts",
+      "sha256": "6328a2353c68a55fba702e2876739f680050e71ada03490ac1a445f2c7fa6b62",
+      "size": 11119
+    },
+    {
+      "file": "lib/dev/fixtures-revops.ts",
+      "sha256": "f1f7f9a237923ccff269ff771e878b17e5a88631b81313a5fb3ed373b6d96c80",
+      "size": 3088
+    },
+    {
+      "file": "lib/dia-seguinte/dia.ts",
+      "sha256": "431d9d437d91f67a058ff7f7c8bf24e266244a786de8460f41ec0336fefd9963",
+      "size": 3419
+    },
+    {
+      "file": "lib/dia-seguinte/dias-em-aberto.ts",
+      "sha256": "84aa6c680ed01d91c7c673834e8a3785bb837059f141c06c48cf3bf9bc578a56",
+      "size": 10739
+    },
+    {
+      "file": "lib/dia-seguinte/exibir.ts",
+      "sha256": "796faaf041fcde3f58abb518ea6d3d483d0d87cfa8f087d8b32b11f06120cf2d",
+      "size": 4909
+    },
+    {
+      "file": "lib/dia-seguinte/pendentes.ts",
+      "sha256": "d31874828a47dee114517d3c16dadaa582edb7d24ec655ace95c5a59167b07ef",
+      "size": 5289
+    },
+    {
+      "file": "lib/dia-seguinte/pergunta.ts",
+      "sha256": "9519ee9f12c8acd20fc6c458a0d5cd4769dd9490af3a545b712d2977e0667a91",
+      "size": 7421
+    },
+    {
+      "file": "lib/dia-seguinte/resposta.ts",
+      "sha256": "62200db67351b683c649a9f5f5502e7e38ccf21eef5e66d75b3d694551c3da10",
+      "size": 6601
+    },
+    {
+      "file": "lib/dia-seguinte/tipos.ts",
+      "sha256": "04fc387a1ac6af9e5b8bedfcd76aea20deabf5eca14605780cd2a327690c9014",
+      "size": 17541
+    },
+    {
+      "file": "lib/dia-seguinte/validar.ts",
+      "sha256": "0ceb7b23269b3e4efd3e714e662dbca4cc7241f67ef81b597918c97558cff162",
+      "size": 14994
+    },
+    {
+      "file": "lib/estado/cliente.ts",
+      "sha256": "d00d50d3309ce3d36f01907f8223fe2e5e812bc1678e6fdd955ce635834830cf",
+      "size": 27646
+    },
+    {
+      "file": "lib/estado/frases.ts",
+      "sha256": "1df26dbfa5c7120e74896f088adb5499e2be15987229c6bec80385d35631ab18",
+      "size": 48758
+    },
+    {
+      "file": "lib/exemplo.ts",
+      "sha256": "995a914d5aa93c3753e05774f843b4e068e20a4bcd2bc40dd9440aef8304fa52",
+      "size": 9507
+    },
+    {
+      "file": "lib/formato.ts",
+      "sha256": "ffdf2a0f82cad99be1aa3052d4d3489efec73fb9a14a2284a3f76926acd6fb50",
+      "size": 7703
+    },
+    {
+      "file": "lib/gestor/caminhos-marca.ts",
+      "sha256": "5f11a332552b947eccc9224be3556e24792ae8e4b3fb9efc62e193837e36eca9",
+      "size": 822
+    },
+    {
+      "file": "lib/gestor/carregar-homologacao.ts",
+      "sha256": "313957576742e16d3f73df345bb6ee6a5ad39f493ee8bab147bf2850c3bb1226",
+      "size": 2332
+    },
+    {
+      "file": "lib/gestor/compras.ts",
+      "sha256": "9e0d8969e2445f3dd80c8b1f8e85cd373612db1a446ccfcf126857be22e0b013",
+      "size": 5003
+    },
+    {
+      "file": "lib/gestor/contrato-metricas.ts",
+      "sha256": "0a0cd521616107f7ddd13ff0732c3ad46b2223d7d05976a46c0ac34da9106572",
+      "size": 11560
+    },
+    {
+      "file": "lib/gestor/escopo-da-mesa.ts",
+      "sha256": "f175702f6fcd5d94c72c3e7a4c3c50ae91412821aa8c27f11d0f740a845744ee",
+      "size": 3103
+    },
+    {
+      "file": "lib/gestor/homologacao-qa.ts",
+      "sha256": "33c3db2558e0ed6c8409f889c94cf3507a836715bd83d1a3835cfe272d631a70",
+      "size": 1609
+    },
+    {
+      "file": "lib/gestor/limites-carteira.ts",
+      "sha256": "a779c4bc028eac890d536ca970f32f555f5534715eea1907653215da1f1f5922",
+      "size": 1581
+    },
+    {
+      "file": "lib/gestor/painel.ts",
+      "sha256": "e3689e00b78f0fcd299dfdcc29b9a332a5abaf781f016f32b738732a72a2b19e",
+      "size": 11074
+    },
+    {
+      "file": "lib/gestor/portfolio.ts",
+      "sha256": "377f8b54772795bd68e896aa4437851fa89425f2263fc322ff20ff86606fe6a6",
+      "size": 10979
+    },
+    {
+      "file": "lib/gestor/preparacao.ts",
+      "sha256": "7e2472add4df2aae7fecfa3b1be1f864a37c6b9e651874168cdbdb10d0653e90",
+      "size": 1524
+    },
+    {
+      "file": "lib/gestor/proximas-acoes.ts",
+      "sha256": "e6e595411083b9a807b91e60a93851514be8c6d9e40c0f762d28b3a7a75ac3d9",
+      "size": 3496
+    },
+    {
+      "file": "lib/gestor/revisao-pendente.ts",
+      "sha256": "746ed70f026856d95a79d69ebaaf9bf120adc644409fa5e0a7aafd7dcc84ca9c",
+      "size": 1587
+    },
+    {
+      "file": "lib/gestor/sincronizar-revisao.ts",
+      "sha256": "aaa8bff45947d3324c5785c4a2ab320504d2fc2d54204f408781e98a5a509cdc",
+      "size": 4252
+    },
+    {
+      "file": "lib/gestor/tarefas.ts",
+      "sha256": "3328f14bd4984a14c54b410b30682984818ce4666c808bba9a9b4917055bc0ae",
+      "size": 2285
+    },
+    {
+      "file": "lib/identidade/armazenar.ts",
+      "sha256": "c4e054ba75a156cf7138602123ae6beef69a8ca93833f1c8d2909c3c04161baa",
+      "size": 11764
+    },
+    {
+      "file": "lib/identidade/cores-da-logo.ts",
+      "sha256": "e2b2db29c6df4e425068e79d0c642d2eabf39162a220790a04c925920ebca812",
+      "size": 6460
+    },
+    {
+      "file": "lib/identidade/cores-do-pdf.ts",
+      "sha256": "c1cd708a50318ace583855526acb7ed845a6ce738646d1b3d3e6e55a6410349a",
+      "size": 2236
+    },
+    {
+      "file": "lib/identidade/dimensoes.ts",
+      "sha256": "74e7a0f5b7eed1564c793f5ea94762a6cbcedfbfb2dbc442c44265918a0c208d",
+      "size": 3877
+    },
+    {
+      "file": "lib/identidade/paleta.ts",
+      "sha256": "75ffec2d7afe859781685bd83806e6c178f3170c501d12bad754d037291afbf8",
+      "size": 1066
+    },
+    {
+      "file": "lib/identidade/preparar-arquivo-cliente.ts",
+      "sha256": "b4e1f02689eeb0d21a7563b88409c97329cb659536be8df3a52bb5e5e277d02b",
+      "size": 3559
+    },
+    {
+      "file": "lib/identidade/proveniencia-upload.ts",
+      "sha256": "f711048636f4f95e85b431489340e31dfb50201b3489bcec9a1dfa646481b724",
+      "size": 697
+    },
+    {
+      "file": "lib/identidade/regras.ts",
+      "sha256": "dad9f04381568f7e77a723b441652a8097d2d4033ab08d84f01ef45f2f75ec3e",
+      "size": 4507
+    },
+    {
+      "file": "lib/identidade/tipo-foto.ts",
+      "sha256": "3f271923000ddc18f28de3366c058b1871b62f7bf7c4cd14bf440e0fe68a284f",
+      "size": 822
+    },
+    {
+      "file": "lib/inicio/expectativa-de-resultados.ts",
+      "sha256": "f23d4c99226959d316f6ab450445d131280014490cd3e7754f91812f12e3bdb3",
+      "size": 1153
+    },
+    {
+      "file": "lib/inicio/periodo.ts",
+      "sha256": "ab8bfe5e5bc2357e98b3dc0c931e5955a15d2a18677fb1eb9f40e6f38cbf21e1",
+      "size": 3597
+    },
+    {
+      "file": "lib/inicio/resumo-meta.ts",
+      "sha256": "b010df58b1fe700c8884eedc23b7e2d5f128d9ba121c1ad3780568bb82210991",
+      "size": 3918
+    },
+    {
+      "file": "lib/inicio/serie-meta.ts",
+      "sha256": "9b369b74489393053ed8ed1de1433ad9cfd969afcab4065c1f24a9165c201150",
+      "size": 2760
+    },
+    {
+      "file": "lib/jev/avaliar-cortes.ts",
+      "sha256": "cac9b2a1c600a800e5ec7f4b8ffb3b1d8a02a2a3e420e4162cf15ead1da31258",
+      "size": 2576
+    },
+    {
+      "file": "lib/jev/catalogo-barbearia.ts",
+      "sha256": "813864f72d146b3ca49ffcadcb6cde93232287be0acf163f0457f962a5c8a88d",
+      "size": 1264
+    },
+    {
+      "file": "lib/jev/catalogo-da-sessao.ts",
+      "sha256": "512220a068a3a851046ca2fea649c087cb51f27eb6e23ed8fdc53dcb6d4b5623",
+      "size": 840
+    },
+    {
+      "file": "lib/jev/criativos-piloto.ts",
+      "sha256": "c9629bd3c5b5c1e23e171f77bc636a4ca6866c9fb515213eb22a5c849214c8e2",
+      "size": 7016
+    },
+    {
+      "file": "lib/jev/fila-do-gestor.ts",
+      "sha256": "461e01f7fe04c93d2cb10a3cd454e8846990a016e934ffb9b0e49952c1ccdbfc",
+      "size": 807
+    },
+    {
+      "file": "lib/jev/lote-referencias.ts",
+      "sha256": "d2d3c2db317e3b5b2b0793387551edcdc13241a236c91b6a3d1070e488bb3be7",
+      "size": 5173
+    },
+    {
+      "file": "lib/jev/referencias-aprovadas-da-sessao.ts",
+      "sha256": "cb96db8c14dd8402e62dd31e2f23bb8fb593930181f72119eaa8dfcb3cd03341",
+      "size": 3764
+    },
+    {
+      "file": "lib/jev/triagem-referencias.ts",
+      "sha256": "360f80528dcece7ac7ae9efd06c7acd2e27cb7b65a5583dfa39fe2932f12932e",
+      "size": 3975
+    },
+    {
+      "file": "lib/jev/triagem.ts",
+      "sha256": "b6bbf479196086bbd9a9e50f0da6d578eb1d4cb883306faaa09e37a27095d86b",
+      "size": 1809
+    },
+    {
+      "file": "lib/jev/typesafe.ts",
+      "sha256": "6f9caed7e484f892d6f5fb5c0bd9f55d050a6c517c66bf9e7790d592454c9efd",
+      "size": 3735
+    },
+    {
+      "file": "lib/meta/erros.ts",
+      "sha256": "944141d4f265bf3468b10430b9eae7b3b5a90e6c90de733fa801b55ec661cecd",
+      "size": 4233
+    },
+    {
+      "file": "lib/meta/geo.ts",
+      "sha256": "4e0d03e10a3bf7f2e0bb8a042c13d1b7e111451466a97b5313ecd122ff7d51ab",
+      "size": 7177
+    },
+    {
+      "file": "lib/meta/graph.ts",
+      "sha256": "1ecabfa7f5e40e131726ff881b00d0696fcb4d02abb119f372f1ae0b13cbef06",
+      "size": 7597
+    },
+    {
+      "file": "lib/meta/marketing.ts",
+      "sha256": "775b16361b14e5d3c9f0b6b0cfa3ba9bbbfbd9bb3954cc578424c4bc28a771ea",
+      "size": 5304
+    },
+    {
+      "file": "lib/meta/oauth.ts",
+      "sha256": "094314804396bbb244c3c61ebfee07aa358ec6aee730ad1348adba0e38c4ae15",
+      "size": 12036
+    },
+    {
+      "file": "lib/meta/orcamento.ts",
+      "sha256": "2b7698c688e3cb14e6ebad90f09f521def8893d18f06989dbe77b092d55ae00c",
+      "size": 6727
+    },
+    {
+      "file": "lib/meta/publicar.ts",
+      "sha256": "43212df21dc3a2c9d365857ea87afaa80c8840834d313b3622b6bdcd8a10b0fa",
+      "size": 27178
+    },
+    {
+      "file": "lib/meta/signed-request.ts",
+      "sha256": "4ebbd138d4767a02a29d102398f840a21ad8e86e00adf57ead54b7757b5b0111",
+      "size": 4792
+    },
+    {
+      "file": "lib/multiconta/ativo.ts",
+      "sha256": "7985b485da11b6a0e2edaad296948438be059894a242982181a754b910d74d01",
+      "size": 4435
+    },
+    {
+      "file": "lib/multiconta/cnpjs.ts",
+      "sha256": "e2e1f3e0ac29303271cc0bd78691c660420606251c57a0d9e20e3dc45c9962a1",
+      "size": 1496
+    },
+    {
+      "file": "lib/multiconta/elegibilidade.ts",
+      "sha256": "31f51709dd78539ed3d7916164fc2266fe30ec0989402a9ddfdf33e4794051de",
+      "size": 3734
+    },
+    {
+      "file": "lib/multiconta/escolha.ts",
+      "sha256": "63dbced742691979cf423a2f6f483798bf9e0ac75cac3219196272ce67aa53b9",
+      "size": 1166
+    },
+    {
+      "file": "lib/multiconta/identificacao.ts",
+      "sha256": "0976e6d881d3795259e80e0cbced2a2e5f67d69eabb3032cbdc2ad1c316cfe6d",
+      "size": 1063
+    },
+    {
+      "file": "lib/multiconta/logos.ts",
+      "sha256": "7e495fd28441345f040da42afd67a18e3d30c0255f2f8edb66ed9776b0b7b9fe",
+      "size": 1958
+    },
+    {
+      "file": "lib/multiconta/paginacao.ts",
+      "sha256": "66f1fbaf8c10d80d9c7e311c27929f19bd23b38ac039c0ba81645a441ec33b9c",
+      "size": 1321
+    },
+    {
+      "file": "lib/nichos/busca.ts",
+      "sha256": "15c002aeba35bee2f7d9b1f77aee98e604bd678528b54fff24846b97764585d6",
+      "size": 8479
+    },
+    {
+      "file": "lib/nichos/escolha.ts",
+      "sha256": "2da479413cc84a504ba2dc4d46acbb1f2d792a95c807131a5c55df9abafe935b",
+      "size": 4235
+    },
+    {
+      "file": "lib/nichos/tipos.ts",
+      "sha256": "b78cfe2a0c7cabc38f7e9a959203cdd84928ba72c064eaae60c75963d73f8621",
+      "size": 2937
+    },
+    {
+      "file": "lib/nichos/validar.ts",
+      "sha256": "20b6842a9237f149c04b6c103b24672db1afbf9fb72a75d8762128b657e543a6",
+      "size": 4452
+    },
+    {
+      "file": "lib/onboarding/atividades.ts",
+      "sha256": "baeb4d9c655aa63e1ccf0b7f5bfe686451f8914b156e4f81b913ad3ebdacf0f3",
+      "size": 7512
+    },
+    {
+      "file": "lib/onboarding/bloco-um.ts",
+      "sha256": "8ec296344c5fffe54e17766b4efc2d7a764be4c4de00e9e57340ca02b18fbe27",
+      "size": 2121
+    },
+    {
+      "file": "lib/onboarding/briefing-trafego.ts",
+      "sha256": "ed2defb5542beee8ce4e3b72f6a90ec06e7658fff3a2dab6b3d3a513bb29c861",
+      "size": 1786
+    },
+    {
+      "file": "lib/onboarding/conclusao-legada.ts",
+      "sha256": "21b5148b1e186259a4fdc5f2b3e369aaeb19eaf292f2176e5c3f0205093f5cb2",
+      "size": 3553
+    },
+    {
+      "file": "lib/onboarding/conclusao.ts",
+      "sha256": "155efed99a31ff163a1cb42c12047391f631f8ae14a15068332c9fdd580e334d",
+      "size": 4207
+    },
+    {
+      "file": "lib/onboarding/documento.ts",
+      "sha256": "8e3152f7f1f0b293d20d4119c8a33b214a96c581894bb03751d62672a60dda15",
+      "size": 186
+    },
+    {
+      "file": "lib/onboarding/enderecos.ts",
+      "sha256": "402fa972cd6835dceece7077006a12cb13adf340d638e09a68d7fc0523a8ff69",
+      "size": 999
+    },
+    {
+      "file": "lib/onboarding/entrada.ts",
+      "sha256": "1f6c36099d3b9a3fd1e629db0019f6d5551f908dc484cf3dac6f18524bc048bf",
+      "size": 397
+    },
+    {
+      "file": "lib/onboarding/fala-ao-vivo.ts",
+      "sha256": "43bcfa085e25fe186f8d09d3d047af8513e2de47070c248708a4970989b9eca6",
+      "size": 5253
+    },
+    {
+      "file": "lib/onboarding/localizacao.ts",
+      "sha256": "6349f308da3e6396f3a3b5a6f68be9676d11566a512f524b722708303fbd3d51",
+      "size": 514
+    },
+    {
+      "file": "lib/onboarding/marca.ts",
+      "sha256": "49718442d7cdb1b27fb8b6b186606903605d96fa45cb4e46748e3a7053081364",
+      "size": 1906
+    },
+    {
+      "file": "lib/onboarding/pendencia-do-negocio.ts",
+      "sha256": "ed4f7e3b98fffb38ef3d7aa1a7bcd372b99e44c4acb82a66a8a84952e1cea7fb",
+      "size": 2377
+    },
+    {
+      "file": "lib/onboarding/voz.ts",
+      "sha256": "6171c3cfc07fc56854c88eda9cbb7ff39aeb3e2b0a0f241e1eca0d2e8792dfba",
+      "size": 1857
+    },
+    {
+      "file": "lib/perfil/catalogo-cliente.ts",
+      "sha256": "ef0ea98c0d523df1b6e1288ebc41de67b823245259a1bbec69f9abc62199a61b",
+      "size": 19182
+    },
+    {
+      "file": "lib/perfil/ficha-operador.ts",
+      "sha256": "e4b72c2ce7dfb790b75297248f59df3580e208ad41097fd66cd108d9f4ee5fd9",
+      "size": 5725
+    },
+    {
+      "file": "lib/perfil/revisao-cliente.ts",
+      "sha256": "b1b4e5b9015174bf40a08c4a6a2942c931424c9396a96c17e910ff8fdf0eda98",
+      "size": 9553
+    },
+    {
+      "file": "lib/perfil/valores.ts",
+      "sha256": "45e6c5f57756933e46e42f934503c5ed6476930270327aaa4e81cdb53ef2798b",
+      "size": 5902
+    },
+    {
+      "file": "lib/piloto-qa/acesso.ts",
+      "sha256": "51f8c9b8aeeab23d7539ffe2161b930a195773360d3988e782d4eed20671a8eb",
+      "size": 1548
+    },
+    {
+      "file": "lib/pipeline/disparar.ts",
+      "sha256": "b1f65f59782b6609113d49754b653b0a8811416ea077b8affbafa2411038adf2",
+      "size": 26073
+    },
+    {
+      "file": "lib/pipeline/execucao-do-cliente.ts",
+      "sha256": "2cf84dd172a13803dc40bd75cad1af42740a01f3dba72f25b9fb3593dfd842b9",
+      "size": 5129
+    },
+    {
+      "file": "lib/pipeline/relogios.ts",
+      "sha256": "5d7cba8fccc346ff1cff134aa70e22be7e4ed83247698c3dbca9627615f51281",
+      "size": 4911
+    },
+    {
+      "file": "lib/pipeline/vigilancia.ts",
+      "sha256": "01305ed8b84802698248f309190cdc938a362ab66333a4f61574ede51d29ca24",
+      "size": 4673
+    },
+    {
+      "file": "lib/resultado/do-negocio.ts",
+      "sha256": "c0cb9351761314e413cdf54ff40c656d06634819f617c87f0b5b4f62371a466f",
+      "size": 8944
+    },
+    {
+      "file": "lib/resultado/ler.ts",
+      "sha256": "27337b86cce84d77c56eb91203f561d4dd526cbad844247fed795f4d3422cc52",
+      "size": 10284
+    },
+    {
+      "file": "lib/resultado/nivel.ts",
+      "sha256": "9cd90c2592bb4f29184107f82ff9f4b2a20ff56c3d353ec07ee8f75757d051e0",
+      "size": 2935
+    },
+    {
+      "file": "lib/resultado/tipos.ts",
+      "sha256": "68611f99affaf4f1b2f37f8e682cd71e7a380a8a73e35ac070de33272ddb89f2",
+      "size": 8362
+    },
+    {
+      "file": "lib/revops/autorizacao.ts",
+      "sha256": "a09bc7c41dedd77585366a6dbea59763ab0e82fb663e095dbd74364bfaff508d",
+      "size": 580
+    },
+    {
+      "file": "lib/revops/contrato.ts",
+      "sha256": "adf666717134bbc9297ad226f78177b95c60be62650ba16d29ebdf77bec12dc1",
+      "size": 8322
+    },
+    {
+      "file": "lib/revops/dados.ts",
+      "sha256": "752c69c5eb2f88d6927b25a33ced1c9ca9d90ea36a78a618a7d60b8a864511ad",
+      "size": 6043
+    },
+    {
+      "file": "lib/revops/sessao.ts",
+      "sha256": "a52048d24108ef99bdd14a55bd535d5adaee4dcacfe061e2c5f8aed34e8ebfaf",
+      "size": 343
+    },
+    {
+      "file": "lib/seguranca/checkout.ts",
+      "sha256": "983a1fedc9860cb2a7f83788142ff56c8823a6fa507234c91c7317999e3d65eb",
+      "size": 2250
+    },
+    {
+      "file": "lib/seguranca/excecoes.ts",
+      "sha256": "c1cb97f867e63661061cc0bfe6b0582f94c6c4b2cb7656488427d154ee7ac9c1",
+      "size": 14175
+    },
+    {
+      "file": "lib/site-publico.ts",
+      "sha256": "1c719ec193813aec5285336bcf29788ecbc7b09d16c6e249377d104b15d1c5a2",
+      "size": 217
+    },
+    {
+      "file": "lib/supabase/admin.ts",
+      "sha256": "e9407104450dca8e9122fb5892627cb6550327f793f5acf45263c6fa034750b6",
+      "size": 1426
+    },
+    {
+      "file": "lib/supabase/client.ts",
+      "sha256": "cc2d02f0295b1a56a600da51fb871c2ff0d65cb42df09de21a1bf5f733868809",
+      "size": 493
+    },
+    {
+      "file": "lib/supabase/server.ts",
+      "sha256": "b1ba6243d57481d7050da6e1bec818e920ee6bf36b789dabf04acaa13a60767c",
+      "size": 1203
+    },
+    {
+      "file": "lib/tema.ts",
+      "sha256": "0b2f17d3720f982e7e478cd7cc5f3df7d6a7bbfeb26ce85b1b8eaff33c99fa1e",
+      "size": 456
+    },
+    {
+      "file": "lib/titulos.ts",
+      "sha256": "8d6a4af1c2d443bef36a86cdeab4e7f12dcabebf3bde03d3684493b7c2c15207",
+      "size": 3332
+    },
+    {
+      "file": "lib/veiculacao/estado.ts",
+      "sha256": "ea6fa08bd362fb68177554168fc0a15883b74ba0a3fc3f4f916e68836285c3c0",
+      "size": 13472
+    },
+    {
+      "file": "lib/verba/alcance.ts",
+      "sha256": "70217123e09c73c80bb66992934bad52b7c9431a6bfb372e0985203e99cf8000",
+      "size": 2672
+    },
+    {
+      "file": "lib/verba/limites.ts",
+      "sha256": "c5da54c3353128602594f56baeb12d752e36f8047da9fa3dc41cdc73bd030a1e",
+      "size": 3447
+    },
+    {
+      "file": "next.config.mjs",
+      "sha256": "dac5a75ea2a3b20fcaf58a1e9525285704bff75340a0988c9464869c4dc418ac",
+      "size": 1492
+    },
+    {
+      "file": "package.json",
+      "sha256": "52715e5555ea8ec4b7cae23a53723b8747e7659acb1f3acd9f5721239225c4cd",
+      "size": 10039
+    },
+    {
+      "file": "pnpm-lock.yaml",
+      "sha256": "b48fe51e4d878fde75d7eb5e33a34d8b5777cc88fc146db658d888dc61d3ea07",
+      "size": 28629
+    },
+    {
+      "file": "pnpm-workspace.yaml",
+      "sha256": "0456b5b3dae77bc5ea6b646a7f6c34c11d6a774629acd6c9f090b0c950ede8c9",
+      "size": 28
+    },
+    {
+      "file": "proxy.ts",
+      "sha256": "c0f8156b058b61357c749e03ff9b340da68498428d6b1740ec2a7274907c443b",
+      "size": 10238
+    },
+    {
+      "file": "public/criativos/criativo-conversas.svg",
+      "sha256": "c35638e56a5066c5ce636d5f7050eb4d96399596aafa84210d928a7d0fb8c934",
+      "size": 780
+    },
+    {
+      "file": "public/criativos/criativo-presenca.svg",
+      "sha256": "72ccd39a4af6e2fcab1f24656f9b6fefa817b7ce1238d41707969498994067f7",
+      "size": 795
+    },
+    {
+      "file": "public/criativos/criativo-proximo.svg",
+      "sha256": "7bfdb9cbac54d010f7a7b190e0e492263b802c7849cad7111a21d419b9042756",
+      "size": 866
+    },
+    {
+      "file": "public/criativos/v2g-clareza-feed-v1.png",
+      "sha256": "c89622c2035efdc2251fd42a277e1242bee2c9c0a1c3a61495d98eab6186615a",
+      "size": 1388613
+    },
+    {
+      "file": "public/marca-editorial.svg",
+      "sha256": "3426a913324ee21a6c7ea99ec2be98d387c429dd17b63863c669414d8ae7d8e0",
+      "size": 515
+    },
+    {
+      "file": "public/marca.png",
+      "sha256": "718e7afe3615ab1059b06c9f8bbe53b5db0c284306ee22a530fc3aa24f5def41",
+      "size": 12084
+    },
+    {
+      "file": "public/pdf.worker-6.4.299.min.mjs",
+      "sha256": "145d2dd3ab0c86151011dba95acfa2d5336e2accd59388ea43dbee0efddaaec6",
+      "size": 1321307
+    },
+    {
+      "file": "public/pdfjs-standard-fonts/FoxitDingbats.pfb",
+      "sha256": "845c752392b6c914fb989c75a08b7792b88f542d2499042ef2889f8c814a16ed",
+      "size": 29513
+    },
+    {
+      "file": "public/pdfjs-standard-fonts/FoxitFixed.pfb",
+      "sha256": "b6c8fe53f134b8b6d4578cd2d544df4cee9624c4efa8d51a560fb40ea296101b",
+      "size": 17597
+    },
+    {
+      "file": "public/pdfjs-standard-fonts/FoxitFixedBold.pfb",
+      "sha256": "f1b7159702973f54fc86254ea38bcf3712b2a736eb3a0995751e9f4bb45ad603",
+      "size": 18055
+    },
+    {
+      "file": "public/pdfjs-standard-fonts/FoxitFixedBoldItalic.pfb",
+      "sha256": "8a000945843bd31add06aee63bf9fd41b7578b4f3242a4b7cd46349ad9d24d4d",
+      "size": 19151
+    },
+    {
+      "file": "public/pdfjs-standard-fonts/FoxitFixedItalic.pfb",
+      "sha256": "5007faf8320fa1fcc08b8894b356ad976f60b992ba29ee5272578bbdebaf3876",
+      "size": 18746
+    },
+    {
+      "file": "public/pdfjs-standard-fonts/FoxitSerif.pfb",
+      "sha256": "4f57d2b9d884af8f907bf22df6019b52d86cbf6214fdbd02b1ae05472a543f35",
+      "size": 19469
+    },
+    {
+      "file": "public/pdfjs-standard-fonts/FoxitSerifBold.pfb",
+      "sha256": "0bdf4b04e964139818d51eda03d566ba999fc3ba2421b1c6c51f9dc969022e80",
+      "size": 19395
+    },
+    {
+      "file": "public/pdfjs-standard-fonts/FoxitSerifBoldItalic.pfb",
+      "sha256": "a406cac82583bf98175cb62c87ed5e95c45fbb34eece63a10b0a13e793cb2e10",
+      "size": 20733
+    },
+    {
+      "file": "public/pdfjs-standard-fonts/FoxitSerifItalic.pfb",
+      "sha256": "610ae0687198045c4db5d1a6650fd5e92536631706382eb8b72e38df578d0ae9",
+      "size": 21227
+    },
+    {
+      "file": "public/pdfjs-standard-fonts/FoxitSymbol.pfb",
+      "sha256": "47967d055530e7357088a08403115425643ec2cdfd6201ba8af0fbd7116c1539",
+      "size": 16729
+    },
+    {
+      "file": "public/pdfjs-standard-fonts/LICENSE_FOXIT",
+      "sha256": "b578cdd2345840ada550bd12519533812320d5f1d21cf4c1c7e1b1b0a31c98b7",
+      "size": 1553
+    },
+    {
+      "file": "public/pdfjs-standard-fonts/LICENSE_LIBERATION",
+      "sha256": "d2c4d5b3e115a519cb58eb691aa64538397e2611f9ebe801392cf9667997e7dc",
+      "size": 22154
+    },
+    {
+      "file": "public/pdfjs-standard-fonts/LiberationSans-Bold.ttf",
+      "sha256": "361c61b82d575c5c35fd9157fda8b0194bcfcd0d88ea8521a4fb5dd53d33dddc",
+      "size": 137052
+    },
+    {
+      "file": "public/pdfjs-standard-fonts/LiberationSans-BoldItalic.ttf",
+      "sha256": "a224075ac17495ad0a3af3bc0a419ac0704a8b3fd1095456201fb9b095fc281d",
+      "size": 135124
+    },
+    {
+      "file": "public/pdfjs-standard-fonts/LiberationSans-Italic.ttf",
+      "sha256": "832b4406dbef23628800d3aaad21048534ac84d7e3ad955be83b8172ed8ef512",
+      "size": 162036
+    },
+    {
+      "file": "public/pdfjs-standard-fonts/LiberationSans-Regular.ttf",
+      "sha256": "f8ace1f892b2bd9dc1792ba7f097fa7588f84fed48321480e04de5390828221f",
+      "size": 139512
+    },
+    {
+      "file": "tsconfig.json",
+      "sha256": "f52837dbcfd550d53681b507f3f2a7dfe1e4ae7d43197242eecee86f86d66751",
+      "size": 823
+    }
+  ],
+  "qaDifferences": [
+    "app/(fluxo)/aprovar/page.tsx",
+    "app/(fluxo)/conectar/escolher/Formulario.tsx",
+    "app/(fluxo)/conectar/escolher/actions.ts",
+    "app/(fluxo)/conectar/escolher/page.tsx",
+    "app/(fluxo)/conectar/page.tsx",
+    "app/(fluxo)/expectativas/Combinados.tsx",
+    "app/(fluxo)/expectativas/page.tsx",
+    "app/(fluxo)/expectativas/passos.tsx",
+    "app/(fluxo)/layout.tsx",
+    "app/(fluxo)/loading.tsx",
+    "app/(fluxo)/onboarding/AnexosDaConversa.tsx",
+    "app/(fluxo)/onboarding/Chat.tsx",
+    "app/(fluxo)/onboarding/ChatConversa.module.css",
+    "app/(fluxo)/onboarding/OnboardingNovo.module.css",
+    "app/(fluxo)/onboarding/RespostaPorVoz.tsx",
+    "app/(fluxo)/onboarding/Trilha.tsx",
+    "app/(fluxo)/onboarding/actions.ts",
+    "app/(fluxo)/onboarding/concluido/AgendaExterna.tsx",
+    "app/(fluxo)/onboarding/concluido/AgendaPropria.module.css",
+    "app/(fluxo)/onboarding/concluido/AgendaPropria.tsx",
+    "app/(fluxo)/onboarding/concluido/Conclusao.module.css",
+    "app/(fluxo)/onboarding/concluido/Conclusao.tsx",
+    "app/(fluxo)/onboarding/concluido/agenda-actions.ts",
+    "app/(fluxo)/onboarding/concluido/page.tsx",
+    "app/(fluxo)/onboarding/contas/Contas.tsx",
+    "app/(fluxo)/onboarding/contas/actions.ts",
+    "app/(fluxo)/onboarding/contas/page.tsx",
+    "app/(fluxo)/onboarding/contas/regras.ts",
+    "app/(fluxo)/onboarding/layout.tsx",
+    "app/(fluxo)/onboarding/loading.tsx",
+    "app/(fluxo)/onboarding/marca/GuiaDaMarca.tsx",
+    "app/(fluxo)/onboarding/marca/LogoDaMarca.tsx",
+    "app/(fluxo)/onboarding/marca/Marca.module.css",
+    "app/(fluxo)/onboarding/marca/Marca.tsx",
+    "app/(fluxo)/onboarding/marca/VariacoesDaMarca.tsx",
+    "app/(fluxo)/onboarding/marca/actions.ts",
+    "app/(fluxo)/onboarding/marca/guia-actions.ts",
+    "app/(fluxo)/onboarding/marca/page.tsx",
+    "app/(fluxo)/onboarding/marca/variacoes-actions.ts",
+    "app/(fluxo)/onboarding/onboarding-editorial.css",
+    "app/(fluxo)/onboarding/page.tsx",
+    "app/(fluxo)/onboarding/perguntas.ts",
+    "app/(fluxo)/onboarding/tempo-da-operacao.ts",
+    "app/(fluxo)/reprovado/page.tsx",
+    "app/(fluxo)/sem-instagram/page.tsx",
+    "app/(fluxo)/verba/FormVerba.tsx",
+    "app/(fluxo)/verba/actions.ts",
+    "app/(fluxo)/verba/page.tsx",
+    "app/(fluxo)/whatsapp-business/page.tsx",
+    "app/(internal)/revops/Formularios.tsx",
+    "app/(internal)/revops/TelaRevOps.tsx",
+    "app/(internal)/revops/actions.ts",
+    "app/(internal)/revops/layout.tsx",
+    "app/(internal)/revops/page.tsx",
+    "app/(protected)/actions.ts",
+    "app/(protected)/agencia/actions.ts",
+    "app/(protected)/alertas/AbasDeAvisos.tsx",
+    "app/(protected)/alertas/page.tsx",
+    "app/(protected)/anuncios/AnunciosMeta.tsx",
+    "app/(protected)/anuncios/AtualizacaoDaConsulta.tsx",
+    "app/(protected)/anuncios/HistoricoSemRodadas.tsx",
+    "app/(protected)/anuncios/PainelDeAnuncios.tsx",
+    "app/(protected)/anuncios/anuncios-meta.module.css",
+    "app/(protected)/anuncios/loading.tsx",
+    "app/(protected)/anuncios/page.tsx",
+    "app/(protected)/ativar-campanha/AcoesDaCampanha.tsx",
+    "app/(protected)/ativar-campanha/[execucao]/page.tsx",
+    "app/(protected)/ativar-campanha/actions.ts",
+    "app/(protected)/ativar-campanha/page.tsx",
+    "app/(protected)/campanhas/page.tsx",
+    "app/(protected)/conta/Formularios.tsx",
+    "app/(protected)/conta/Identidade.tsx",
+    "app/(protected)/conta/SeletorDeTema.tsx",
+    "app/(protected)/conta/TrocarPagina.tsx",
+    "app/(protected)/conta/actions.ts",
+    "app/(protected)/conta/declaracao.ts",
+    "app/(protected)/conta/identidade-actions.ts",
+    "app/(protected)/conta/page.tsx",
+    "app/(protected)/conta/tema-actions.ts",
+    "app/(protected)/criativos/Amostra.tsx",
+    "app/(protected)/criativos/Analisar.tsx",
+    "app/(protected)/criativos/AndamentoDaImagem.tsx",
+    "app/(protected)/criativos/ContextoDoNegocio.tsx",
+    "app/(protected)/criativos/CriarPeca.tsx",
+    "app/(protected)/criativos/GaleriaCriativos.tsx",
+    "app/(protected)/criativos/MinhasPecas.tsx",
+    "app/(protected)/criativos/OrientacaoExterna.tsx",
+    "app/(protected)/criativos/PedidoDeImagem.tsx",
+    "app/(protected)/criativos/PedirRevisao.module.css",
+    "app/(protected)/criativos/PedirRevisao.tsx",
+    "app/(protected)/criativos/ReferenciasDoNicho.tsx",
+    "app/(protected)/criativos/TelaDeCriativos.tsx",
+    "app/(protected)/criativos/actions.ts",
+    "app/(protected)/criativos/galeria-carregamento.module.css",
+    "app/(protected)/criativos/geracao-actions.ts",
+    "app/(protected)/criativos/imagem-gerada/[requestId]/route.ts",
+    "app/(protected)/criativos/loading.module.css",
+    "app/(protected)/criativos/loading.tsx",
+    "app/(protected)/criativos/page.tsx",
+    "app/(protected)/criativos/pedido-de-imagem.module.css",
+    "app/(protected)/criativos/referencias-do-nicho.module.css",
+    "app/(protected)/criativos/revisao-actions.ts",
+    "app/(protected)/criativos/useEsperaLocal.ts",
+    "app/(protected)/gestor/Gestor.module.css",
+    "app/(protected)/gestor/compras/Compras.module.css",
+    "app/(protected)/gestor/compras/page.tsx",
+    "app/(protected)/gestor/criativos/ConfirmarPublicacao.tsx",
+    "app/(protected)/gestor/criativos/DecidirPeca.tsx",
+    "app/(protected)/gestor/criativos/PreviaDaPeca.tsx",
+    "app/(protected)/gestor/criativos/SincronizarTarefa.tsx",
+    "app/(protected)/gestor/criativos/actions.ts",
+    "app/(protected)/gestor/criativos/page.tsx",
+    "app/(protected)/gestor/criativos/publicacao-actions.ts",
+    "app/(protected)/gestor/criativos/revisao.module.css",
+    "app/(protected)/gestor/negocio/[id]/marca/MarcaDoNegocio.module.css",
+    "app/(protected)/gestor/negocio/[id]/marca/page.tsx",
+    "app/(protected)/gestor/page.tsx",
+    "app/(protected)/gestor/tarefas/Formularios.tsx",
+    "app/(protected)/gestor/tarefas/actions.ts",
+    "app/(protected)/gestor/tarefas/page.tsx",
+    "app/(protected)/inicio/AtualizarInicio.tsx",
+    "app/(protected)/inicio/CarregandoInicio.module.css",
+    "app/(protected)/inicio/CarregandoInicio.tsx",
+    "app/(protected)/inicio/ConclusaoDaJornada.tsx",
+    "app/(protected)/inicio/InicioAposReserva.module.css",
+    "app/(protected)/inicio/InicioAposReserva.tsx",
+    "app/(protected)/inicio/PerguntaDoDia.tsx",
+    "app/(protected)/inicio/RecepcaoDoCadastro.module.css",
+    "app/(protected)/inicio/RecepcaoDoCadastro.tsx",
+    "app/(protected)/inicio/ResumoMetaDoInicio.module.css",
+    "app/(protected)/inicio/ResumoMetaDoInicio.tsx",
+    "app/(protected)/inicio/SeletorDePeriodo.module.css",
+    "app/(protected)/inicio/SeletorDePeriodo.tsx",
+    "app/(protected)/inicio/TelaDoInicio.tsx",
+    "app/(protected)/inicio/actions.ts",
+    "app/(protected)/inicio/error.tsx",
+    "app/(protected)/inicio/loading.tsx",
+    "app/(protected)/inicio/page.tsx",
+    "app/(protected)/layout.tsx",
+    "app/(protected)/loading.tsx",
+    "app/(protected)/meu-negocio/Campo.tsx",
+    "app/(protected)/meu-negocio/actions.ts",
+    "app/(protected)/meu-negocio/page.tsx",
+    "app/(protected)/pedidos/ConferenciasManuais.tsx",
+    "app/(protected)/pedidos/EvidenciaForm.tsx",
+    "app/(protected)/pedidos/Formularios.tsx",
+    "app/(protected)/pedidos/acesso-contratado/Formulario.tsx",
+    "app/(protected)/pedidos/acesso-contratado/acesso.module.css",
+    "app/(protected)/pedidos/acesso-contratado/actions.ts",
+    "app/(protected)/pedidos/acesso-contratado/page.tsx",
+    "app/(protected)/pedidos/actions.ts",
+    "app/(protected)/pedidos/evidencia.module.css",
+    "app/(protected)/pedidos/evidencias-actions.ts",
+    "app/(protected)/pedidos/page.tsx",
+    "app/(protected)/revisar-perfil/Fichas.module.css",
+    "app/(protected)/revisar-perfil/Fichas.tsx",
+    "app/(protected)/revisar-perfil/[proposta]/actions.ts",
+    "app/(protected)/revisar-perfil/[proposta]/page.tsx",
+    "app/(protected)/revisar-perfil/page.tsx",
+    "app/(protected)/saude-meta/page.tsx",
+    "app/(protected)/vendas/page.tsx",
+    "app/(public)/acesso-contratado/[id]/Formulario.tsx",
+    "app/(public)/acesso-contratado/[id]/actions.ts",
+    "app/(public)/acesso-contratado/[id]/page.tsx",
+    "app/(public)/acesso-pendente/page.tsx",
+    "app/(public)/adicionar-negocio/page.tsx",
+    "app/(public)/entrar/CarregandoAcesso.tsx",
+    "app/(public)/entrar/EsperaFormulario.tsx",
+    "app/(public)/entrar/TelaEntrada.tsx",
+    "app/(public)/entrar/acao-local.ts",
+    "app/(public)/entrar/actions.ts",
+    "app/(public)/entrar/espera-local.css",
+    "app/(public)/entrar/layout.tsx",
+    "app/(public)/entrar/loading.tsx",
+    "app/(public)/entrar/page.tsx",
+    "app/(public)/escolher-negocio/Formulario.tsx",
+    "app/(public)/escolher-negocio/actions.ts",
+    "app/(public)/escolher-negocio/page.tsx",
+    "app/(public)/exclusao-de-dados/[codigo]/page.tsx",
+    "app/(public)/layout.tsx",
+    "app/(public)/recuperar/actions.ts",
+    "app/(public)/recuperar/layout.tsx",
+    "app/(public)/recuperar/page.tsx",
+    "app/(public)/redefinir/Form.tsx",
+    "app/(public)/redefinir/actions.ts",
+    "app/(public)/redefinir/concluido/page.tsx",
+    "app/(public)/redefinir/loading.tsx",
+    "app/(public)/redefinir/page.tsx",
+    "app/(supergestor)/FeedbackDeNavegacao.tsx",
+    "app/(supergestor)/Mesa.module.css",
+    "app/(supergestor)/MesaShell.tsx",
+    "app/(supergestor)/layout.tsx",
+    "app/(supergestor)/supergestor/CarteiraLoading.tsx",
+    "app/(supergestor)/supergestor/error.tsx",
+    "app/(supergestor)/supergestor/homologacao/page.tsx",
+    "app/(supergestor)/supergestor/page.tsx",
+    "app/anuncios-editorial.css",
+    "app/api/contratar/status/route.ts",
+    "app/api/onboarding/transcrever/ao-vivo/route.ts",
+    "app/api/onboarding/transcrever/route.ts",
+    "app/api/webhooks/asaas-checkout/route.ts",
+    "app/api/webhooks/asaas-payment/route.ts",
+    "app/api/webhooks/asaas-production-payment/route.ts",
+    "app/auth/confirmar/route.ts",
+    "app/auth/meta/callback/route.ts",
+    "app/auth/meta/desautorizar/route.ts",
+    "app/auth/meta/exclusao-de-dados/route.ts",
+    "app/auth/meta/iniciar/route.ts",
+    "app/contratar/FormularioContratar.tsx",
+    "app/contratar/actions.ts",
+    "app/contratar/checkout-hospedado.ts",
+    "app/contratar/contratar.css",
+    "app/contratar/loading.tsx",
+    "app/contratar/pagamento/CopiarPix.tsx",
+    "app/contratar/pagamento/EstadoPagamento.tsx",
+    "app/contratar/pagamento/PagamentoFormulario.tsx",
+    "app/contratar/pagamento/actions.ts",
+    "app/contratar/pagamento/loading.tsx",
+    "app/contratar/pagamento/page.tsx",
+    "app/contratar/page.tsx",
+    "app/contratar/retorno/page.tsx",
+    "app/criativos-editorial.css",
+    "app/editorial-conta-avisos.css",
+    "app/entrada-editorial.css",
+    "app/exemplo/[tela]/page.tsx",
+    "app/exemplo/_anuncios/PreviaDeAnuncios.tsx",
+    "app/exemplo/_avisos/PreviaDeAvisos.tsx",
+    "app/exemplo/_bordas/Amostra.module.css",
+    "app/exemplo/_bordas/Amostra.tsx",
+    "app/exemplo/_cadastro/Previa.tsx",
+    "app/exemplo/_canonico/TelaCanonica.module.css",
+    "app/exemplo/_canonico/TelaCanonica.tsx",
+    "app/exemplo/_carregamento-inicio/Previa.tsx",
+    "app/exemplo/_chegada/TelaDeChegada.module.css",
+    "app/exemplo/_chegada/TelaDeChegada.tsx",
+    "app/exemplo/_chegada/estado-de-chegada.ts",
+    "app/exemplo/_conta/PreviaDeConta.tsx",
+    "app/exemplo/_contexto-criativo/Previa.tsx",
+    "app/exemplo/_criativos/PreviaDoPedido.tsx",
+    "app/exemplo/_criativos/dados.ts",
+    "app/exemplo/_criativos/previa-do-pedido.module.css",
+    "app/exemplo/_envio-onboarding/Previa.module.css",
+    "app/exemplo/_envio-onboarding/Previa.tsx",
+    "app/exemplo/_geracao_fila/Previa.module.css",
+    "app/exemplo/_geracao_fila/Previa.tsx",
+    "app/exemplo/_inicio_meta/Previa.tsx",
+    "app/exemplo/_interacoes/Acesso.tsx",
+    "app/exemplo/_interacoes/Previa.module.css",
+    "app/exemplo/_interacoes/Previa.tsx",
+    "app/exemplo/_material/CobrancaDoMaterial.module.css",
+    "app/exemplo/_material/CobrancaDoMaterial.tsx",
+    "app/exemplo/_onboarding/Onboarding.module.css",
+    "app/exemplo/_onboarding/Onboarding.tsx",
+    "app/exemplo/_onboarding/classificar.ts",
+    "app/exemplo/_onboarding/cores-da-logo.ts",
+    "app/exemplo/_onboarding/custo-por-contato.ts",
+    "app/exemplo/_onboarding/destino.ts",
+    "app/exemplo/_onboarding/perguntas.ts",
+    "app/exemplo/_onboarding/recados.ts",
+    "app/exemplo/_onboarding/validacoes.ts",
+    "app/exemplo/_onboarding_conversa/Conversa.module.css",
+    "app/exemplo/_onboarding_conversa/Conversa.tsx",
+    "app/exemplo/_recepcao-inicio/Previa.tsx",
+    "app/exemplo/_redefinir/Previa.tsx",
+    "app/exemplo/acesso/page.tsx",
+    "app/exemplo/api-classificar-nicho/route.ts",
+    "app/exemplo/api-transcrever/route.ts",
+    "app/exemplo/cadastro/page.tsx",
+    "app/exemplo/carregamento-inicio/page.tsx",
+    "app/exemplo/contexto-criativo/page.tsx",
+    "app/exemplo/envio-onboarding/page.tsx",
+    "app/exemplo/geracao-fila/page.tsx",
+    "app/exemplo/inicio-meta/page.tsx",
+    "app/exemplo/interacoes/page.tsx",
+    "app/exemplo/mesa-gestor/PreviaLeitura.tsx",
+    "app/exemplo/mesa-gestor/dados-demonstracao.ts",
+    "app/exemplo/mesa-gestor/page.tsx",
+    "app/exemplo/mesa-gestor/previa-leitura.module.css",
+    "app/exemplo/recepcao-inicio/page.tsx",
+    "app/globals.css",
+    "app/inicio-editorial.css",
+    "app/layout.tsx",
+    "app/page.tsx",
+    "app/produto-editorial.css",
+    "app/revops-editorial.css",
+    "app/robots.ts",
+    "components/agencia/AbrirCliente.tsx",
+    "components/agencia/CarteiraAgencia.tsx",
+    "components/agencia/Comuns.tsx",
+    "components/agencia/ContextoNoCasco.tsx",
+    "components/agencia/CriativosAgencia.tsx",
+    "components/agencia/CriativosDoCliente.tsx",
+    "components/agencia/GraficoInvestimento.tsx",
+    "components/agencia/InicioDoCliente.tsx",
+    "components/agencia/MiniaturaDaPeca.tsx",
+    "components/agencia/agencia.module.css",
+    "components/agencia/inicio-cliente.module.css",
+    "components/gestor/leitura/DadosDaConta.tsx",
+    "components/gestor/leitura/LeituraDaConta.module.css",
+    "components/gestor/leitura/LeituraDaConta.tsx",
+    "components/gestor/mesa/AnaliseConta.tsx",
+    "components/gestor/mesa/MesaDoGestor.module.css",
+    "components/gestor/mesa/MesaDoGestor.tsx",
+    "components/gestor/mesa/elementos.tsx",
+    "components/seguranca/Turnstile.tsx",
+    "components/ui/Bubble.tsx",
+    "components/ui/Button.tsx",
+    "components/ui/CampoDeTema.tsx",
+    "components/ui/CarregamentoDeTela.module.css",
+    "components/ui/Casco.tsx",
+    "components/ui/CriteriosSenha.tsx",
+    "components/ui/EntradaEditorial.tsx",
+    "components/ui/EsperaLocal.module.css",
+    "components/ui/EsperaLocal.tsx",
+    "components/ui/FaixaReconectar.tsx",
+    "components/ui/HeroDaEtapa.tsx",
+    "components/ui/IconeVisibilidadeSenha.tsx",
+    "components/ui/ListaNegociosMenu.tsx",
+    "components/ui/Marca.tsx",
+    "components/ui/NavItem.tsx",
+    "components/ui/NavegacaoCarregando.module.css",
+    "components/ui/NavegacaoCarregando.tsx",
+    "components/ui/NumeroQueConta.tsx",
+    "components/ui/Pill.tsx",
+    "components/ui/PixelMark.tsx",
+    "components/ui/PreferenciaDeTema.tsx",
+    "components/ui/ProofCard.tsx",
+    "components/ui/Saudacao.tsx",
+    "components/ui/SeletorDeAtividade.module.css",
+    "components/ui/SeletorDeAtividade.tsx",
+    "components/ui/SeletorDeNicho.tsx",
+    "lib/agencia/caminho-da-peca.ts",
+    "lib/agencia/contexto.ts",
+    "lib/agencia/da-sessao.ts",
+    "lib/agencia/entrada.ts",
+    "lib/agencia/habilitacao.ts",
+    "lib/agencia/identidade-do-menu.ts",
+    "lib/agencia/resumo-da-sessao.ts",
+    "lib/agencia/resumo.ts",
+    "lib/agencia/vinculos-da-sessao.ts",
+    "lib/agencia/vinculos.ts",
+    "lib/agenda/conciliacao.ts",
+    "lib/agenda/descricao-reuniao.ts",
+    "lib/agenda/falhas-criacao.ts",
+    "lib/agenda/google.ts",
+    "lib/agenda/horarios.ts",
+    "lib/agenda/lembretes.ts",
+    "lib/agenda/regras.ts",
+    "lib/agentes/campos.ts",
+    "lib/agentes/erros.ts",
+    "lib/agentes/esquema.ts",
+    "lib/agentes/extrair-perfil.ts",
+    "lib/agentes/numeros.ts",
+    "lib/agentes/proposta.ts",
+    "lib/agentes/revisao.ts",
+    "lib/agentes/verificar.ts",
+    "lib/alertas/pendencias.ts",
+    "lib/anuncios/contrato-meta.ts",
+    "lib/anuncios/conversas-meta.ts",
+    "lib/anuncios/retorno-login.ts",
+    "lib/auth-destino.ts",
+    "lib/auth-errors.ts",
+    "lib/auth-senha.ts",
+    "lib/backend/anuncios-do-negocio.ts",
+    "lib/backend/ativacao.ts",
+    "lib/backend/cadastro.ts",
+    "lib/backend/cliente.ts",
+    "lib/backend/criativos-do-cliente.ts",
+    "lib/backend/dia-seguinte.ts",
+    "lib/backend/erros.ts",
+    "lib/backend/execucoes.ts",
+    "lib/backend/index.ts",
+    "lib/backend/metricas-da-carteira.ts",
+    "lib/backend/nichos.ts",
+    "lib/backend/pre-requisitos.ts",
+    "lib/cadastro/consultar.ts",
+    "lib/cadastro/montar.ts",
+    "lib/cadastro/pendencias.ts",
+    "lib/cadastro/procedencia.ts",
+    "lib/campanha/ativacao.ts",
+    "lib/campanha/carimbos.ts",
+    "lib/campanha/pre-voo.ts",
+    "lib/comercial/oferta.ts",
+    "lib/contratacao/acesso-contratado.ts",
+    "lib/contratacao/acesso.ts",
+    "lib/contratacao/ambiente-checkout.ts",
+    "lib/contratacao/ambiente-producao.ts",
+    "lib/contratacao/asaas-eventos.ts",
+    "lib/contratacao/asaas-producao.ts",
+    "lib/contratacao/asaas-sandbox.ts",
+    "lib/contratacao/assinatura-apos-3ds.ts",
+    "lib/contratacao/cadastro-contratado.ts",
+    "lib/contratacao/cadastro-por-compra.ts",
+    "lib/contratacao/cartao-3ds.ts",
+    "lib/contratacao/checkout-evento.ts",
+    "lib/contratacao/competencias-fiscais.ts",
+    "lib/contratacao/confirmacao-canonica.ts",
+    "lib/contratacao/consultar-estado-pagamento.ts",
+    "lib/contratacao/dados-cartao.ts",
+    "lib/contratacao/direito-por-pedido.ts",
+    "lib/contratacao/documento-contratante.ts",
+    "lib/contratacao/documentos.ts",
+    "lib/contratacao/email-pagamento.ts",
+    "lib/contratacao/ensaio-encerrado.ts",
+    "lib/contratacao/estado-pagamento-publico.ts",
+    "lib/contratacao/estado.ts",
+    "lib/contratacao/evento-financeiro.ts",
+    "lib/contratacao/evidencia-manual-servidor.ts",
+    "lib/contratacao/evidencia-manual.ts",
+    "lib/contratacao/fluxo-cartao-mensal.ts",
+    "lib/contratacao/iniciar-pagamento.ts",
+    "lib/contratacao/origem-asaas-servidor.ts",
+    "lib/contratacao/origem-asaas.ts",
+    "lib/contratacao/pagamento-evento.ts",
+    "lib/contratacao/pedido-assistido.ts",
+    "lib/contratacao/preco.ts",
+    "lib/contratacao/preparo-assinatura.ts",
+    "lib/contratacao/processar-assinatura-3ds.ts",
+    "lib/contratacao/processar-email-pagamento.ts",
+    "lib/contratacao/provedor-compra.ts",
+    "lib/contratacao/qualificacao.ts",
+    "lib/contratacao/retentativa-cartao.ts",
+    "lib/contratacao/trava-campanha.ts",
+    "lib/contratacao/url-checkout.ts",
+    "lib/contratacao/vincular-core.ts",
+    "lib/contratacao/vincular.ts",
+    "lib/contratacao/webhook-pagamento.ts",
+    "lib/criativos/briefing-geracao.ts",
+    "lib/criativos/carregar-marca-da-sessao.ts",
+    "lib/criativos/contexto-do-negocio-da-sessao.ts",
+    "lib/criativos/contexto-do-negocio.ts",
+    "lib/criativos/documentos-geracao.ts",
+    "lib/criativos/envio.ts",
+    "lib/criativos/espera.ts",
+    "lib/criativos/galeria-da-sessao.ts",
+    "lib/criativos/geracao/backend-da-sessao.ts",
+    "lib/criativos/geracao/configuracao-app.ts",
+    "lib/criativos/geracao/contexto-referencia-publica.ts",
+    "lib/criativos/geracao/contexto.ts",
+    "lib/criativos/geracao/contrato-fila.ts",
+    "lib/criativos/geracao/imagem-privada.ts",
+    "lib/criativos/geracao/png-local.ts",
+    "lib/criativos/geracao/prova-v2-da-sessao.ts",
+    "lib/criativos/geracao/provedor.ts",
+    "lib/criativos/geracao/repositorio-local.ts",
+    "lib/criativos/geracao/servico-local.ts",
+    "lib/criativos/geracao/triangulo-contexto.ts",
+    "lib/criativos/intencao-envio.ts",
+    "lib/criativos/limites.d.mts",
+    "lib/criativos/limites.mjs",
+    "lib/criativos/orientacao-externa.ts",
+    "lib/criativos/paginacao.ts",
+    "lib/criativos/peca.ts",
+    "lib/criativos/pedido-imagem.ts",
+    "lib/criativos/pedidos-da-sessao.ts",
+    "lib/criativos/porta-geracao.ts",
+    "lib/criativos/prevoo-geracao.ts",
+    "lib/criativos/publicacao.ts",
+    "lib/criativos/revisao.ts",
+    "lib/criativos/selecionar-marca.ts",
+    "lib/criativos/veredito.ts",
+    "lib/decisoes/visibilidade.ts",
+    "lib/dev/fixtures-inicio.ts",
+    "lib/dev/fixtures-revops.ts",
+    "lib/dia-seguinte/dia.ts",
+    "lib/dia-seguinte/dias-em-aberto.ts",
+    "lib/dia-seguinte/exibir.ts",
+    "lib/dia-seguinte/pendentes.ts",
+    "lib/dia-seguinte/pergunta.ts",
+    "lib/dia-seguinte/resposta.ts",
+    "lib/dia-seguinte/tipos.ts",
+    "lib/dia-seguinte/validar.ts",
+    "lib/estado/cliente.ts",
+    "lib/estado/frases.ts",
+    "lib/exemplo.ts",
+    "lib/formato.ts",
+    "lib/gestor/caminhos-marca.ts",
+    "lib/gestor/carregar-homologacao.ts",
+    "lib/gestor/compras.ts",
+    "lib/gestor/contrato-metricas.ts",
+    "lib/gestor/escopo-da-mesa.ts",
+    "lib/gestor/homologacao-qa.ts",
+    "lib/gestor/limites-carteira.ts",
+    "lib/gestor/painel.ts",
+    "lib/gestor/portfolio.ts",
+    "lib/gestor/preparacao.ts",
+    "lib/gestor/proximas-acoes.ts",
+    "lib/gestor/revisao-pendente.ts",
+    "lib/gestor/sincronizar-revisao.ts",
+    "lib/gestor/tarefas.ts",
+    "lib/identidade/armazenar.ts",
+    "lib/identidade/cores-da-logo.ts",
+    "lib/identidade/cores-do-pdf.ts",
+    "lib/identidade/dimensoes.ts",
+    "lib/identidade/paleta.ts",
+    "lib/identidade/preparar-arquivo-cliente.ts",
+    "lib/identidade/proveniencia-upload.ts",
+    "lib/identidade/regras.ts",
+    "lib/identidade/tipo-foto.ts",
+    "lib/inicio/expectativa-de-resultados.ts",
+    "lib/inicio/periodo.ts",
+    "lib/inicio/resumo-meta.ts",
+    "lib/inicio/serie-meta.ts",
+    "lib/jev/avaliar-cortes.ts",
+    "lib/jev/catalogo-barbearia.ts",
+    "lib/jev/catalogo-da-sessao.ts",
+    "lib/jev/criativos-piloto.ts",
+    "lib/jev/fila-do-gestor.ts",
+    "lib/jev/lote-referencias.ts",
+    "lib/jev/referencias-aprovadas-da-sessao.ts",
+    "lib/jev/triagem-referencias.ts",
+    "lib/jev/triagem.ts",
+    "lib/jev/typesafe.ts",
+    "lib/meta/erros.ts",
+    "lib/meta/geo.ts",
+    "lib/meta/graph.ts",
+    "lib/meta/marketing.ts",
+    "lib/meta/oauth.ts",
+    "lib/meta/orcamento.ts",
+    "lib/meta/publicar.ts",
+    "lib/meta/signed-request.ts",
+    "lib/multiconta/ativo.ts",
+    "lib/multiconta/cnpjs.ts",
+    "lib/multiconta/elegibilidade.ts",
+    "lib/multiconta/escolha.ts",
+    "lib/multiconta/identificacao.ts",
+    "lib/multiconta/logos.ts",
+    "lib/multiconta/paginacao.ts",
+    "lib/nichos/busca.ts",
+    "lib/nichos/escolha.ts",
+    "lib/nichos/tipos.ts",
+    "lib/nichos/validar.ts",
+    "lib/onboarding/atividades.ts",
+    "lib/onboarding/bloco-um.ts",
+    "lib/onboarding/briefing-trafego.ts",
+    "lib/onboarding/conclusao.ts",
+    "lib/onboarding/documento.ts",
+    "lib/onboarding/enderecos.ts",
+    "lib/onboarding/entrada.ts",
+    "lib/onboarding/fala-ao-vivo.ts",
+    "lib/onboarding/localizacao.ts",
+    "lib/onboarding/marca.ts",
+    "lib/onboarding/pendencia-do-negocio.ts",
+    "lib/onboarding/voz.ts",
+    "lib/perfil/catalogo-cliente.ts",
+    "lib/perfil/ficha-operador.ts",
+    "lib/perfil/revisao-cliente.ts",
+    "lib/perfil/valores.ts",
+    "lib/piloto-qa/acesso.ts",
+    "lib/pipeline/disparar.ts",
+    "lib/pipeline/execucao-do-cliente.ts",
+    "lib/pipeline/relogios.ts",
+    "lib/pipeline/vigilancia.ts",
+    "lib/resultado/do-negocio.ts",
+    "lib/resultado/ler.ts",
+    "lib/resultado/nivel.ts",
+    "lib/resultado/tipos.ts",
+    "lib/revops/autorizacao.ts",
+    "lib/revops/contrato.ts",
+    "lib/revops/dados.ts",
+    "lib/revops/sessao.ts",
+    "lib/seguranca/checkout.ts",
+    "lib/seguranca/excecoes.ts",
+    "lib/site-publico.ts",
+    "lib/supabase/admin.ts",
+    "lib/supabase/client.ts",
+    "lib/supabase/server.ts",
+    "lib/tema.ts",
+    "lib/titulos.ts",
+    "lib/veiculacao/estado.ts",
+    "lib/verba/alcance.ts",
+    "lib/verba/limites.ts",
+    "next.config.mjs",
+    "package.json",
+    "pnpm-lock.yaml",
+    "pnpm-workspace.yaml",
+    "proxy.ts",
+    "public/marca-editorial.svg",
+    "public/pdf.worker-6.4.299.min.mjs",
+    "public/pdfjs-standard-fonts/LICENSE_FOXIT",
+    "public/pdfjs-standard-fonts/LICENSE_LIBERATION",
+    "tsconfig.json"
+  ],
+  "qaNewFiles": [
+    "app/(fluxo)/onboarding/contas/ReferenciaDePreco.tsx",
+    "app/(fluxo)/onboarding/contas/referencia-actions.ts",
+    "app/(fluxo)/onboarding/contas/referencia-preco.css",
+    "app/(fluxo)/verba/verba-editorial.css",
+    "app/(protected)/criativos/EncaminharGeracao.tsx",
+    "app/(protected)/criativos/ModeloHtml.tsx",
+    "app/(protected)/criativos/encaminhar-geracao.module.css",
+    "app/(protected)/criativos/geracao-revisao-actions.ts",
+    "app/(protected)/criativos/modelo-html-actions.ts",
+    "app/(protected)/criativos/modelo-html.module.css",
+    "app/(protected)/gestor/RecepcaoComercialQa.tsx",
+    "app/(protected)/pedidos/PedidosNominais.tsx",
+    "app/(protected)/pedidos/contrato-calendario/FormContrato.tsx",
+    "app/(protected)/pedidos/contrato-calendario/actions.ts",
+    "app/(protected)/pedidos/contrato-calendario/contrato.module.css",
+    "app/(protected)/pedidos/contrato-calendario/page.tsx",
+    "app/(protected)/pedidos/pedidos-nominais.module.css",
+    "app/(protected)/pedidos/pedidos.module.css",
+    "app/(public)/preparar-acesso/FormularioCobertura.tsx",
+    "app/(public)/preparar-acesso/page.tsx",
+    "app/(public)/preparar-acesso/preparar-acesso.module.css",
+    "app/api/comercial/entrada/route.ts",
+    "app/api/comercial/retomar/route.ts",
+    "app/contratar/ComercialEntrada.tsx",
+    "app/contratar/ComercialFormulario.module.css",
+    "app/contratar/ComercialFormulario.tsx",
+    "app/contratar/cadastro/FormularioCadastro.tsx",
+    "app/contratar/cadastro/actions.ts",
+    "app/contratar/cadastro/page.tsx",
+    "app/contratar/cobertura-actions.ts",
+    "app/contratar/comercial-actions.ts",
+    "app/contratar/contrato/page.tsx",
+    "app/contratar/finalizar/PrepararPedido.tsx",
+    "app/contratar/finalizar/actions.ts",
+    "app/contratar/finalizar/page.tsx",
+    "app/contratar/financeiro-actions.ts",
+    "app/exemplo/_agencia/Bancada.tsx",
+    "app/exemplo/agencia/arte/route.ts",
+    "app/exemplo/agencia/page.tsx",
+    "app/exemplo/comercial-v1/checkout/page.tsx",
+    "app/exemplo/comercial-v1/checkout/previa.tsx",
+    "app/exemplo/comercial-v1/cobertura/page.tsx",
+    "app/exemplo/comercial-v1/operacao/page.tsx",
+    "app/exemplo/comercial-v1/operacao/previa.module.css",
+    "app/exemplo/comercial-v1/operacao/previa.tsx",
+    "app/exemplo/comercial-v1/page.tsx",
+    "app/exemplo/revisao-publicacao/Previa.tsx",
+    "app/exemplo/revisao-publicacao/page.tsx",
+    "lib/auth-retomada-comercial-qa.ts",
+    "lib/auth-retomada-comercial.ts",
+    "lib/backend/cadastro-operacional.ts",
+    "lib/contratacao/ambiente-comercial-v1.ts",
+    "lib/contratacao/atribuir-cobertura-v1.ts",
+    "lib/contratacao/checkout-contexto-v1-servidor.ts",
+    "lib/contratacao/checkout-contexto-v1.ts",
+    "lib/contratacao/cobertura-nominal-v1.ts",
+    "lib/contratacao/comercial-v1-servidor.ts",
+    "lib/contratacao/comercial-v1.ts",
+    "lib/contratacao/contexto-comercial-v1.ts",
+    "lib/contratacao/contrato-calendario-qa-servidor.ts",
+    "lib/contratacao/contrato-calendario-qa.ts",
+    "lib/contratacao/direito-financeiro-nominal-v1.ts",
+    "lib/contratacao/entrega-contexto-v1.ts",
+    "lib/contratacao/estado-inicial-nominal-v1.ts",
+    "lib/contratacao/evento-sem-pedido.ts",
+    "lib/contratacao/financeiro-contexto-v1.ts",
+    "lib/contratacao/handoff-comercial-v1.ts",
+    "lib/contratacao/ler-cobertura-nominal-v1.ts",
+    "lib/contratacao/mensagens-contexto-v1.ts",
+    "lib/contratacao/mensagens-renovacao-contexto-v1.ts",
+    "lib/contratacao/pedidos-nominais-operador-v1.ts",
+    "lib/contratacao/piloto-nota-qa-servidor.ts",
+    "lib/contratacao/piloto-nota-qa.ts",
+    "lib/contratacao/precontrato-qa-servidor.ts",
+    "lib/contratacao/precontrato-qa.ts",
+    "lib/contratacao/preparar-cobertura-nominal-v1.ts",
+    "lib/contratacao/processar-entrega-contexto-v1.ts",
+    "lib/contratacao/processar-financeiro-contexto-v1.ts",
+    "lib/contratacao/processar-recorrencia-contexto-v1.ts",
+    "lib/contratacao/recorrencia-contexto-v1.ts",
+    "lib/criativos/geracao/prova-propria-v3.ts",
+    "lib/criativos/geracao/revisao-da-sessao.ts",
+    "lib/criativos/geracao/revisao-id.ts",
+    "lib/criativos/modelo-html/contrato.ts",
+    "lib/criativos/modelo-html/da-sessao.ts",
+    "lib/criativos/modelo-html/renderizar.ts",
+    "lib/criativos/modelo-html/servico.ts",
+    "lib/gestor/recepcao-comercial-qa.ts",
+    "lib/identidade/cores-do-logo-salvo.ts",
+    "lib/meta/oauth-state.ts",
+    "lib/onboarding/referencia-preco.ts",
+    "lib/pipeline/conferir-cadastro-operacional.ts",
+    "next-env.d.ts",
+    "public/modelos-html/OFL-Oswald.txt",
+    "public/modelos-html/archivo.woff2",
+    "public/modelos-html/oswald.ttf"
+  ],
+  "published": false,
+  "schemaApplied": false
+}

@@ -13,7 +13,7 @@ import { negociosLiberados } from '../lib/multiconta/elegibilidade.ts';
 import { conciliarReserva } from '../lib/agenda/conciliacao.ts';
 import { descricaoDaReuniao } from '../lib/agenda/descricao-reuniao.ts';
 import { filtrarCompras } from '../lib/gestor/compras.ts';
-const cpf='00000000191',cnpj='11222333000181',email='contratante@example.invalid';
+const cpf='00000000191',cnpj='11222333000181',cnpjAlfanumerico='12ABC34501DE35',email='contratante@example.invalid';
 const ref='00000000-0000-4000-8000-000000000025';
 const form=values=>{const f=new FormData();for(const [k,v] of Object.entries(values))f.set(k,String(v));return f;};
 const compra=doc=>form({referencia:ref,nome:'Pessoa Ficticia',email,whatsapp:'11999990000',razaoSocial:'Negocio Ficticio',
@@ -26,14 +26,19 @@ test('CPF e CNPJ tem tipo explicito, mascara normalizada e zeros preservados',()
   assert.equal(identificarDocumentoContratante(cpf),'CPF 000.000.001-91');
   assert.equal(identificarDocumentoContratante(cnpj),'CNPJ 11.222.333/0001-81');
   assert.equal(normalizarDocumentoContratante(' 000.000.001-91 '),cpf);
+  assert.deepEqual(lerDocumentoContratante(cnpjAlfanumerico),{numero:cnpjAlfanumerico,tipo:'cnpj'});
+  assert.deepEqual(lerDocumentoContratante('12.abc.345/01de-35'),{numero:cnpjAlfanumerico,tipo:'cnpj'});
+  assert.equal(identificarDocumentoContratante(cnpjAlfanumerico),'CNPJ 12.ABC.345/01DE-35');
 });
 test('invalido, repetido, letra e tamanho errado nunca viram documento valido',()=>{
   for(const d of ['',null,191,'00000000192','11222333000182','00000000000','11111111111',
-    '00000000000000','12345678901234','123','abc'+cpf,cpf+'@',cpf+'0']) assert.equal(lerDocumentoContratante(d),null);
+    '00000000000000','12345678901234','123','abc'+cpf,cpf+'@',cpf+'0','12ABC34501DE34',
+    '12.ABC.345/01DE-3A','12.ABC.345/01DE-35@','12.ÁBC.345/01DE-35']) assert.equal(lerDocumentoContratante(d),null);
 });
-for(const [doc,tipo] of [[cpf,'cpf'],[cnpj,'cnpj']]) {
-  test(`compra ${tipo}, Pix assistido e evidencia documental aceitam o mesmo contratante`,()=>{
-    const validada=validarCompra(compra(doc));assert.equal(validada.dados?.cnpj,doc);assert.equal(validada.dados?.documentoTipo,tipo);
+for(const [doc,tipo,entrada,rotulo] of [[cpf,'cpf',cpf,'CPF'],[cnpj,'cnpj',cnpj,'CNPJ numérico'],
+  [cnpjAlfanumerico,'cnpj','12.abc.345/01de-35','CNPJ alfanumérico']]) {
+  test(`compra ${rotulo}, Pix assistido e evidencia documental aceitam o mesmo contratante`,()=>{
+    const validada=validarCompra(compra(entrada));assert.equal(validada.dados?.cnpj,doc);assert.equal(validada.dados?.documentoTipo,tipo);
     const assistida=validarPedidoAssistido(form({ref,email,legalName:'Negocio Ficticio',cnpj:doc,unitCount:1,
       billingPeriod:'monthly',declaresCnpj:'yes',sellsByWhatsApp:'yes',vinculoLead:'atendimento_direto'}),true);
     assert.equal(assistida.dados?.documentoTipo,tipo);
@@ -41,7 +46,7 @@ for(const [doc,tipo] of [[cpf,'cpf'],[cnpj,'cnpj']]) {
       reference:'fixture-25-documento',sourceDate:'2026-10-20'}),'2026-10-25');
     assert.equal(evidencia.dados?.claimed_cnpj,doc);
   });
-  test(`primeiro acesso ${tipo}: action real confere documento exato antes de criar conta`,async()=>{
+  test(`primeiro acesso ${rotulo}: action real confere documento exato antes de criar conta`,async()=>{
     let cadastrado=0;const filtros=[];
     const q={select:()=>q,eq:(k,v)=>{filtros.push([k,v]);return q;},not:()=>q,order:()=>q,
       range:async()=>({data:[{id:ref,business_id:ref,status:'payment_approved',payment_method:'direct_pix',provider_charge_id:null}],error:null})};
@@ -51,7 +56,7 @@ for(const [doc,tipo] of [[cpf,'cpf'],[cnpj,'cnpj']]) {
       '@/lib/supabase/admin':{createAdminClient:()=>({from:()=>q})},
       '@/lib/contratacao/vincular':{vincularComprasAprovadas:async()=>{throw Error('Nao vincular sem sessao');}},
     }}).load('app/(public)/entrar/actions.ts');
-    const f=form({nome:'Pessoa Ficticia',email,whatsapp:'11999990000',cnpj:doc,
+    const f=form({nome:'Pessoa Ficticia',email,whatsapp:'11999990000',cnpj:entrada,
       senha:'Senha-Ficticia-Longa-2026!',confirmarSenha:'Senha-Ficticia-Longa-2026!'});
     assert.ok((await auth.signUpAction({},f)).message);assert.equal(cadastrado,1);
     assert.ok(filtros.some(([k,v])=>k==='cnpj'&&v===doc));
@@ -59,7 +64,7 @@ for(const [doc,tipo] of [[cpf,'cpf'],[cnpj,'cnpj']]) {
     assert.ok(filtros.some(([k,v])=>k==='status'&&v==='payment_approved'));
     f.set('cnpj',doc.slice(0,-1)+'2');assert.ok((await auth.signUpAction({},f)).error);assert.equal(cadastrado,1);
   });
-  test(`compra ${tipo}: action real envia documento normalizado e preserva a referencia`,async()=>{
+  test(`compra ${rotulo}: action real envia documento normalizado e preserva a referencia`,async()=>{
     const chamadas=[];
     const q={select:()=>q,eq:()=>q,single:async()=>({data:{id:ref,status:'awaiting_payment'},error:null})};
     const action=ambienteTs({env:{V2G_CHECKOUT_API_ENABLED:'true'},ports:{
@@ -71,7 +76,7 @@ for(const [doc,tipo] of [[cpf,'cpf'],[cnpj,'cnpj']]) {
       '@/lib/contratacao/iniciar-pagamento':{iniciarPagamentoInterno:async()=>{throw Error('Nao cobrar nesta action');}},
       './checkout-hospedado':{iniciarCheckoutHospedado:async()=>{throw Error('Nao hospedar');}},
     }}).load('app/contratar/actions.ts');
-    await assert.rejects(action.iniciarCompra({},compra(doc)),/NAV:\/contratar\/pagamento\?ref=/);
+    await assert.rejects(action.iniciarCompra({},compra(entrada)),/NAV:\/contratar\/pagamento\?ref=/);
     assert.equal(chamadas.length,1);assert.equal(chamadas[0][0],'registrar_pedido_self_service');
     assert.equal(chamadas[0][1].p_cnpj,doc);assert.equal(chamadas[0][1].p_ref,ref);
   });

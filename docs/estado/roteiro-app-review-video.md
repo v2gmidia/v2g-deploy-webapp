@@ -1,5 +1,7 @@
 # Roteiro do vídeo de App Review — Meta
 
+> **Referência histórica de setembro. Preparação atualizada em 25/11/2026:** usar [o pacote de execução e acessos do Cauã Carlos](https://docs.google.com/document/d/1Am_sBlhOcOfA4L_B3P0_VBTJghh6VZz72la6xmp6ZMk/edit) e `docs/qa/app-review-kawan-25-11/PACOTE-APP-REVIEW.md`. O roteiro abaixo não autoriza ativar/pausar/publicar anúncios nem repetir a solicitação de seis permissões sem evidência atual. As instruções e resultados antigos permanecem preservados como histórico.
+
 ## Resumo — leia estas cinco linhas primeiro
 
 1. **Gravável hoje? SIM, para cinco das seis.** `ads_read`,
