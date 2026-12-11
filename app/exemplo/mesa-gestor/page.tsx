@@ -15,13 +15,20 @@ export default async function PreviaMesaDoGestor({ searchParams }: {
     ]);
     return <MesaShell nome="Demonstração" previa><PreviaLeitura cenario={parametros.cenario} /></MesaShell>;
   }
-  const [{ MesaShell }, { MesaDoGestor }, dados] = await Promise.all([
+  const [{ MesaShell }, { MesaDoGestor }, dados, { lerClientesComRelatorios }] = await Promise.all([
     import("@/app/(supergestor)/MesaShell"),
     import("@/components/gestor/mesa/MesaDoGestor"),
     import("./dados-demonstracao"),
+    import("./relatorios-google/dados-relatorios"),
   ]);
+  const clientes = await lerClientesComRelatorios();
+  const contasComRelatorios = clientes.map(cliente => ({
+    id: cliente.id, nome: cliente.nome, pendente: Boolean(cliente.pendencia),
+    href: `/exemplo/mesa-gestor/clientes/${encodeURIComponent(cliente.id)}`,
+  }));
   return <MesaShell nome="Demonstração" previa>
     <p><a href="?leitura=contrato">Conferir prévia da leitura de números</a></p>
-    <MesaDoGestor contas={dados.CONTAS_DEMONSTRACAO} referencia={dados.REFERENCIA_MESA} demonstracao />
+    <MesaDoGestor contas={dados.CONTAS_DEMONSTRACAO} contasComRelatorios={contasComRelatorios}
+      referencia={dados.REFERENCIA_MESA} demonstracao />
   </MesaShell>;
 }

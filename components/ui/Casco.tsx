@@ -3,6 +3,7 @@ import { NavegacaoAgencia, NomeDoContextoAgencia } from "@/components/agencia/Co
 import type { ContextoDoCascoAgencia } from "@/components/agencia/ContextoNoCasco";
 import { identificarDocumentoContratante } from "@/lib/contratacao/documento-contratante";
 import { Marca } from "@/components/ui/Marca";
+import { IconeBoards } from "@/components/ui/IconeBoards";
 import { NavItem } from "@/components/ui/NavItem";
 import { DataDeHoje, Saudacao } from "@/components/ui/Saudacao";
 import { PreferenciaDeTema } from "@/components/ui/PreferenciaDeTema";
@@ -121,7 +122,7 @@ export function Casco({
   rotaAtiva,
   previa = false,
   contextoAgencia,
-  navegacaoDaPrevia,
+  testeBoards,
   children,
 }: {
   previa?: boolean;
@@ -137,7 +138,7 @@ export function Casco({
   ehOperador?: boolean;
   rotaAtiva?: "/inicio" | "/criativos" | "/anuncios" | "/alertas" | "/conta";
   contextoAgencia?: ContextoDoCascoAgencia;
-  navegacaoDaPrevia?: ReactNode;
+  testeBoards?: string;
   children: ReactNode;
 }) {
   const adicionarHref = "/entrar?adicionar=1";
@@ -162,7 +163,8 @@ export function Casco({
             Anúncios
           </NavItem>
           </>}
-          {previa && navegacaoDaPrevia}
+          {previa && <NavItem href={`/chamados-trafego?visao=agencia${testeBoards === undefined ? "" : `&teste=${encodeURIComponent(testeBoards)}`}`}
+            icone={<IconeBoards />} ativo={testeBoards !== undefined}>Boards</NavItem>}
           <NavItem href="/conta" icone={<IcoConta />} ativo={rotaAtiva ? rotaAtiva === "/conta" : undefined}>
             Conta
           </NavItem>

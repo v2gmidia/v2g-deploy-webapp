@@ -2,6 +2,8 @@ import { randomUUID } from "node:crypto";
 import { NextResponse } from "next/server";
 import { espaco, limiteTranscricao, statusEditaveis, type CartaoManual, type Fonte, type LoteDeCartoes, type Status, type Visao } from "../contrato-local";
 import { analisarMeet } from "./analisar-meet";
+import { desfechoValido } from "../devolutiva";
+import { gerarDevolutiva } from "./gerar-devolutiva";
 
 export const runtime = "nodejs";
 export const dynamic = "force-dynamic";
@@ -120,43 +122,69 @@ export async function POST(request: Request) {
 
   if (corpo.acao === "criar") {
     const titulo = campo(corpo.titulo, 120), descricao = campo(corpo.descricao, 800), trecho = campo(corpo.trecho, 8000);
+    const anunciante = campo(corpo.anunciante, 100);
     const { fonte } = corpo;
     const prazo = corpo.prazo === "" || corpo.prazo == null ? null : corpo.prazo;
-    if (!titulo || !descricao) return responder({ erro: "Preencha o título e o que precisa ser feito." }, 400);
+    if (!titulo || !descricao || !anunciante) return responder({ erro: "Preencha o cliente final, o título e o que precisa ser feito." }, 400);
     if (prazo !== null && !dataValida(prazo)) return responder({ erro: "Confira o prazo informado." }, 400);
     if (corpo.trecho != null && (typeof corpo.trecho !== "string" || corpo.trecho.length > 8000)) return responder({ erro: "Use até 8.000 caracteres no trecho original." }, 400);
     const origem = trecho && (fonte === "whatsapp" || fonte === "meet") ? { fonte: fonte as Fonte, trecho } : undefined;
     if (trecho && !origem) return responder({ erro: "Escolha a origem do trecho." }, 400);
-    const existente = quadro.find(c => c.status !== "Concluído" && c.titulo === titulo && c.descricao === descricao
+    const existente = quadro.find(c => c.status !== "Concluído" && c.titulo === titulo && c.descricao === descricao && c.anunciante === anunciante
       && c.origem?.fonte === origem?.fonte && c.origem?.trecho === origem?.trecho && c.prazo === prazo);
     if (existente) return responder({ cartoes: projetar(quadro, "gestor"), selecionado: existente.id, repetido: true });
-    const cartao: Registro = { id: randomUUID(), titulo, descricao, prazo, responsavel: "Gestor de exemplo", status: "A fazer",
+    const cartao: Registro = { id: randomUUID(), titulo, descricao, anunciante, prazo, responsavel: "Gestor de exemplo", status: "A fazer",
       revisao: 0, atualizacao: null, origem, evidencia: null };
     quadro.push(cartao);
     return responder({ cartoes: projetar(quadro, "gestor"), selecionado: cartao.id }, 201);
   }
 
-  if (corpo.acao === "mover" || corpo.acao === "atualizar") {
+  if (corpo.acao === "mover" || corpo.acao === "atualizar" || corpo.acao === "sugerir-devolutiva") {
     const cartao = quadro.find(c => c.id === corpo.id);
     if (!cartao) return responder({ erro: "Este cartão não está mais no quadro local." }, 404);
     if (cartao.revisao !== corpo.revisao) return responder({ erro: "O cartão mudou em outra aba. Confira os dados atualizados." }, 409);
+    if (corpo.acao === "sugerir-devolutiva") {
+      if (!desfechoValido(corpo.desfecho)) return responder({ erro: "Escolha o resultado da revisão." }, 400);
+      return responder({ devolutiva: await gerarDevolutiva(cartao.titulo, corpo.desfecho) });
+    }
     const { status, prazo } = corpo;
     if (corpo.acao === "mover") {
       if (!statusEditaveis.includes(status as Status)) return responder({ erro: "Escolha uma coluna do quadro." }, 400);
-      if (status === cartao.status) return responder({ cartoes: projetar(quadro, "gestor"), selecionado: cartao.id });
       if (status === "Concluído") return responder({ erro: "Para concluir, registre a atualização e a evidência." }, 400);
-      preservarConclusao(cartao, status);
-      Object.assign(cartao, { status, evidencia: null, concluidoEm: null, revisao: cartao.revisao + 1 });
+      const { antesDe } = corpo;
+      if (antesDe !== undefined && antesDe !== null && typeof antesDe !== "string") {
+        return responder({ erro: "Escolha uma posição válida na coluna." }, 400);
+      }
+      const referencia = typeof antesDe === "string" ? quadro.find(c => c.id === antesDe && c.id !== cartao.id && c.status === status) : undefined;
+      if (typeof antesDe === "string" && !referencia) {
+        return responder({ erro: "A posição mudou em outra aba. Confira a coluna e tente novamente." }, 409);
+      }
+      const mudouColuna = status !== cartao.status;
+      if (!mudouColuna) {
+        const proximo = quadro.slice(quadro.indexOf(cartao) + 1).find(c => c.status === status);
+        if (antesDe === undefined || proximo === referencia) return responder({ cartoes: projetar(quadro, "gestor"), selecionado: cartao.id });
+      }
+      if (antesDe !== undefined) {
+        quadro.splice(quadro.indexOf(cartao), 1);
+        quadro.splice(referencia ? quadro.indexOf(referencia) : quadro.length, 0, cartao);
+      }
+      if (mudouColuna) {
+        preservarConclusao(cartao, status);
+        Object.assign(cartao, { status, evidencia: null, concluidoEm: null });
+      }
+      cartao.revisao += 1;
       return responder({ cartoes: projetar(quadro, "gestor"), selecionado: cartao.id });
     }
     const atualizacao = campo(corpo.atualizacao, 800);
     const evidencia = campo(corpo.evidencia, 400);
+    const clienteAtualizado = campo(corpo.anunciante, 100);
     const prazoAtualizado = prazo === "" ? null : prazo;
     if (!statusEditaveis.includes(status as Status) || (prazoAtualizado !== null && !dataValida(prazoAtualizado))
       || !atualizacao || (status === "Concluído" && !evidencia)) {
       return responder({ erro: "Informe o status e a atualização. Para concluir, registre também uma evidência." }, 400);
     }
     preservarConclusao(cartao, status);
+    if (clienteAtualizado) cartao.anunciante = clienteAtualizado;
     Object.assign(cartao, { status, prazo: prazoAtualizado, atualizacao, evidencia: status === "Concluído" ? evidencia : null,
       concluidoEm: status === "Concluído" ? (cartao.concluidoEm ?? new Date().toISOString()) : null, revisao: cartao.revisao + 1 });
     return responder({ cartoes: projetar(quadro, "gestor"), selecionado: cartao.id });

@@ -1,6 +1,7 @@
 "use client";
 
 import { useRef, useState, useSyncExternalStore, useTransition } from "react";
+import { Pill } from "@/components/ui/Pill";
 import { normalizarInstagram, normalizarSite, type FichaAnunciante } from "@/lib/agencia/ficha-anunciante";
 import { hojeNaAgenda, reunioesDaMesa } from "@/lib/agencia/agenda-da-mesa";
 import {
@@ -59,10 +60,11 @@ type PropsDaMesa<Id extends string | number> = {
   salvarConclusao?: (clienteId: Id, chave: string, concluida: boolean) => Promise<{ erro?: string; ok?: boolean }>;
 };
 
-function ListaDeReunioes<Id extends string | number>({ registros, abrir, compacta = false }: {
+function ListaDeReunioes<Id extends string | number>({ registros, abrir, compacta = false, mostrarConclusao = false }: {
   registros: readonly RegistroDaImplantacao<Id>[];
   abrir: (clienteId: Id) => void;
   compacta?: boolean;
+  mostrarConclusao?: boolean;
 }) {
   return <ul className={styles.registros}>{registros.map(item => {
     const horario = compacta ? item.reuniao?.slice(11) : dataDaReuniao(item.reuniao);
@@ -71,7 +73,10 @@ function ListaDeReunioes<Id extends string | number>({ registros, abrir, compact
         {horario && item.reuniao ? <time dateTime={item.reuniao}>{horario}</time> : <span>{estadoDaImplantacao(item)}</span>}
       </div>
       <div>
-        <h3>{item.anunciante}</h3>
+        <div className={styles.nomeDoAnunciante}>
+          <h3>{item.anunciante}</h3>
+          {mostrarConclusao && item.reuniaoConcluida && <Pill tone="ok">Realizada</Pill>}
+        </div>
         <p>{item.agencia}</p>
         <Plataformas registro={item} />
       </div>
@@ -116,7 +121,7 @@ export function ImplantacoesDaMesa<Id extends string | number>({ registros, gest
     </section>
     {reunioes.outros.length > 0 && <details className={styles.detalhes}>
       <summary>Outros briefings ({reunioes.outros.length})</summary>
-      <ListaDeReunioes registros={reunioes.outros} abrir={abrir} />
+      <ListaDeReunioes registros={reunioes.outros} abrir={abrir} mostrarConclusao={!conclusoesIndisponiveis} />
     </details>}
   </div>;
 

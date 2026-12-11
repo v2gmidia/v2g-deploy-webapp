@@ -40,6 +40,7 @@
 .registros > li + li { border-top: 1px solid var(--line); }
 .horario { font-variant-numeric: tabular-nums; font-weight: 700; overflow-wrap: anywhere; }
 .horario time { color: var(--cobalt-ink); }
+.nomeDoAnunciante { display: flex; align-items: center; flex-wrap: wrap; gap: .3rem .55rem; }
 .registros p { margin-top: .26rem; color: var(--ink-soft); }
 .registros .plataformas { margin-top: .55rem; }
 .vazio { padding-block: 1rem; color: var(--ink-soft); }

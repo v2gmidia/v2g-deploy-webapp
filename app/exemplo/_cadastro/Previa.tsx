@@ -30,8 +30,8 @@ export function PreviaCadastro({ mensagem }: { mensagem: string }) {
       <button disabled={!aguardando} onClick={() => concluir({ error: "Não foi possível conferir seu acesso. Tente novamente." })}>Simular erro</button>
       <a href="/exemplo/cadastro">Reiniciar simulação</a>
     </aside>
-    <div className="auth-shell"><main className="auth-wrap">
+    <main>
       <TelaEntrada mode="cadastro" next="/inicio" signUpAction={simular} signInAction={simular} />
-    </main></div>
+    </main>
   </>;
 }

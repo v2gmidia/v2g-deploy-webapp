@@ -2,11 +2,9 @@
 
 import { useActionState, useEffect, useRef, useState } from "react";
 import { Button } from "@/components/ui/Button";
-import { CriteriosSenha } from "@/components/ui/CriteriosSenha";
 import { IconeVisibilidadeSenha as IconeVisibilidade } from "@/components/ui/IconeVisibilidadeSenha";
 import { EntradaEditorial } from "@/components/ui/EntradaEditorial";
-import { SITE_PUBLICO_ORIGEM } from "@/lib/site-publico";
-import { forcaDaSenha } from "@/lib/auth-senha";
+import { TAMANHO_MINIMO_SENHA, validarNovaSenha } from "@/lib/auth-senha";
 import { lerDocumentoContratante } from "@/lib/contratacao/documento-contratante";
 import type { AuthActionState } from "./actions";
 import { EsperaFormulario, useEsperaFormulario, useFocoResultado } from "./EsperaFormulario";
@@ -36,9 +34,14 @@ export function TelaEntrada({
   const [mostrarSenha, setMostrarSenha] = useState(false);
   const [mostrarRepeticao, setMostrarRepeticao] = useState(false);
   const [emailLogin, setEmailLogin] = useState("");
-  const cnpjInvalido = cnpj.replace(/[.\-/\s]/g, "").length >= 11 && !lerDocumentoContratante(cnpj);
-  const forca = forcaDaSenha(senhaNova);
-  const repeticaoDiferente = senhaRepetida.length > 0 && senhaNova !== senhaRepetida;
+  const [verificar, setVerificar] = useState({ documento: false, senha: false, repeticao: false });
+  const documentoInvalido = Boolean(cnpj && !lerDocumentoContratante(cnpj));
+  const erroSenha = senhaNova ? validarNovaSenha(senhaNova, senhaNova) : null;
+  const repeticaoDiferente = Boolean(senhaRepetida && senhaNova !== senhaRepetida);
+  const erroDoDocumentoVisivel = verificar.documento && documentoInvalido;
+  const erroDaSenhaVisivel = verificar.senha && Boolean(erroSenha);
+  const erroDaRepeticaoVisivel = verificar.repeticao && repeticaoDiferente;
+  const acessoContratado = next.startsWith("/acesso-contratado/");
   const destino = (modo: "cadastro" | "login") => {
     const busca = new URLSearchParams({ modo });
     if (next) busca.set("next", next);
@@ -59,7 +62,6 @@ export function TelaEntrada({
     initialState,
   );
 
-  const envioTravado = useRef(false);
   const esperaCadastro = useEsperaFormulario(signUpPending);
   const esperaLogin = useEsperaFormulario(signInPending);
   const erroLogin = useFocoResultado(signInPending,signInState.error);
@@ -68,7 +70,6 @@ export function TelaEntrada({
   const cadastroConcluido = Boolean(signUpState.message && !signUpState.error);
 
   useEffect(() => {
-    if (!signUpPending) envioTravado.current = false;
     if (mode !== "cadastro" || signUpPending) return;
     const alvo = cadastroConcluido ? tituloConfirmacao.current : erroCadastro.current;
     if (alvo) {
@@ -78,10 +79,10 @@ export function TelaEntrada({
   }, [mode, signUpState, signUpPending, cadastroConcluido]);
 
   return (
-    <EntradaEditorial>
-        {!(mode === "cadastro" && cadastroConcluido) && <nav className="entrada-modos" aria-label="Acesso à conta">
-          <a href={destino("login")} aria-current={mode === "login" ? "page" : undefined}>Entrar</a>
-          <a href={destino("cadastro")} aria-current={mode === "cadastro" ? "page" : undefined}>Primeiro acesso</a>
+    <EntradaEditorial primeiroAcesso={mode === "cadastro" ? { entrarHref: destino("login"), confirmacao: cadastroConcluido } : undefined}>
+        {mode === "login" && <nav className="entrada-modos" aria-label="Acesso à conta">
+          <a href={destino("login")} aria-current="page">Entrar</a>
+          <a href={destino("cadastro")}>Primeiro acesso</a>
         </nav>}
         <p className="sr-only" role="status" aria-live="polite" aria-atomic="true">
           {mode === "cadastro" && (cadastroConcluido ? "Solicitação recebida. Confira seu e-mail para o próximo passo." : signUpPending ? "Enviando sua solicitação. Aguarde." : "")}
@@ -89,128 +90,127 @@ export function TelaEntrada({
         {mode === "cadastro" ? cadastroConcluido ? (
           <div className="entrada-confirmacao">
             <span className="entrada-confirmacao-icone" aria-hidden="true">
-              <svg viewBox="0 0 24 24"><path d="m6 12 4 4 8-8" /></svg>
+              <svg viewBox="0 0 24 24"><rect x="3" y="5" width="18" height="14" rx="2" /><path d="m4 7 8 6 8-6" /></svg>
             </span>
-            <h1 ref={tituloConfirmacao} tabIndex={-1} aria-describedby="cadastro-orientacao cadastro-proximo-passo">Confira seu e-mail.</h1>
+            <h1 ref={tituloConfirmacao} tabIndex={-1} aria-describedby="cadastro-orientacao cadastro-proximo-passo">Confira seu e-mail</h1>
             <p id="cadastro-orientacao">{signUpState.message}</p>
-            <p id="cadastro-proximo-passo" className="entrada-confirmacao-proximo">Após confirmar pelo link, entre com seu e-mail e senha para continuar.</p>
-            <a className="cta" href={destino("login")}>Ir para entrar</a>
-            <a className="entrada-voltar" href="/recuperar">Já tenho conta e esqueci minha senha</a>
+            <p id="cadastro-proximo-passo" className="entrada-confirmacao-proximo">{acessoContratado
+              ? "Depois de confirmar o e-mail, volte ao link da contratação para abrir seu negócio."
+              : "Depois de confirmar o e-mail, entre com o mesmo endereço e a senha que você criou."}</p>
+            <a className="cta" href={destino("login")}>Ir para o login</a>
+            <div className="entrada-confirmacao-ajuda">
+              <p>O link não chegou?</p>
+              <a href={destino("cadastro")}>Conferir dados do cadastro</a>
+              <a href="/recuperar">Recuperar senha</a>
+            </div>
           </div>
         ) : (
           <>
-            <h1>Vamos criar seu acesso.</h1>
-            <p className="entrada-introducao">{next.startsWith("/acesso-contratado/")
-              ? "Use o e-mail e o CPF ou CNPJ conferidos pela equipe na sua contratação. Depois de confirmar seu e-mail, volte ao link recebido para abrir seu negócio."
-              : "O primeiro acesso é liberado após a aprovação da compra. Use o e-mail e o CPF ou CNPJ do contratante informados no pedido."}</p>
+            <h1>Crie sua conta</h1>
+            <p className="entrada-introducao">{acessoContratado
+              ? "Use os dados que a equipe conferiu na sua contratação."
+              : "Use o e-mail e o documento do pedido aprovado."}</p>
 
             {!signUpPending && signUpState.error && <p ref={erroCadastro} tabIndex={-1} className="form-error" role="alert">{signUpState.error}</p>}
 
             <form action={signUpFormAction} aria-busy={signUpPending} onSubmit={evento => {
-              if (!esperaCadastro.permitir(evento)) return;
-              // Trava síncrona também cobre Enter/duplo clique antes do próximo render.
-              if (envioTravado.current || signUpPending || cadastroConcluido) {
+              if (signUpPending || cadastroConcluido) {
                 evento.preventDefault();
                 return;
               }
-              envioTravado.current = true;
+              const campoComErro = documentoInvalido ? "cnpj" : erroSenha ? "senha" : repeticaoDiferente ? "confirmarSenha" : null;
+              if (campoComErro) {
+                evento.preventDefault();
+                setVerificar({ documento: true, senha: true, repeticao: true });
+                (evento.currentTarget.elements.namedItem(campoComErro) as HTMLInputElement | null)?.focus();
+                return;
+              }
+              esperaCadastro.permitir(evento);
             }}>
               <input type="hidden" name="next" value={next} />
-              <div className="field">
-                <label htmlFor="nome">Seu nome</label>
-                <input
-                  id="nome"
-                  name="nome"
-                  type="text"
-                  placeholder="Como você gosta de ser chamado?"
-                  autoComplete="name"
-                  value={nomeCadastro}
-                  onChange={evento => setNomeCadastro(evento.target.value)}
-                  required
-                />
+              <fieldset className="entrada-grupo-cadastro">
+                <legend>Dados da contratação</legend>
+                <div className="entrada-grade-cadastro">
+                  <div className="field">
+                    <label htmlFor="email-cadastro">E-mail da contratação</label>
+                    <input id="email-cadastro" name="email" type="email" autoComplete="email"
+                      autoCapitalize="none" spellCheck={false} value={emailCadastro}
+                      onChange={evento => setEmailCadastro(evento.target.value)} required />
+                  </div>
+                  <div className="field">
+                    <label htmlFor="cnpj-cadastro">CPF ou CNPJ do contratante</label>
+                    <input id="cnpj-cadastro" name="cnpj" type="text" autoCapitalize="characters"
+                      minLength={11} maxLength={18} value={cnpj} onChange={evento => setCnpj(evento.target.value)}
+                      onBlur={() => setVerificar(atual => ({ ...atual, documento: true }))} autoComplete="off"
+                      aria-invalid={erroDoDocumentoVisivel} aria-describedby="cnpj-ajuda" required />
+                    <p id="cnpj-ajuda" className={erroDoDocumentoVisivel ? "entrada-validacao entrada-validacao-erro" : "note"}>
+                      {erroDoDocumentoVisivel ? "Confira o CPF de 11 dígitos ou o CNPJ de 14 caracteres." : "Pode preencher com ou sem pontuação."}
+                    </p>
+                  </div>
+                </div>
+              </fieldset>
+              <fieldset className="entrada-grupo-cadastro">
+                <legend>Seu contato</legend>
+                <div className="entrada-grade-cadastro">
+                  <div className="field">
+                    <label htmlFor="nome">Seu nome</label>
+                    <input id="nome" name="nome" type="text" autoComplete="name" value={nomeCadastro}
+                      onChange={evento => setNomeCadastro(evento.target.value)} required />
+                  </div>
+                  <div className="field">
+                    <label htmlFor="whatsapp">Seu WhatsApp com DDD</label>
+                    <input id="whatsapp" name="whatsapp" type="tel" inputMode="tel" autoComplete="tel"
+                      placeholder="(11) 91234-5678" value={whatsappCadastro}
+                      onChange={evento => setWhatsappCadastro(evento.target.value)} required />
+                  </div>
+                </div>
+              </fieldset>
+              <fieldset className="entrada-grupo-cadastro">
+                <legend>Senha de acesso</legend>
+                <div className="entrada-grade-cadastro">
+                  <div className="field">
+                    <label htmlFor="senha-cadastro">Senha</label>
+                    <span className="entrada-campo-senha">
+                      <input id="senha-cadastro" name="senha" type={mostrarSenha ? "text" : "password"}
+                        autoComplete="new-password" value={senhaNova} onChange={evento => setSenhaNova(evento.target.value)}
+                        onBlur={() => setVerificar(atual => ({ ...atual, senha: true }))}
+                        aria-invalid={erroDaSenhaVisivel} aria-describedby={erroDaSenhaVisivel ? "criterios-senha senha-erro" : "criterios-senha"} required />
+                      <button type="button" aria-label={mostrarSenha ? "Ocultar senha" : "Mostrar senha"}
+                        aria-pressed={mostrarSenha} onClick={() => setMostrarSenha(valor => !valor)}>
+                        <IconeVisibilidade visivel={mostrarSenha} />
+                      </button>
+                    </span>
+                    {erroDaSenhaVisivel && <p id="senha-erro" className="entrada-validacao entrada-validacao-erro" role="status">{erroSenha}</p>}
+                  </div>
+                  <div className="field">
+                    <label htmlFor="senha-confirmar-cadastro">Repita a senha</label>
+                    <span className="entrada-campo-senha">
+                      <input id="senha-confirmar-cadastro" name="confirmarSenha" type={mostrarRepeticao ? "text" : "password"}
+                        autoComplete="new-password" value={senhaRepetida} onChange={evento => setSenhaRepetida(evento.target.value)}
+                        onBlur={() => setVerificar(atual => ({ ...atual, repeticao: true }))} aria-invalid={erroDaRepeticaoVisivel}
+                        aria-describedby={erroDaRepeticaoVisivel ? "confirmacao-senha" : undefined} required />
+                      <button type="button" aria-label={mostrarRepeticao ? "Ocultar confirmação" : "Mostrar confirmação"}
+                        aria-pressed={mostrarRepeticao} onClick={() => setMostrarRepeticao(valor => !valor)}>
+                        <IconeVisibilidade visivel={mostrarRepeticao} />
+                      </button>
+                    </span>
+                    {erroDaRepeticaoVisivel && <p className="entrada-validacao entrada-validacao-erro" id="confirmacao-senha" role="status">As senhas estão diferentes.</p>}
+                  </div>
+                </div>
+                <p id="criterios-senha" className="entrada-regra-senha">{TAMANHO_MINIMO_SENHA} caracteres ou mais, com maiúscula, minúscula, número e símbolo.</p>
+              </fieldset>
+              <div className="entrada-enviar-cadastro">
+                <Button type="submit" disabled={signUpPending}>
+                  {signUpPending ? "Enviando solicitação…" : "Criar minha conta"}
+                </Button>
+                <p>O próximo passo é confirmar seu e-mail.</p>
               </div>
-              <div className="field">
-                <label htmlFor="whatsapp">Seu WhatsApp</label>
-                <input
-                  id="whatsapp"
-                  name="whatsapp"
-                  type="tel"
-                  inputMode="tel"
-                  placeholder="(11) 91234-5678"
-                  autoComplete="tel"
-                  value={whatsappCadastro}
-                  onChange={evento => setWhatsappCadastro(evento.target.value)}
-                  required
-                />
-                <p className="note">
-                  É por aqui que a gente avisa quando algo precisa de você. Usamos só para
-                  isso — nada de spam, nada de vender sua lista.
-                </p>
-              </div>
-              <div className="field">
-                <span className="entrada-flutuante">
-                <input
-                  id="email-cadastro"
-                  name="email"
-                  type="email"
-                  placeholder=" "
-                  autoComplete="email"
-                  value={emailCadastro}
-                  onChange={evento => setEmailCadastro(evento.target.value)}
-                  required
-                />
-                <label htmlFor="email-cadastro">Seu melhor e-mail</label>
-                </span>
-              </div>
-              <div className="field">
-                <label htmlFor="cnpj-cadastro">CPF ou CNPJ do contratante</label>
-                <input id="cnpj-cadastro" name="cnpj" type="text" autoCapitalize="characters"
-                  minLength={11} maxLength={18} value={cnpj}
-                  onChange={evento => setCnpj(evento.target.value)}
-                  placeholder="CPF ou CNPJ usado na compra" autoComplete="off"
-                  aria-invalid={cnpjInvalido} aria-describedby="cnpj-ajuda" required />
-                {cnpjInvalido && <p className="entrada-validacao entrada-validacao-erro" id="cnpj-ajuda" role="status">Confira os 11 dígitos do CPF ou os 14 caracteres do CNPJ.</p>}
-                {!cnpjInvalido && <p className="note" id="cnpj-ajuda">Use o CPF ou CNPJ do contratante informado no pedido, com ou sem pontuação.</p>}
-                <p className="note">Um login pode acessar mais de um negócio. O documento não junta os cadastros.</p>
-              </div>
-              <div className="field">
-                <span className="entrada-campo-senha entrada-flutuante"><input
-                  id="senha-cadastro" name="senha" type={mostrarSenha ? "text" : "password"}
-                  placeholder=" " autoComplete="new-password"
-                  value={senhaNova} onChange={evento => setSenhaNova(evento.target.value)}
-                  aria-describedby="forca-senha criterios-senha" required
-                /><label htmlFor="senha-cadastro">Crie uma senha</label><button type="button" aria-label={mostrarSenha ? "Ocultar senha" : "Mostrar senha"}
-                  aria-pressed={mostrarSenha} onClick={() => setMostrarSenha(valor => !valor)}>
-                  <IconeVisibilidade visivel={mostrarSenha} /></button></span>
-                {forca !== "vazia" && <div className={`entrada-forca entrada-forca-${forca}`} id="forca-senha" role="status">
-                  <span aria-hidden="true"><i /><i /><i /></span>
-                  <strong>{forca === "forte" ? "Critérios atendidos" : "Confira os critérios da senha"}</strong>
-                  {forca !== "forte" && <small>Inclua os itens abaixo para criar o acesso.</small>}
-                </div>}
-                <CriteriosSenha senha={senhaNova} id="criterios-senha" />
-              </div>
-              <div className="field">
-                <span className="entrada-campo-senha entrada-flutuante"><input
-                  id="senha-confirmar-cadastro" name="confirmarSenha"
-                  type={mostrarRepeticao ? "text" : "password"}
-                  placeholder=" " autoComplete="new-password"
-                  value={senhaRepetida} onChange={evento => setSenhaRepetida(evento.target.value)}
-                  aria-invalid={repeticaoDiferente}
-                  aria-describedby={repeticaoDiferente ? "confirmacao-senha" : undefined} required
-                /><label htmlFor="senha-confirmar-cadastro">Repita a senha</label><button type="button" aria-label={mostrarRepeticao ? "Ocultar confirmação" : "Mostrar confirmação"}
-                  aria-pressed={mostrarRepeticao} onClick={() => setMostrarRepeticao(valor => !valor)}>
-                  <IconeVisibilidade visivel={mostrarRepeticao} /></button></span>
-                {repeticaoDiferente && <p className="entrada-validacao entrada-validacao-erro" id="confirmacao-senha" role="status">As senhas estão diferentes.</p>}
-              </div>
-              <Button type="submit" disabled={signUpPending || cnpjInvalido || forca !== "forte" || senhaNova !== senhaRepetida}>
-                {signUpPending ? "Enviando solicitação…" : "Criar minha conta"}
-              </Button>
               <EsperaFormulario pendente={signUpPending} fase={esperaCadastro.fase}
                 lenta="Conferindo sua contratação e solicitando o acesso. Aguarde a resposta."
                 longa="O serviço de acesso ainda não respondeu. Seus dados continuam aqui. Evite enviar outra solicitação enquanto aguardamos." />
             </form>
 
-            <p className="entrada-ajuda">Ainda não contratou? <a href={`${SITE_PUBLICO_ORIGEM}/#plano`}>Conheça o plano V2G.</a></p>
+            <p className="entrada-ajuda">Precisa de ajuda? <a href="https://wa.me/5521936182176" target="_blank" rel="noopener">Fale com a equipe no WhatsApp.</a></p>
           </>
         ) : (
           <>

@@ -73,7 +73,7 @@ export function ImportarTranscricao({ agir, fechar, concluido }: {
           {ids.size === lote.sugestoes.length ? "Desmarcar todas" : "Selecionar todas"}
         </button>}
       </div>
-      {!lote.sugestoes.length && <p className={styles.vazio}>Nenhuma ação de tráfego pago foi identificada. Confira os nomes dos anunciantes e tente novamente.</p>}
+      {!lote.sugestoes.length && <p className={styles.vazio}>Não encontramos uma ação clara de tráfego pago. Se o arquivo não identifica o cliente final, volte e informe o nome.</p>}
       {!!lote.trechosAmbiguos && <p className="form-warning">{lote.trechosAmbiguos} {lote.trechosAmbiguos === 1 ? "trecho ficou" : "trechos ficaram"} sem anunciante definido.</p>}
       {!!listas.length && <fieldset className={styles.revisaoLote} disabled={!!pendente} aria-label="Cartões sugeridos">
         {listas.map(([nome, cartoes]) => <section key={nome} aria-label={nome}>
@@ -113,8 +113,8 @@ export function ImportarTranscricao({ agir, fechar, concluido }: {
           <small>TXT ou PDF com texto, até 10 MB.</small>
         </label>
         <details className={styles.origem}>
-          <summary>É outra reunião?</summary>
-          <label>Anunciantes da reunião <small>Separe os nomes por vírgula. Deixe vazio para usar os anunciantes da call de 02/12.</small>
+          <summary>Informar cliente final</summary>
+          <label>Cliente final <small>Preencha se o nome não aparecer no arquivo. Para vários clientes, separe os nomes por vírgula.</small>
             <input value={anunciantes} onChange={e => setAnunciantes(e.target.value)} maxLength={2_200} placeholder="Ex.: Fleetlink, Sfinge" />
           </label>
         </details>

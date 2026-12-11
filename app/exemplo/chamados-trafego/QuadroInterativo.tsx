@@ -3,11 +3,14 @@
 import { useCallback, useEffect, useRef, useState, type DragEvent, type FormEvent } from "react";
 import { statusEditaveis, type CartaoManual, type LoteDeCartoes, type Status, type Visao } from "./contrato-local";
 import { ImportarTranscricao } from "./ImportarTranscricao";
+import { desfechos, devolutivas, type Desfecho } from "./devolutiva";
 import styles from "./quadro.module.css";
 
 type Resposta = { cartoes?: CartaoManual[]; selecionado?: string; repetido?: boolean; erro?: string;
+  devolutiva?: { texto: string; geradoPorIa: boolean };
   lote?: LoteDeCartoes; adicionados?: number; repetidos?: number };
 type Acao = (corpo: Record<string, unknown>) => Promise<Resposta>;
+type DestinoArraste = { etapa: Status; antesDe: string | null };
 const codigo = (id: string) => `CH-${id.slice(0, 6).toUpperCase()}`;
 const dataCurta = (data: string) => `${data.slice(8, 10)}/${data.slice(5, 7)}/${data.slice(0, 4)}`;
 const dataConclusao = new Intl.DateTimeFormat("pt-BR", { timeZone: "America/Sao_Paulo", dateStyle: "short" });
@@ -28,15 +31,13 @@ export function QuadroInterativo({ visao, teste, iniciarImportacao = false }: { 
   const [selecionado, selecionar] = useState<string | null>(null);
   const [criando, setCriando] = useState(false);
   const [importandoArquivo, setImportandoArquivo] = useState(iniciarImportacao);
-  const [editando, setEditando] = useState(false);
   const [concluindo, setConcluindo] = useState<CartaoManual | null>(null);
   const [arrastando, setArrastando] = useState<string | null>(null);
-  const [colunaAlvo, setColunaAlvo] = useState<Status | null>(null);
+  const [destinoArraste, setDestinoArraste] = useState<DestinoArraste | null>(null);
   const [movendo, setMovendo] = useState(false);
   const [historicoAberto, setHistoricoAberto] = useState(false);
   const arraste = useRef<CartaoManual | null>(null);
   const movimento = useRef(false);
-  const focoEdicao = useRef<HTMLHeadingElement>(null);
   const canal = useRef<BroadcastChannel | null>(null);
   const sequencia = useRef(0);
   const endpoint = `/exemplo/chamados-trafego/local?teste=${encodeURIComponent(teste)}&visao=${visao}`;
@@ -80,7 +81,6 @@ export function QuadroInterativo({ visao, teste, iniciarImportacao = false }: { 
       ++sequencia.current;
       setCartoes(dados.cartoes);
       setErro("");
-      if (dados.selecionado) selecionar(dados.selecionado);
       canal.current?.postMessage("atualizar-quadro");
     }
     return dados;
@@ -89,25 +89,22 @@ export function QuadroInterativo({ visao, teste, iniciarImportacao = false }: { 
   const ativos = cartoes?.filter(c => c.status !== "Concluído") ?? [];
   const concluidos = (cartoes ?? []).filter(c => c.status === "Concluído").reverse()
     .sort((a, b) => (b.concluidoEm ?? "").localeCompare(a.concluidoEm ?? ""));
-  const escolhido = (historicoAberto ? cartoes : ativos)?.find(c => c.id === selecionado) ?? ativos.at(-1);
-  useEffect(() => {
-    if (editando) focoEdicao.current?.focus();
-  }, [editando, escolhido?.id]);
+  const escolhido = cartoes?.find(c => c.id === selecionado);
 
   function escolherCartao(id: string) {
+    setRetorno("");
+    setErro("");
     selecionar(id);
-    setEditando(false);
   }
 
   function limparArraste() {
     arraste.current = null;
     setArrastando(null);
-    setColunaAlvo(null);
+    setDestinoArraste(null);
   }
 
-  async function mover(cartao: CartaoManual, destino: Status) {
-    if (!gestor || movimento.current || destino === cartao.status) return;
-    escolherCartao(cartao.id);
+  async function mover(cartao: CartaoManual, destino: Status, antesDe: string | null = null) {
+    if (!gestor || movimento.current) return;
     setRetorno("");
     setErro("");
     if (destino === "Concluído") {
@@ -117,8 +114,9 @@ export function QuadroInterativo({ visao, teste, iniciarImportacao = false }: { 
     movimento.current = true;
     setMovendo(true);
     try {
-      await agir({ acao: "mover", id: cartao.id, revisao: cartao.revisao, status: destino });
-      setRetorno(`Cartão movido para ${destino}.`);
+      const resposta = await agir({ acao: "mover", id: cartao.id, revisao: cartao.revisao, status: destino, antesDe });
+      if (destino !== cartao.status) setRetorno(`Cartão movido para ${destino}.`);
+      else if (resposta.cartoes?.find(c => c.id === cartao.id)?.revisao !== cartao.revisao) setRetorno("Posição do cartão atualizada.");
     } catch (falha) {
       setErro(falha instanceof Error ? falha.message : "Não foi possível mover o cartão.");
     } finally {
@@ -135,24 +133,38 @@ export function QuadroInterativo({ visao, teste, iniciarImportacao = false }: { 
     setArrastando(cartao.id);
   }
 
+  function calcularDestino(evento: DragEvent<HTMLElement>, etapa: Status, id?: string): DestinoArraste {
+    if (etapa === "Concluído") return { etapa, antesDe: null };
+    const itens = evento.currentTarget.querySelectorAll<HTMLElement>("[data-cartao-id]");
+    for (const item of itens) {
+      if (item.dataset.cartaoId === id) continue;
+      const { top, height } = item.getBoundingClientRect();
+      if (evento.clientY < top + height / 2) return { etapa, antesDe: item.dataset.cartaoId ?? null };
+    }
+    return { etapa, antesDe: null };
+  }
+
   function aceitarArraste(evento: DragEvent<HTMLElement>, etapa: Status) {
-    if (!gestor || !arraste.current || arraste.current.status === etapa) return;
+    if (!gestor || movimento.current || !evento.dataTransfer.types.includes(tipoArraste)) return;
     evento.preventDefault();
     evento.dataTransfer.dropEffect = "move";
-    setColunaAlvo(etapa);
+    const destino = calcularDestino(evento, etapa, arraste.current?.id);
+    setDestinoArraste(atual => atual?.etapa === etapa && atual.antesDe === destino.antesDe ? atual : destino);
   }
 
   function soltarCartao(evento: DragEvent<HTMLElement>, etapa: Status) {
-    const id = evento.dataTransfer.getData(tipoArraste) || arraste.current?.id;
-    const cartao = ativos.find(c => c.id === id);
+    if (!gestor || !evento.dataTransfer.types.includes(tipoArraste)) return;
     evento.preventDefault();
+    const id = evento.dataTransfer.getData(tipoArraste);
+    const cartao = arraste.current;
+    const { antesDe } = calcularDestino(evento, etapa, id);
     limparArraste();
-    if (cartao) void mover(cartao, etapa);
+    if (cartao && cartao.id === id) void mover(cartao, etapa, antesDe);
   }
 
   function sairDaColuna(evento: DragEvent<HTMLElement>, etapa: Status) {
     const destino = evento.relatedTarget;
-    if (!(destino instanceof Node) || !evento.currentTarget.contains(destino)) setColunaAlvo(atual => atual === etapa ? null : atual);
+    if (!(destino instanceof Node) || !evento.currentTarget.contains(destino)) setDestinoArraste(atual => atual?.etapa === etapa ? null : atual);
   }
 
   return <div className={styles.raiz}>
@@ -165,25 +177,26 @@ export function QuadroInterativo({ visao, teste, iniciarImportacao = false }: { 
       <a href={`?visao=agencia&teste=${teste}`} aria-current={!gestor ? "page" : undefined}>App da agência</a>
     </nav>
     <div className={styles.barraManual}>
-      <p>{gestor ? "Arraste os cartões entre colunas ou use Mover no detalhe do cartão." : "Acompanhe os cartões e prazos que o gestor registrou."}</p>
+      <p>{gestor ? "Arraste para mudar a ordem ou a coluna. Use Mover no detalhe do cartão para mudar a etapa." : "Acompanhe os cartões e prazos que o gestor registrou."}</p>
       {gestor && cartoes && !criando && !importandoArquivo && <div className={styles.acoesFormulario}>
         <button type="button" className={styles.primario} onClick={() => { setRetorno(""); setImportandoArquivo(true); }}>Importar arquivo</button>
         <button type="button" className={styles.secundario} onClick={() => { setRetorno(""); setCriando(true); }}>Adicionar cartão</button>
       </div>}
     </div>
-    {retorno && <p className="form-notice" role="status">{retorno}</p>}
-    {erro && <p className="form-error" role="alert">{erro} {!cartoes && <button type="button" onClick={recarregar}>Tentar novamente</button>}</p>}
+    {!escolhido && retorno && <p className="form-notice" role="status">{retorno}</p>}
+    {!escolhido && erro && <p className="form-error" role="alert">{erro} {!cartoes && <button type="button" onClick={recarregar}>Tentar novamente</button>}</p>}
     {!cartoes && !erro && <p role="status">Carregando o quadro local…</p>}
     {gestor && criando && <NovoCartao agir={agir} cancelar={() => setCriando(false)} salvo={repetido => {
-      setCriando(false); setEditando(false); setRetorno(repetido ? "Este cartão já está no quadro." : "Cartão adicionado em A fazer.");
+      setCriando(false); setRetorno(repetido ? "Este cartão já está no quadro." : "Cartão adicionado em A fazer.");
     }} />}
     {gestor && importandoArquivo && <ImportarTranscricao agir={agir} fechar={() => setImportandoArquivo(false)} concluido={(adicionados, repetidos) => {
-      setImportandoArquivo(false); setEditando(false);
+      setImportandoArquivo(false);
       const mensagem = adicionados === 1 ? "1 cartão adicionado ao quadro." : `${adicionados} cartões adicionados ao quadro.`;
       setRetorno(!adicionados && repetidos ? "Os cartões selecionados já estão no quadro." : repetidos ? `${mensagem} Os cartões repetidos foram ignorados.` : mensagem);
     }} />}
 
-    {gestor && !!ativos.length && <div className={styles.alvoConclusao} data-alvo={colunaAlvo === "Concluído"}
+    {gestor && !!ativos.length && <div className={styles.alvoConclusao} data-alvo={destinoArraste?.etapa === "Concluído"}
+      onDragEnter={e => aceitarArraste(e, "Concluído")}
       onDragOver={e => aceitarArraste(e, "Concluído")} onDragLeave={e => sairDaColuna(e, "Concluído")}
       onDrop={e => soltarCartao(e, "Concluído")}>
       <strong>Concluir cartão</strong><span>Solte aqui para registrar a conclusão.</span>
@@ -192,22 +205,25 @@ export function QuadroInterativo({ visao, teste, iniciarImportacao = false }: { 
     {cartoes && <section className={`${styles.quadro} ${styles.kanban}`} aria-label="Quadro de chamados" aria-busy={movendo}>
       {statusEditaveis.filter(etapa => etapa !== "Concluído").map(etapa => {
         const nestaEtapa = ativos.filter(c => c.status === etapa);
-        return <section key={etapa} className={styles.coluna} data-cor={coresDasColunas[etapa]} data-alvo={colunaAlvo === etapa} aria-label={etapa}
+        const alvo = destinoArraste?.etapa === etapa ? destinoArraste : null;
+        return <section key={etapa} className={styles.coluna} data-cor={coresDasColunas[etapa]} data-alvo={!!alvo} aria-label={etapa}
+          onDragEnter={gestor ? e => aceitarArraste(e, etapa) : undefined}
           onDragOver={gestor ? e => aceitarArraste(e, etapa) : undefined}
           onDragLeave={gestor ? e => sairDaColuna(e, etapa) : undefined}
           onDrop={gestor ? e => soltarCartao(e, etapa) : undefined}>
           <h2><i aria-hidden="true" />{etapa}<span aria-label={`${nestaEtapa.length} cartões`}>{nestaEtapa.length}</span></h2>
-          <div className={styles.pilhaCartoes}>
-            {nestaEtapa.map(c => <article key={c.id} className={styles.itemKanban} data-arrastando={arrastando === c.id}>
-              <button type="button" className={styles.cartao} aria-pressed={c.id === escolhido?.id} onClick={() => escolherCartao(c.id)}
+          <div className={styles.pilhaCartoes} data-inserir-no-fim={!!alvo && alvo.antesDe === null && !!nestaEtapa.length}>
+            {nestaEtapa.map(c => <article key={c.id} className={styles.itemKanban} data-cartao-id={c.id}
+              data-inserir-antes={alvo?.antesDe === c.id} data-arrastando={arrastando === c.id}>
+              <button type="button" className={styles.cartao} aria-haspopup="dialog" onClick={() => escolherCartao(c.id)}
                 draggable={gestor && !movendo} onDragStart={gestor ? e => iniciarArraste(e, c) : undefined} onDragEnd={gestor ? limparArraste : undefined}>
                 <span className={styles.linhaCodigo}><span className={styles.codigo}>{codigo(c.id)}</span>{gestor && <i className={styles.alca} aria-hidden="true" />}</span>
-                {c.anunciante && <span className={styles.anuncianteCartao}>{c.anunciante}</span>}
+                <span className={styles.anuncianteCartao}>{c.anunciante ?? "Cliente não informado"}</span>
                 <strong>{c.titulo}</strong>
                 <span className={styles.rodapeCartao}><span>{c.responsavel}</span>{c.prazo ? <time dateTime={c.prazo}>Prazo {dataCurta(c.prazo)}</time> : <span>Sem prazo</span>}</span>
               </button>
             </article>)}
-            {!nestaEtapa.length && <p className={styles.vazio}>{colunaAlvo === etapa ? "Solte o cartão aqui" : "Nenhum cartão"}</p>}
+            {!nestaEtapa.length && <p className={styles.vazio}>{alvo ? "Solte o cartão aqui" : "Nenhum cartão"}</p>}
           </div>
         </section>;
       })}
@@ -217,57 +233,90 @@ export function QuadroInterativo({ visao, teste, iniciarImportacao = false }: { 
       <details className={styles.historico} open={historicoAberto} onToggle={e => setHistoricoAberto(e.currentTarget.open)}>
         <summary>Histórico de concluídos <span aria-label={`${concluidos.length} cartões concluídos`}>{concluidos.length}</span></summary>
         {!concluidos.length ? <p className={styles.vazio}>Nenhum cartão concluído.</p> : <ul>
-          {concluidos.map(c => <li key={c.id}><button type="button" className={styles.linhaHistorico} aria-pressed={c.id === escolhido?.id} onClick={() => escolherCartao(c.id)}>
-            <span><strong>{c.titulo}</strong><small>{[codigo(c.id), c.anunciante, c.responsavel].filter(Boolean).join(" · ")}</small></span>
+          {concluidos.map(c => <li key={c.id}><button type="button" className={styles.linhaHistorico} aria-haspopup="dialog" onClick={() => escolherCartao(c.id)}>
+            <span><strong>{c.titulo}</strong><small>{[codigo(c.id), c.anunciante ?? "Cliente não informado", c.responsavel].join(" · ")}</small></span>
             {c.concluidoEm && <time dateTime={c.concluidoEm}>{dataConclusao.format(new Date(c.concluidoEm))}</time>}
           </button></li>)}
         </ul>}
       </details>
     </section>}
 
-    {escolhido && <section className={`${styles.detalhe} ${styles.detalheManual}`} aria-labelledby="titulo-chamado-local">
-      <span className={styles.codigo}>{codigo(escolhido.id)}</span>
-      <div className={styles.cabecalhoFormulario}>
-        <h2 id="titulo-chamado-local" ref={focoEdicao} tabIndex={-1}>{escolhido.titulo}</h2>
-        {gestor && !editando && <div className={styles.opcoesCartao}>
-          <details className={styles.mover} key={`${escolhido.id}:${escolhido.revisao}`}>
-            <summary className={styles.secundario}>Mover</summary>
-            <ul>{statusEditaveis.filter(s => s !== escolhido.status).map(s => <li key={s}><button type="button" disabled={movendo} onClick={e => {
-              const menu = e.currentTarget.closest("details");
-              if (menu) menu.open = false;
-              void mover(escolhido, s);
-            }}>{s}</button></li>)}</ul>
-          </details>
-          <button type="button" className={styles.secundario} onClick={() => { setRetorno(""); setEditando(true); }}>Atualizar cartão</button>
-        </div>}
-      </div>
-      <dl className={styles.metadados}>
-        <div><dt>Status</dt><dd>{escolhido.status}</dd></div>
-        {escolhido.anunciante && <div><dt>Anunciante</dt><dd>{escolhido.anunciante}</dd></div>}
-        <div><dt>Responsável</dt><dd>{escolhido.responsavel}</dd></div>
-        <div><dt>Prazo</dt><dd>{escolhido.prazo ? dataCurta(escolhido.prazo) : "Sem prazo"}</dd></div>
-        {escolhido.concluidoEm && <div><dt>Concluído em</dt><dd>{dataConclusao.format(new Date(escolhido.concluidoEm))}</dd></div>}
-      </dl>
-      <h3>Ação registrada</h3><p>{escolhido.descricao}</p>
-      {escolhido.atualizacao && <div className={styles.atualizacaoManual}><h3>Atualização do gestor</h3><p>{escolhido.atualizacao}</p></div>}
-      {gestor && escolhido.origem && <details className={styles.origem}>
-        <summary>{escolhido.anunciante ? "Referências do arquivo" : `Ver trecho original · ${escolhido.origem.fonte === "meet" ? "Google Meet" : "WhatsApp"}`}</summary><p>{escolhido.origem.trecho}</p>
-      </details>}
-      {gestor && escolhido.evidencia && <details className={styles.origem}><summary>Ver evidência</summary><p>{escolhido.evidencia}</p></details>}
-      {gestor && !!escolhido.conclusoesAnteriores?.length && <details className={styles.origem}><summary>Conclusões anteriores</summary>
-        <ul>{escolhido.conclusoesAnteriores.map((c, i) => <li key={i}>
-          <p>{c.quando ? dataConclusao.format(new Date(c.quando)) : "Data não registrada"}</p>
-          {c.atualizacao && <p>{c.atualizacao}</p>}<p>{c.evidencia}</p>
-        </li>)}</ul>
-      </details>}
-      {gestor && editando && <AtualizarCartao key={`${escolhido.id}:${escolhido.revisao}`} cartao={escolhido} agir={agir} cancelar={() => setEditando(false)} salvo={() => {
-        setEditando(false); setRetorno("Atualização registrada no quadro local.");
-      }} />}
-    </section>}
+    {escolhido && <DetalhesCartao key={escolhido.id} cartao={escolhido} gestor={gestor} agir={agir} movendo={movendo}
+      erro={erro} retorno={retorno} mover={destino => void mover(escolhido, destino)} fechar={() => selecionar(null)}
+      limparRetorno={() => setRetorno("")} salvo={() => setRetorno("Atualização registrada no quadro local.")} />}
     {gestor && concluindo && <ConcluirCartao cartao={concluindo} agir={agir} cancelar={() => setConcluindo(null)} salvo={() => {
       setConcluindo(null); setHistoricoAberto(true); setRetorno("Cartão concluído e movido para o histórico.");
     }} />}
   </div>;
+}
+
+function DetalhesCartao({ cartao, gestor, agir, movendo, erro, retorno, mover, fechar, limparRetorno, salvo }: {
+  cartao: CartaoManual; gestor: boolean; agir: Acao; movendo: boolean; erro: string; retorno: string;
+  mover: (status: Status) => void; fechar: () => void; limparRetorno: () => void; salvo: () => void;
+}) {
+  const dialogo = useRef<HTMLDialogElement>(null);
+  const [editando, setEditando] = useState(false);
+  useEffect(() => {
+    const janela = dialogo.current;
+    janela?.showModal();
+    return () => janela?.close();
+  }, []);
+
+  function fecharDialogo() {
+    dialogo.current?.close();
+    fechar();
+  }
+
+  return <dialog ref={dialogo} className={styles.dialogoCartao} aria-labelledby="titulo-chamado-local"
+    onCancel={e => { e.preventDefault(); fecharDialogo(); }}>
+    <header className={styles.topoCartao}>
+      <div>
+        <p>{cartao.anunciante ?? "Cliente não informado"} <span>· {codigo(cartao.id)}</span></p>
+        <h2 id="titulo-chamado-local">{cartao.titulo}</h2>
+      </div>
+      <button type="button" className={styles.fecharCartao} onClick={fecharDialogo} aria-label="Fechar cartão">
+        <svg aria-hidden="true" viewBox="0 0 20 20" width="19" height="19" fill="none" stroke="currentColor" strokeWidth="1.7"><path d="m5 5 10 10M15 5 5 15" /></svg>
+      </button>
+    </header>
+    <div className={styles.corpoCartao}>
+      <dl className={styles.metadados}>
+        <div><dt>Status</dt><dd className={styles.statusCartao} data-cor={coresDasColunas[cartao.status]}>{cartao.status}</dd></div>
+        <div><dt>Responsável</dt><dd>{cartao.responsavel}</dd></div>
+        <div><dt>Prazo</dt><dd>{cartao.prazo ? dataCurta(cartao.prazo) : "Sem prazo"}</dd></div>
+        {cartao.concluidoEm && <div><dt>Concluído em</dt><dd>{dataConclusao.format(new Date(cartao.concluidoEm))}</dd></div>}
+      </dl>
+      {gestor && editando ? <AtualizarCartao key={cartao.revisao} cartao={cartao} agir={agir} cancelar={() => setEditando(false)} salvo={() => {
+        setEditando(false);
+        salvo();
+      }} /> : <>
+        {cartao.atualizacao && <section className={styles.blocoDevolutiva}><h3>Devolutiva do gestor</h3><p>{cartao.atualizacao}</p></section>}
+        <h3>Ação registrada</h3><p>{cartao.descricao}</p>
+        {gestor && cartao.origem && <details className={styles.origem}><summary>Ver referência original</summary><p>{cartao.origem.trecho}</p></details>}
+        {gestor && cartao.evidencia && <details className={styles.origem}><summary>Ver evidência</summary><p>{cartao.evidencia}</p></details>}
+        {gestor && !!cartao.conclusoesAnteriores?.length && <details className={styles.origem}><summary>Conclusões anteriores</summary>
+          <ul>{cartao.conclusoesAnteriores.map((c, i) => <li key={i}>
+            <p>{c.quando ? dataConclusao.format(new Date(c.quando)) : "Data não registrada"}</p>
+            {c.atualizacao && <p>{c.atualizacao}</p>}<p>{c.evidencia}</p>
+          </li>)}</ul>
+        </details>}
+      </>}
+    </div>
+    {gestor && !editando && <footer className={styles.rodapeDetalhe}>
+      {erro && <p className="form-error" role="alert">{erro}</p>}
+      {retorno && <p className="form-notice" role="status">{retorno}</p>}
+      <div className={styles.acoesFormulario}>
+        <details className={styles.mover} key={cartao.revisao}>
+          <summary className={styles.secundario}>Mover</summary>
+          <ul>{statusEditaveis.filter(s => s !== cartao.status).map(s => <li key={s}><button type="button" disabled={movendo} onClick={e => {
+            const menu = e.currentTarget.closest("details");
+            if (menu) menu.open = false;
+            mover(s);
+          }}>{s}</button></li>)}</ul>
+        </details>
+        <button type="button" className={styles.primario} onClick={() => { limparRetorno(); setEditando(true); }}>Atualizar cartão</button>
+      </div>
+    </footer>}
+  </dialog>;
 }
 
 function useEnvio(agir: Acao) {
@@ -293,6 +342,7 @@ function NovoCartao({ agir, cancelar, salvo }: { agir: Acao; cancelar: () => voi
   return <form className={`${styles.detalhe} ${styles.formAgencia} ${styles.formCompacto}`} onSubmit={e => enviar(e, { acao: "criar" }, r => salvo(r.repetido === true))}>
     <h2>Novo cartão</h2>
     <fieldset className={styles.camposManuais} disabled={pendente}>
+      <label>Cliente final<input name="anunciante" maxLength={100} required /></label>
       <label>Título<input name="titulo" maxLength={120} required /></label>
       <label>O que precisa ser feito<textarea name="descricao" rows={2} maxLength={800} required /></label>
       <details className={styles.opcoesManuais}>
@@ -313,11 +363,30 @@ function NovoCartao({ agir, cancelar, salvo }: { agir: Acao; cancelar: () => voi
 function ConcluirCartao({ cartao, agir, cancelar, salvo }: { cartao: CartaoManual; agir: Acao; cancelar: () => void; salvo: () => void }) {
   const dialogo = useRef<HTMLDialogElement>(null);
   const { pendente, erro, enviar } = useEnvio(agir);
+  const [desfecho, setDesfecho] = useState<Desfecho | null>(null);
+  const [texto, setTexto] = useState("");
+  const [origemTexto, setOrigemTexto] = useState<"local" | "ia" | "editado">("local");
+  const geracao = useRef(0);
   useEffect(() => {
     const aberto = dialogo.current;
     aberto?.showModal();
-    return () => aberto?.close();
+    return () => { ++geracao.current; aberto?.close(); };
   }, []);
+
+  async function sugerir(escolha: Desfecho) {
+    const pedido = ++geracao.current;
+    setDesfecho(escolha);
+    setTexto(devolutivas[escolha][0]);
+    setOrigemTexto("local");
+    try {
+      const { devolutiva } = await agir({ acao: "sugerir-devolutiva", id: cartao.id, revisao: cartao.revisao, desfecho: escolha });
+      if (geracao.current === pedido && devolutiva?.geradoPorIa) {
+        setTexto(devolutiva.texto);
+        setOrigemTexto("ia");
+      }
+    } catch { /* O texto inicial permanece editável se a sugestão estiver indisponível. */ }
+  }
+
   return <dialog ref={dialogo} className={styles.dialogoConclusao} aria-labelledby="titulo-conclusao" onCancel={e => {
     e.preventDefault();
     if (!pendente) cancelar();
@@ -326,14 +395,27 @@ function ConcluirCartao({ cartao, agir, cancelar, salvo }: { cartao: CartaoManua
       acao: "atualizar", id: cartao.id, revisao: cartao.revisao, status: "Concluído", prazo: cartao.prazo ?? "",
     }, salvo)}>
       <h2 id="titulo-conclusao">Concluir cartão</h2>
-      <p>{cartao.titulo}</p>
+      <p>{[cartao.anunciante, cartao.titulo].filter(Boolean).join(" · ")}</p>
       <fieldset className={styles.camposManuais} disabled={pendente}>
-        <label>O que foi feito <small>A agência vê esta atualização.</small><textarea name="atualizacao" rows={2} maxLength={800} defaultValue={cartao.atualizacao ?? ""} required /></label>
+        <fieldset className={styles.opcoesDesfecho}>
+          <legend>Resultado</legend>
+          {(Object.keys(desfechos) as Desfecho[]).map(opcao => <label key={opcao}>
+            <input type="radio" name="resultado" value={opcao} checked={desfecho === opcao} onChange={() => void sugerir(opcao)} required />
+            {desfechos[opcao]}
+          </label>)}
+        </fieldset>
+        <label>Devolutiva para a agência <small>{origemTexto === "ia" ? "Sugestão da IA local. Edite se precisar." : "A agência vê este texto."}</small>
+          <textarea name="atualizacao" rows={2} maxLength={800} value={texto} placeholder="Escolha o resultado para preencher a devolutiva." onChange={e => {
+            ++geracao.current;
+            setTexto(e.target.value);
+            setOrigemTexto("editado");
+          }} required />
+        </label>
         <label>Evidência interna <small>Só o gestor vê.</small><input name="evidencia" maxLength={400} required /></label>
       </fieldset>
       {erro && <p className="form-error" role="alert">{erro}</p>}
       <div className={styles.acoesFormulario}>
-        <button type="submit" className={styles.primario} disabled={pendente}>{pendente ? "Concluindo…" : "Concluir e arquivar"}</button>
+        <button type="submit" className={styles.primario} disabled={pendente || !desfecho}>{pendente ? "Concluindo…" : "Concluir e arquivar"}</button>
         <button type="button" className={styles.secundario} disabled={pendente} onClick={cancelar}>Cancelar</button>
       </div>
     </form>
@@ -343,13 +425,16 @@ function ConcluirCartao({ cartao, agir, cancelar, salvo }: { cartao: CartaoManua
 function AtualizarCartao({ cartao, agir, cancelar, salvo }: { cartao: CartaoManual; agir: Acao; cancelar: () => void; salvo: () => void }) {
   const [status, setStatus] = useState<Status>(cartao.status);
   const { pendente, erro, enviar } = useEnvio(agir);
+  const campoStatus = useRef<HTMLSelectElement>(null);
+  useEffect(() => { campoStatus.current?.focus(); }, []);
   return <form className={styles.formMesa} onSubmit={e => enviar(e, { acao: "atualizar", id: cartao.id, revisao: cartao.revisao }, salvo)}>
     <h3>Atualizar cartão</h3>
     <fieldset className={styles.camposManuais} disabled={pendente}>
       <div className={styles.camposLadoALado}>
-        <label>Novo status<select name="status" value={status} onChange={e => setStatus(e.target.value as Status)}>{statusEditaveis.map(s => <option key={s}>{s}</option>)}</select></label>
+        <label>Novo status<select ref={campoStatus} name="status" value={status} onChange={e => setStatus(e.target.value as Status)}>{statusEditaveis.map(s => <option key={s}>{s}</option>)}</select></label>
         <label>Prazo<input type="date" name="prazo" defaultValue={cartao.prazo ?? ""} /></label>
       </div>
+      {!cartao.anunciante && <label>Cliente final<input name="anunciante" maxLength={100} /></label>}
       <label>Atualização para a agência<textarea name="atualizacao" rows={2} maxLength={800} defaultValue={cartao.atualizacao ?? ""} required /></label>
       {status === "Concluído" && <label>Evidência interna<input name="evidencia" maxLength={400} defaultValue={cartao.evidencia ?? ""} required /></label>}
     </fieldset>

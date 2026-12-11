@@ -1,6 +1,7 @@
 import { execFile } from "node:child_process";
 import { resolve } from "node:path";
 import type { CartaoSugerido } from "../contrato-local";
+import { sugerirAcoesComplementares } from "./acoes-complementares";
 
 type Anunciante = { id: string; nome: string; aliases?: string[]; aliasesAConfirmar?: string[] };
 const exemplo: Anunciante[] = [
@@ -29,6 +30,15 @@ function dataDaCall(texto: string) {
 const chaveNome = (nome: string) => nome.normalize("NFD").replace(/\p{Diacritic}/gu, "")
   .toLowerCase().replace(/[^a-z0-9]+/g, "-").replace(/^-+|-+$/g, "");
 
+function clienteNoCabecalho(texto: string) {
+  const linhas = texto.split(/\r\n?|\n/u, 12);
+  for (const linha of linhas) {
+    const titulo = linha.match(/^\s*(?:bate[ -]papo|reunião|conversa|call)\s+com\s+(.{2,100}?)\s*[-–—]\s*(?:transcrição|anotações(?: do gemini)?)\s*$/iu);
+    if (titulo?.[1]) return titulo[1].trim();
+  }
+  return null;
+}
+
 type Resultado = {
   cartoes: {
     id: string; anuncianteId: string; anunciante: string; tipo: string; titulo: string; acao: string;
@@ -41,7 +51,9 @@ type Resultado = {
 };
 
 export async function analisarMeet(texto: string, nomes: string): Promise<{ sugestoes: CartaoSugerido[]; trechosAmbiguos: number }> {
-  const extras = new Map(nomes.split(/[,;\n]+/).map(nome => nome.trim()).filter(Boolean).map(nome => [chaveNome(nome), nome]));
+  const doCabecalho = clienteNoCabecalho(texto);
+  const informados = nomes.trim() ? nomes.split(/[,;\n]+/).map(nome => nome.trim()).filter(Boolean) : doCabecalho ? [doCabecalho] : [];
+  const extras = new Map(informados.map(nome => [chaveNome(nome), nome]));
   if (extras.size > 20 || [...extras].some(([id, nome]) => id.length < 2 || id.length > 80 || nome.length > 100)) {
     throw new Error("Informe até 20 nomes de anunciantes com pelo menos duas letras ou números.");
   }
@@ -68,12 +80,15 @@ export async function analisarMeet(texto: string, nomes: string): Promise<{ suge
   }
 
   const retomadas = new Set(resultado.cartoes.filter(c => c.tipo === "retomar_captacao").map(c => c.anuncianteId));
-  return { trechosAmbiguos: resultado.pendencias.length, sugestoes: resultado.cartoes.map(c => ({
+  const sugestoes: CartaoSugerido[] = resultado.cartoes.map(c => ({
     id: c.id, anunciante: c.anunciante, titulo: c.titulo, acao: c.acao, detalhes: c.detalhes,
     responsavel: c.responsaveisSugeridos.length ? `${c.responsaveisSugeridos.join(" e ")} (sugestão)` : "A definir",
     status: c.statusSugerido, prazo: c.prazoNaCall,
     horarios: [...new Set(c.fontes.flatMap(f => f.horario ? [f.horario] : []))],
     confirmarConta: c.precisaConfirmarConta,
     possivelDuplicidade: c.tipo === "finalizar_campanhas" && retomadas.has(c.anuncianteId),
-  })) };
+  }));
+  const unico = unicos.length === 1 ? unicos[0] : undefined;
+  if (unico) sugestoes.push(...sugerirAcoesComplementares(texto, unico));
+  return { trechosAmbiguos: resultado.pendencias.length, sugestoes };
 }

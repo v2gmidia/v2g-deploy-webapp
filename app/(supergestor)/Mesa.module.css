@@ -21,6 +21,7 @@
 .navegacao a {
   display: flex;
   align-items: center;
+  gap: .65rem;
   min-height: 48px;
   padding: .6rem .8rem;
   border-radius: var(--raio-controle);
@@ -28,6 +29,7 @@
   font-weight: 700;
   text-decoration: none;
 }
+.navegacao a svg { width: 20px; height: 20px; flex: none; }
 .navegacao a:hover { background: rgb(255 255 255 / .08); color: var(--sidebar-ink-strong); }
 .navegacao a[aria-current="page"] { background: var(--sidebar-active-bg); color: var(--sidebar-ink-strong); }
 .rodape { display: grid; gap: .35rem; margin-top: auto; padding: 1rem .7rem 0; border-top: 1px solid var(--sidebar-line); }
@@ -46,7 +48,7 @@
   .lateral { position: static; height: auto; gap: .8rem; padding: 1rem; }
   .marca { display: none; }
   .identidade { padding: 0; border: 0; }
-  .navegacao { display: flex; }
+  .navegacao { display: flex; flex-wrap: wrap; }
   .rodape { display: flex; flex-wrap: wrap; align-items: center; gap: 1rem; margin: 0; padding: .4rem 0 0; }
   .rodape span { display: none; }
   .topo { min-height: 64px; }

@@ -1,9 +1,59 @@
+import { randomUUID } from "node:crypto";
 import { type EmailOtpType } from "@supabase/supabase-js";
 import { NextResponse, type NextRequest } from "next/server";
 import { createClient } from "@/lib/supabase/server";
 import { registrarErroAuth } from "@/lib/auth-errors";
 import { vincularComprasAprovadas } from "@/lib/contratacao/vincular";
 import { destinoLocalSeguro } from "@/lib/auth-destino";
+import {
+  CAMINHO_CONFIRMACAO_EMAIL, CAMINHO_COOKIE_CONFIRMACAO, cookieDaConfirmacaoEmail,
+  tipoDeConfirmacaoEmail, tokenDeConfirmacaoEmail,
+} from "@/lib/auth-confirmacao-email";
+
+function respostaConfirmacao(origin: string, caminho: string) {
+  const resposta = NextResponse.redirect(new URL(caminho, origin), 303);
+  resposta.headers.set("Cache-Control", "private, no-store");
+  resposta.headers.set("Referrer-Policy", "no-referrer");
+  return resposta;
+}
+
+function opcoesCookieConfirmacao(origin: string) {
+  return { path: CAMINHO_COOKIE_CONFIRMACAO, httpOnly: true, sameSite: "lax" as const, secure: origin.startsWith("https:") };
+}
+
+export async function POST(request: NextRequest) {
+  const { origin } = new URL(request.url);
+  if (request.headers.get("origin") !== origin) {
+    return respostaConfirmacao(origin, CAMINHO_CONFIRMACAO_EMAIL);
+  }
+
+  const form = await request.formData().catch(() => null);
+  const nomeCookie = cookieDaConfirmacaoEmail(form?.get("id"));
+  const valor = nomeCookie ? request.cookies.get(nomeCookie)?.value : undefined;
+  if (!nomeCookie || !valor) return respostaConfirmacao(origin, CAMINHO_CONFIRMACAO_EMAIL);
+
+  const resultado = (caminho: string) => {
+    const resposta = respostaConfirmacao(origin, caminho);
+    resposta.cookies.set(nomeCookie, "", { ...opcoesCookieConfirmacao(origin), maxAge: 0 });
+    return resposta;
+  };
+  let dados: { tokenHash?: unknown; type?: unknown; next?: unknown } | null;
+  try { dados = JSON.parse(valor); }
+  catch { return resultado(CAMINHO_CONFIRMACAO_EMAIL); }
+  if (!tokenDeConfirmacaoEmail(dados?.tokenHash) || !tipoDeConfirmacaoEmail(dados?.type)) {
+    return resultado(CAMINHO_CONFIRMACAO_EMAIL);
+  }
+
+  const supabase = await createClient();
+  const { data, error } = await supabase.auth.verifyOtp({ type: dados.type, token_hash: dados.tokenHash });
+  if (error || !data.user) {
+    if (error) registrarErroAuth(error, "confirmacao", "/auth/confirmar");
+    return resultado(CAMINHO_CONFIRMACAO_EMAIL);
+  }
+
+  await vincularComprasAprovadas(data.user);
+  return resultado(destinoLocalSeguro(dados.next));
+}
 
 /**
  * Alvo do link enviado por e-mail (cadastro e recuperação de senha).
@@ -68,6 +118,18 @@ export async function GET(request: NextRequest) {
   const type = searchParams.get("type") as EmailOtpType | null;
   const destinoPedido = searchParams.get("next");
   const next = destinoLocalSeguro(destinoPedido, type === "recovery" ? "/redefinir" : "/inicio");
+
+  // A abertura do link de cadastro pode ser automática. A verificação fica no POST do botão.
+  if (!code && tipoDeConfirmacaoEmail(type)) {
+    if (!tokenDeConfirmacaoEmail(tokenHash)) return respostaConfirmacao(origin, CAMINHO_CONFIRMACAO_EMAIL);
+    const id = randomUUID().replaceAll("-", "");
+    const nomeCookie = cookieDaConfirmacaoEmail(id)!;
+    const resposta = respostaConfirmacao(origin, `${CAMINHO_CONFIRMACAO_EMAIL}?id=${id}`);
+    resposta.cookies.set(nomeCookie, JSON.stringify({ tokenHash, type, next: next.length <= 1024 ? next : "/inicio" }), {
+      ...opcoesCookieConfirmacao(origin), maxAge: 30 * 60,
+    });
+    return resposta;
+  }
 
   // NOMES, NUNCA VALORES. Um token de recuperação é credencial: quem lê o
   // log entra na conta. O que diagnostica é QUAIS parâmetros chegaram, e

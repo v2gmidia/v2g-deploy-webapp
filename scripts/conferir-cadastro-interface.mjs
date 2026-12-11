@@ -11,13 +11,14 @@ const mensagem = ambienteTs().load('lib/auth-errors.ts').MENSAGEM_CADASTRO_NEUTR
 const valores = ['Pessoa Fictícia', '11999990000', 'pessoa@example.invalid', '00000000191',
   'Teste-Local-Ficticio-2026!', 'Teste-Local-Ficticio-2026!', false, false];
 
-function montar(estado = {}, pending = false, modo = 'cadastro') {
+function montar(estado = {}, pending = false, modo = 'cadastro', campos = valores) {
   let indice = 0, acao = 0, chamadas = 0;
-  const refs = [], effects = [], reducers = [];
+  const effects = [], reducers = [];
   const env = ambienteTs({ ports: {
+    './espera-local.css': {},
     react: { ...React,
-      useState: inicial => [valores[indice++] ?? inicial, () => {}],
-      useRef: inicial => { const ref = { current: inicial }; refs.push(ref); return ref; },
+      useState: inicial => [campos[indice++] ?? inicial, () => {}],
+      useRef: inicial => ({ current: inicial }),
       useEffect: fn => effects.push(fn),
       useActionState: (reducer, inicial) => {
         reducers.push(reducer);
@@ -38,29 +39,32 @@ function montar(estado = {}, pending = false, modo = 'cadastro') {
     nodes.push(node); visitar(node.props?.children);
   }
   visitar(tree);
-  return { html: renderToStaticMarkup(tree), nodes, refs, effects, reducers, chamadas: () => chamadas };
+  return { html: renderToStaticMarkup(tree), nodes, effects, reducers, chamadas: () => chamadas };
 }
 
 test('retorno neutro substitui formulário e CTA por confirmação e próximo passo', () => {
   const { html, nodes } = montar({ message: mensagem });
-  assert.match(html, /Confira seu e-mail\./);
-  assert.match(html, /caixa de entrada e spam/);
-  assert.match(html, /Após confirmar pelo link/);
+  assert.match(html, /Confira seu e-mail/);
+  assert.match(html, /spam e a aba Promoções/);
+  assert.match(html, /Depois de confirmar o e-mail/);
   assert.match(html, /aria-live="polite"/);
   assert.match(html, /aria-describedby="cadastro-orientacao cadastro-proximo-passo"/);
   assert.doesNotMatch(html, /<form|Criar minha conta|Primeiro acesso|Reenviar|Conta criada|E-mail enviado/i);
   assert.doesNotMatch(html, /pessoa@example|00000000191|Teste-Local/);
-  const entrar = nodes.find(node => node.type === 'a' && node.props.children === 'Ir para entrar');
+  const entrar = nodes.find(node => node.type === 'a' && node.props.children === 'Ir para o login');
   const url = new URL(entrar.props.href, 'https://example.invalid');
   assert.equal(url.searchParams.get('next'), '/inicio?origem=teste');
   assert.equal(url.searchParams.get('adicionar'), '1');
   assert.equal(url.searchParams.get('modo'), 'login');
+  const corrigir = nodes.find(node => node.type === 'a' && node.props.children === 'Conferir dados do cadastro');
+  assert.equal(corrigir.props.href, url.pathname + url.search.replace('modo=login', 'modo=cadastro'));
 });
 
 test('confirmação recebe foco e é trazida para a área visível', () => {
   const tela = montar({ message: mensagem });
   const eventos = [];
-  tela.refs[1].current = { focus: () => eventos.push('foco'), parentElement: { scrollIntoView: () => eventos.push('visivel') } };
+  const titulo = tela.nodes.find(node => node.type === 'h1');
+  titulo.props.ref.current = { focus: () => eventos.push('foco'), parentElement: { scrollIntoView: () => eventos.push('visivel') } };
   tela.effects.forEach(fn => fn());
   assert.deepEqual(eventos, ['foco', 'visivel']);
 });
@@ -72,11 +76,32 @@ test('erro mantém os seis campos, seus valores e o botão para tentar novamente
   assert.match(tela.html, /Criar minha conta/);
   assert.doesNotMatch(tela.html, /entrada-confirmacao-icone/);
   const inputs = tela.nodes.filter(node => node.type === 'input' && node.props.type !== 'hidden');
-  assert.deepEqual(inputs.map(node => node.props.value), valores.slice(0, 6));
+  assert.deepEqual(inputs.map(node => [node.props.name, node.props.value]), [
+    ['email', valores[2]], ['cnpj', valores[3]], ['nome', valores[0]], ['whatsapp', valores[1]],
+    ['senha', valores[4]], ['confirmarSenha', valores[5]],
+  ]);
   const eventos = [];
-  tela.refs[2].current = { focus: () => eventos.push('foco'), scrollIntoView: () => eventos.push('visivel') };
+  const alerta = tela.nodes.find(node => node.props?.role === 'alert');
+  alerta.props.ref.current = { focus: () => eventos.push('foco'), scrollIntoView: () => eventos.push('visivel') };
   tela.effects.forEach(fn => fn());
   assert.deepEqual(eventos, ['foco', 'visivel']);
+});
+
+test('dados inválidos bloqueiam o envio e recebem foco no primeiro campo com erro', () => {
+  for (const [indice, valor, nome] of [
+    [3, '00000000190', 'cnpj'], [4, 'Curta1!', 'senha'], [5, 'Diferente-2026!', 'confirmarSenha'],
+  ]) {
+    const campos = [...valores];
+    campos[indice] = valor;
+    const tela = montar({}, false, 'cadastro', campos);
+    const eventos = [];
+    const form = tela.nodes.find(node => node.type === 'form');
+    form.props.onSubmit({
+      preventDefault: () => eventos.push('bloqueado'),
+      currentTarget: { elements: { namedItem: campo => ({ focus: () => eventos.push(campo) }) } },
+    });
+    assert.deepEqual(eventos, ['bloqueado', nome]);
+  }
 });
 
 test('envio pendente desabilita CTA, sinaliza ocupado e recusa nova submissão', () => {
@@ -122,8 +147,10 @@ test('sem pedido, conta existente e confirmação pendente preservam mesma respo
   const resultados = [];
   for (const caso of ['sem-pedido', 'existente', 'confirmar']) {
     let chamadas = 0;
-    const query = { select: () => query, eq: () => query, not: () => query, limit: () => query,
-      maybeSingle: async () => ({ data: caso === 'sem-pedido' ? null : { id: 'pedido-ficticio' }, error: null }) };
+    const query = { select: () => query, eq: () => query, not: () => query, order: () => query,
+      range: async () => ({ data: caso === 'sem-pedido' ? [] : [
+        { id: 'pedido-ficticio', business_id: 'negocio-ficticio', status: 'payment_approved', payment_method: 'direct_pix', provider_charge_id: null },
+      ], error: null }) };
     const env = ambienteTs({ env: { NEXT_PUBLIC_SITE_URL: 'https://example.invalid' }, ports: {
       'next/navigation': { redirect: () => { throw Error('Não redirecionar sem sessão'); } },
       '@/lib/supabase/admin': { createAdminClient: () => ({ from: () => query }) },
